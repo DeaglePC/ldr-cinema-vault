@@ -1,0 +1,3713 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LDR CINEMA VAULT — 14 Archival Film Styles &amp; Screening Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: dark;
+    --obsidian: #08080a;
+    --velvet: #101014;
+    --velvet-2: #18171d;
+    --velvet-3: #222129;
+    --parchment: #f2efe8;
+    --stone: #918c84;
+    --stone-dim: #5e5a54;
+    --hairline: rgba(242, 239, 232, 0.11);
+    --hairline-strong: rgba(242, 239, 232, 0.24);
+    --crimson: #cf352b;
+    --kodak: #d7a863;
+    --ambient-rgb: 215, 168, 99;
+    --font-display: 'Instrument Serif', 'Noto Serif SC', Georgia, serif;
+    --font-serif-cn: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+    --font-sans: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --ease-cinema: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(242, 239, 232, 0.16) transparent;
+  }
+
+  /* Bespoke 35mm darkroom scrollbars — zero native white tracks or arrows */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(242, 239, 232, 0.14);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(215, 168, 99, 0.58);
+  }
+  ::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  ::selection {
+    background: rgba(215, 168, 99, 0.3);
+    color: var(--parchment);
+  }
+  :focus-visible {
+    outline: 1px solid var(--kodak);
+    outline-offset: 2px;
+  }
+
+  html {
+    color-scheme: dark;
+    background: var(--obsidian);
+    color: var(--parchment);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background: var(--obsidian);
+    color: var(--parchment);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.65;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  /* Subtle 35mm film grain overlay */
+  .film-grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 900;
+    opacity: 0.032;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Adaptive ambient projector glow behind screening room */
+  .ambient-glow {
+    position: fixed;
+    top: -180px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120vw;
+    height: 760px;
+    pointer-events: none;
+    z-index: 0;
+    background: radial-gradient(ellipse 55% 50% at 38% 36%, rgba(var(--ambient-rgb), 0.14), rgba(var(--ambient-rgb), 0.03) 48%, transparent 75%);
+    transition: background 1.1s var(--ease-cinema);
+  }
+
+  /* Left vertical archival edge rail */
+  .edge-rail {
+    position: fixed;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    writing-mode: vertical-rl;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.24em;
+    color: var(--stone-dim);
+    text-transform: uppercase;
+    white-space: nowrap;
+    z-index: 20;
+    pointer-events: none;
+    user-select: none;
+  }
+  @media (max-width: 1360px) { .edge-rail { display: none; } }
+
+  /* Top Navigation Bar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8, 8, 10, 0.78);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .topbar-inner {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 0 28px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--parchment);
+  }
+  .tally-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--crimson);
+    box-shadow: 0 0 12px rgba(207, 53, 43, 0.85);
+    animation: pulse-tally 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse-tally {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.86); }
+  }
+  .brand-name {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.20em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .brand-sub {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--stone);
+    padding-left: 12px;
+    border-left: 1px solid var(--hairline);
+    white-space: nowrap;
+  }
+  @media (max-width: 1280px) { .brand-sub { display: none; } }
+  .nav-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+  .nav-link, .nav-btn { white-space: nowrap; flex-shrink: 0; }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .nav-link, .nav-btn {
+    appearance: none;
+    background: transparent;
+    color: var(--stone);
+    border: 1px solid transparent;
+    border-radius: 2px;
+    padding: 6px 12px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s var(--ease-cinema);
+  }
+  .nav-link:hover, .nav-btn:hover {
+    color: var(--parchment);
+    border-color: var(--hairline-strong);
+  }
+  .nav-btn.primary {
+    background: var(--parchment);
+    color: var(--obsidian);
+    font-weight: 700;
+    border-color: var(--parchment);
+  }
+  .nav-btn.primary:hover {
+    background: var(--kodak);
+    border-color: var(--kodak);
+    color: var(--obsidian);
+  }
+
+  /* Main wrapper */
+  .shell {
+    position: relative;
+    z-index: 2;
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 0 28px 96px;
+  }
+  @media (max-width: 680px) {
+    .topbar-inner, .shell { padding-left: 16px; padding-right: 16px; }
+  }
+
+  /* Editorial Masthead */
+  .masthead {
+    padding: 36px 0 26px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 24px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  @media (max-width: 820px) { .masthead { grid-template-columns: 1fr; } }
+  .masthead-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    color: var(--kodak);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .masthead h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(2.5rem, 5.2vw, 4.6rem);
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+    color: var(--parchment);
+  }
+  .masthead h1 em {
+    font-style: italic;
+    color: var(--kodak);
+  }
+  .masthead-cn {
+    margin-top: 10px;
+    font-family: var(--font-serif-cn);
+    font-size: 15px;
+    color: var(--stone);
+    letter-spacing: 0.04em;
+    max-width: 660px;
+  }
+  .masthead-stats {
+    display: flex;
+    gap: 28px;
+    align-items: flex-end;
+  }
+  .stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+  }
+  @media (max-width: 820px) { .stat { align-items: flex-start; } }
+  .stat-val {
+    font-family: var(--font-display);
+    font-size: 32px;
+    line-height: 1;
+    color: var(--parchment);
+  }
+  .stat-lbl {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    color: var(--stone);
+    text-transform: uppercase;
+  }
+
+  /* HERO SCREENING ROOM */
+  .screening-room {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.68fr) minmax(320px, 1fr);
+    gap: 0;
+    border: 1px solid var(--hairline);
+    background: var(--velvet);
+  }
+  @media (max-width: 1040px) {
+    .screening-room { grid-template-columns: 1fr; }
+  }
+
+  .screen-stage {
+    position: relative;
+    background: #040405;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--hairline);
+  }
+  @media (max-width: 1040px) {
+    .screen-stage { border-right: none; border-bottom: 1px solid var(--hairline); }
+  }
+
+  .stage-hud-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--hairline);
+    background: rgba(16, 16, 20, 0.85);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    color: var(--stone);
+    text-transform: uppercase;
+  }
+  .stage-hud-top .live-reel {
+    color: var(--kodak);
+    font-weight: 700;
+  }
+  .scope-toggle {
+    display: inline-flex;
+    border: 1px solid var(--hairline);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .scope-btn {
+    appearance: none;
+    background: transparent;
+    color: var(--stone);
+    border: none;
+    padding: 3px 8px;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .scope-btn.active {
+    background: var(--parchment);
+    color: var(--obsidian);
+    font-weight: 700;
+  }
+
+  .viewport-box {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    overflow: hidden;
+    background: #000;
+    cursor: pointer;
+  }
+  .viewport-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.4s ease;
+  }
+
+  /* Animated 2.39:1 Cinemascope Letterbox Curtains */
+  .letterbox-top, .letterbox-bot {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 0;
+    background: #000;
+    z-index: 4;
+    pointer-events: none;
+    transition: height 0.55s var(--ease-cinema);
+  }
+  .letterbox-top { top: 0; }
+  .letterbox-bot { bottom: 0; }
+  .viewport-box.scope .letterbox-top,
+  .viewport-box.scope .letterbox-bot {
+    height: 12.6%;
+  }
+
+  /* Subtle viewfinder corner marks */
+  .vf-mark {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    pointer-events: none;
+    z-index: 5;
+    opacity: 0.45;
+  }
+  .vf-tl { top: 14px; left: 14px; border-top: 1px solid var(--parchment); border-left: 1px solid var(--parchment); }
+  .vf-tr { top: 14px; right: 14px; border-top: 1px solid var(--parchment); border-right: 1px solid var(--parchment); }
+  .vf-bl { bottom: 14px; left: 14px; border-bottom: 1px solid var(--parchment); border-left: 1px solid var(--parchment); }
+  .vf-br { bottom: 14px; right: 14px; border-bottom: 1px solid var(--parchment); border-right: 1px solid var(--parchment); }
+
+  .play-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 6;
+    background: rgba(0, 0, 0, 0.22);
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none;
+  }
+  .viewport-box.paused .play-overlay,
+  .viewport-box:hover .play-overlay { opacity: 1; }
+  .play-pill {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--parchment);
+    background: rgba(8, 8, 10, 0.72);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--hairline-strong);
+    padding: 10px 20px;
+    border-radius: 999px;
+  }
+
+  /* Custom Cinema Transport Bar */
+  .transport {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    border-top: 1px solid var(--hairline);
+    background: rgba(16, 16, 20, 0.92);
+  }
+  .t-btn {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--hairline);
+    color: var(--parchment);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    padding: 5px 10px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .t-btn:hover { border-color: var(--kodak); color: var(--kodak); }
+  .t-btn.active { background: var(--crimson); border-color: var(--crimson); color: #fff; }
+  .scrubber {
+    flex: 1;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+  .scrubber-track {
+    width: 100%;
+    height: 2px;
+    background: rgba(242, 239, 232, 0.16);
+    position: relative;
+  }
+  .scrubber-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--kodak);
+    position: relative;
+  }
+  .scrubber-fill::after {
+    content: "";
+    position: absolute;
+    right: -4px;
+    top: -3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--parchment);
+  }
+  .timecode {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--kodak);
+    letter-spacing: 0.08em;
+    min-width: 96px;
+    text-align: right;
+  }
+
+  .stage-footer-specs {
+    margin-top: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--hairline);
+    background: rgba(8, 8, 10, 0.72);
+  }
+  @media (max-width: 640px) { .stage-footer-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .spec-cell {
+    padding: 10px 14px;
+    border-right: 1px solid var(--hairline);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .spec-cell:last-child { border-right: none; }
+  .spec-k {
+    font-family: var(--font-mono);
+    font-size: 8.5px;
+    letter-spacing: 0.16em;
+    color: var(--stone-dim);
+    text-transform: uppercase;
+  }
+  .spec-v {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    color: var(--parchment);
+  }
+
+  /* Right Editorial Dossier Panel */
+  .dossier {
+    padding: 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: linear-gradient(180deg, rgba(24, 23, 29, 0.55) 0%, rgba(16, 16, 20, 0.95) 100%);
+  }
+  .dossier-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid var(--hairline);
+    padding-bottom: 14px;
+  }
+  .dossier-num {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 56px;
+    line-height: 0.85;
+    color: var(--kodak);
+  }
+  .dossier-prov {
+    text-align: right;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--stone);
+    text-transform: uppercase;
+    line-height: 1.5;
+  }
+  .dossier-title-cn {
+    font-family: var(--font-serif-cn);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--parchment);
+  }
+  .dossier-title-en {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 20px;
+    color: var(--stone);
+    line-height: 1.2;
+    margin-top: 2px;
+  }
+  .dossier-story {
+    font-size: 13px;
+    color: rgba(242, 239, 232, 0.82);
+    border-left: 2px solid var(--crimson);
+    padding-left: 12px;
+  }
+  .dossier-story span {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    color: var(--stone);
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  .dna-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12.5px;
+    padding: 12px 14px;
+    background: rgba(8, 8, 10, 0.52);
+    border: 1px solid var(--hairline);
+  }
+  .dna-item b {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--kodak);
+    text-transform: uppercase;
+    margin-right: 8px;
+  }
+  .dna-item { color: var(--stone); }
+
+  .prompt-mini {
+    margin-top: auto;
+    border: 1px solid var(--hairline);
+    background: #08080a;
+    display: flex;
+    flex-direction: column;
+  }
+  .prompt-mini-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 10px;
+    border-bottom: 1px solid var(--hairline);
+    background: var(--velvet-2);
+  }
+  .lang-switch {
+    display: inline-flex;
+    gap: 4px;
+  }
+  .lang-tab {
+    appearance: none;
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--stone);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    padding: 2px 7px;
+    cursor: pointer;
+  }
+  .lang-tab.active {
+    color: var(--parchment);
+    border-color: var(--hairline-strong);
+    background: rgba(242, 239, 232, 0.06);
+  }
+  .prompt-mini-body {
+    padding: 10px 12px 14px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 1.55;
+    color: rgba(242, 239, 232, 0.85);
+    max-height: 112px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    white-space: pre-wrap;
+    background: #08080a;
+    -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+  }
+  .prompt-mini-body mark {
+    background: rgba(215, 168, 99, 0.22);
+    color: var(--kodak);
+    padding: 0 4px;
+  }
+
+  .dossier-actions {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+  }
+  .btn-copy-main {
+    appearance: none;
+    background: var(--parchment);
+    color: var(--obsidian);
+    border: 1px solid var(--parchment);
+    padding: 10px 14px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s var(--ease-cinema);
+  }
+  .btn-copy-main:hover { background: var(--kodak); border-color: var(--kodak); }
+  .btn-inspect {
+    appearance: none;
+    background: transparent;
+    color: var(--parchment);
+    border: 1px solid var(--hairline-strong);
+    padding: 10px 14px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .btn-inspect:hover { border-color: var(--kodak); color: var(--kodak); }
+
+  /* 35MM SPROCKET FILMSTRIP CONTACT SHEET */
+  .filmstrip-wrap {
+    margin-top: 20px;
+    border: 1px solid var(--hairline);
+    background: #050506;
+    position: relative;
+  }
+  .sprockets {
+    height: 15px;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        transparent 0px,
+        transparent 10px,
+        rgba(242, 239, 232, 0.14) 10px,
+        rgba(242, 239, 232, 0.14) 22px,
+        transparent 22px,
+        transparent 34px
+      );
+    border-bottom: 1px solid rgba(242, 239, 232, 0.07);
+    display: flex;
+    align-items: center;
+  }
+  .sprockets.bottom {
+    border-bottom: none;
+    border-top: 1px solid rgba(242, 239, 232, 0.07);
+  }
+  .filmstrip-track {
+    display: flex;
+    gap: 10px;
+    padding: 12px 18px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
+    user-select: none;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 2.5%, #000 97.5%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 2.5%, #000 97.5%, transparent 100%);
+  }
+  .filmstrip-track::-webkit-scrollbar { display: none; }
+  .filmstrip-track.dragging { cursor: grabbing; }
+  .film-frame {
+    flex: 0 0 148px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    opacity: 0.56;
+    transition: all 0.35s var(--ease-cinema);
+  }
+  .film-frame:hover { opacity: 0.92; transform: translateY(-2px); }
+  .film-frame.active { opacity: 1; }
+  .film-thumb {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    border: 1px solid var(--hairline);
+    overflow: hidden;
+  }
+  .film-frame.active .film-thumb {
+    border-color: var(--kodak);
+    box-shadow: 0 0 0 1px var(--kodak), 0 8px 24px rgba(0, 0, 0, 0.7);
+  }
+  .film-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s var(--ease-cinema);
+  }
+  .film-frame:hover .film-thumb img { transform: scale(1.06); }
+  .film-code {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    color: var(--stone);
+  }
+  .film-frame.active .film-code { color: var(--kodak); font-weight: 700; }
+
+  /* ARCHIVE CATALOG SECTION */
+  .catalog-header {
+    margin-top: 64px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+  }
+  .catalog-header h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(1.8rem, 3.2vw, 2.7rem);
+    line-height: 1.05;
+  }
+  .catalog-header h2 em { font-style: italic; color: var(--kodak); }
+  .catalog-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .search-input {
+    background: var(--velvet);
+    border: 1px solid var(--hairline);
+    color: var(--parchment);
+    padding: 7px 12px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    width: 220px;
+    outline: none;
+    transition: border-color 0.2s;
+    appearance: none;
+  }
+  .search-input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .search-input:focus { border-color: var(--kodak); }
+  .search-input::placeholder { color: var(--stone-dim); }
+
+  .filter-bar {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--hairline);
+    color: var(--stone);
+    padding: 6px 13px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.25s var(--ease-cinema);
+  }
+  .pill:hover { color: var(--parchment); border-color: var(--hairline-strong); }
+  .pill.active {
+    background: var(--parchment);
+    color: var(--obsidian);
+    border-color: var(--parchment);
+    font-weight: 700;
+  }
+
+  .view-switch {
+    display: inline-flex;
+    border: 1px solid var(--hairline);
+  }
+  .view-btn {
+    appearance: none;
+    background: transparent;
+    border: none;
+    color: var(--stone);
+    padding: 6px 12px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--velvet-3);
+    color: var(--kodak);
+    font-weight: 700;
+  }
+
+  /* GALLERY VIEW — Editorial Hover-to-Play Cinema Cards */
+  .gallery-grid {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  @media (max-width: 860px) { .gallery-grid { grid-template-columns: 1fr; } }
+
+  .cinema-card {
+    background: var(--velvet);
+    border: 1px solid var(--hairline);
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.4s var(--ease-cinema), transform 0.5s var(--ease-cinema);
+  }
+  .cinema-card:hover {
+    border-color: rgba(215, 168, 99, 0.48);
+    transform: translateY(-3px);
+  }
+  .cinema-card.hidden { display: none; }
+
+  .card-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #000;
+    cursor: pointer;
+  }
+  .card-frame img, .card-frame video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .card-frame img {
+    transition: transform 0.9s var(--ease-cinema), opacity 0.35s ease;
+  }
+  .card-frame video {
+    opacity: 0;
+    transition: opacity 0.45s ease;
+  }
+  .cinema-card:hover .card-frame img { transform: scale(1.035); }
+  .cinema-card.playing .card-frame video { opacity: 1; }
+  .cinema-card.playing .card-frame img { opacity: 0; }
+
+  .card-stamp {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 3;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: var(--parchment);
+    background: rgba(8, 8, 10, 0.72);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--hairline);
+    padding: 4px 9px;
+  }
+  .card-hover-hint {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    z-index: 3;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    color: var(--kodak);
+    background: rgba(8, 8, 10, 0.78);
+    border: 1px solid rgba(215, 168, 99, 0.35);
+    padding: 3px 8px;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: all 0.3s var(--ease-cinema);
+  }
+  .cinema-card:hover .card-hover-hint { opacity: 1; transform: translateY(0); }
+
+  .card-content {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .card-name {
+    font-family: var(--font-serif-cn);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .card-en {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 16px;
+    color: var(--stone);
+  }
+  .card-studio {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    color: var(--kodak);
+    text-align: right;
+    white-space: nowrap;
+  }
+  .card-dna {
+    font-size: 12.8px;
+    color: var(--stone);
+  }
+  .card-foot {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--hairline);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tag-mini {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.08em;
+    color: var(--stone);
+    border: 1px solid var(--hairline);
+    padding: 2px 7px;
+  }
+  .card-btns {
+    display: flex;
+    gap: 6px;
+  }
+  .mini-btn {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--hairline-strong);
+    color: var(--parchment);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .mini-btn:hover { border-color: var(--kodak); color: var(--kodak); }
+  .mini-btn.solid { background: var(--parchment); color: var(--obsidian); border-color: var(--parchment); font-weight: 700; }
+  .mini-btn.solid:hover { background: var(--kodak); border-color: var(--kodak); }
+
+  /* CRITERION SPINE LEDGER VIEW */
+  .ledger {
+    margin-top: 24px;
+    border-top: 1px solid var(--hairline-strong);
+    display: none;
+  }
+  .ledger.active { display: block; }
+  .gallery-grid.hidden-view { display: none; }
+
+  .ledger-row {
+    display: grid;
+    grid-template-columns: 72px 1.4fr 1.1fr 1.6fr 170px;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 12px;
+    border-bottom: 1px solid var(--hairline);
+    cursor: pointer;
+    transition: background 0.25s var(--ease-cinema), padding-left 0.35s var(--ease-cinema);
+  }
+  @media (max-width: 960px) {
+    .ledger-row { grid-template-columns: 52px 1fr auto; }
+    .ledger-col-hide { display: none; }
+  }
+  .ledger-row:hover {
+    background: rgba(242, 239, 232, 0.04);
+    padding-left: 20px;
+  }
+  .ledger-row.hidden { display: none; }
+  .ledger-num {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 30px;
+    line-height: 1;
+    color: var(--kodak);
+  }
+  .ledger-title b {
+    display: block;
+    font-family: var(--font-serif-cn);
+    font-size: 15.5px;
+  }
+  .ledger-title span {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 15px;
+    color: var(--stone);
+  }
+  .ledger-meta {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--stone);
+  }
+
+  /* Floating Cinema Preview Projector for Spine Ledger */
+  .hover-projector {
+    position: fixed;
+    width: 320px;
+    aspect-ratio: 16 / 9;
+    pointer-events: none;
+    z-index: 400;
+    border: 1px solid var(--kodak);
+    background: #000;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+    opacity: 0;
+    transform: scale(0.94);
+    transition: opacity 0.22s ease, transform 0.3s var(--ease-cinema);
+    overflow: hidden;
+  }
+  .hover-projector.show {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .hover-projector img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* DARKROOM INSPECTOR & SHOWREEL MODAL */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 500;
+    background: rgba(4, 4, 6, 0.9);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s var(--ease-cinema);
+  }
+  .modal-backdrop.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .modal-box {
+    width: 100%;
+    max-width: 1100px;
+    max-height: 92vh;
+    overflow-y: auto;
+    background: var(--velvet);
+    border: 1px solid var(--hairline-strong);
+    box-shadow: 0 36px 90px rgba(0, 0, 0, 0.9);
+    display: flex;
+    flex-direction: column;
+  }
+  .modal-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--hairline);
+    background: var(--obsidian);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    color: var(--kodak);
+  }
+  .modal-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .modal-video-wrap {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    border: 1px solid var(--hairline);
+  }
+  .modal-video-wrap video {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .modal-prompts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  @media (max-width: 780px) { .modal-prompts { grid-template-columns: 1fr; } }
+  .p-panel {
+    border: 1px solid var(--hairline);
+    background: var(--obsidian);
+    display: flex;
+    flex-direction: column;
+  }
+  .p-panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--hairline);
+    background: var(--velvet-2);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--stone);
+  }
+  .p-panel-text {
+    padding: 12px 14px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--parchment);
+    white-space: pre-wrap;
+  }
+  .p-panel-text mark {
+    background: rgba(215, 168, 99, 0.22);
+    color: var(--kodak);
+    padding: 0 4px;
+  }
+
+  /* COLOPHON / VAULT FOOTER */
+  .colophon {
+    margin-top: 84px;
+    padding-top: 28px;
+    border-top: 1px solid var(--hairline);
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 28px;
+    color: var(--stone);
+    font-size: 12.5px;
+  }
+  @media (max-width: 780px) { .colophon { grid-template-columns: 1fr; } }
+  .colophon h4 {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--kodak);
+    margin-bottom: 10px;
+  }
+  .colophon a {
+    color: var(--parchment);
+    text-decoration: none;
+    border-bottom: 1px solid var(--hairline);
+    padding-bottom: 1px;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .colophon a:hover { color: var(--kodak); border-color: var(--kodak); }
+  .colophon ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  .kbd {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    border: 1px solid var(--hairline-strong);
+    padding: 1px 6px;
+    color: var(--parchment);
+    margin-right: 4px;
+  }
+
+  .nav-link.active-room {
+    color: var(--kodak);
+    border-color: rgba(215, 168, 99, 0.45);
+    background: rgba(215, 168, 99, 0.08);
+  }
+  .nav-divider {
+    width: 1px;
+    height: 18px;
+    background: var(--hairline);
+    margin: 0 2px;
+  }
+  @media (max-width: 820px) {
+    .nav-divider { display: none; }
+    .nav-actions { gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+    .nav-link, .nav-btn { padding: 5px 8px; font-size: 9.5px; }
+  }
+
+  /* Page View Switcher (Unified Single-Page Cinema Vault) */
+  .page-view { display: none; }
+  .page-view.active {
+    display: block;
+    animation: cinemaFadeIn 0.42s var(--ease-cinema);
+  }
+  @keyframes cinemaFadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* DIRECTOR PLAYBOOK — CRITERION × A24 UNIFIED SYSTEM */
+  .pb-toolbar {
+    position: sticky;
+    top: 60px;
+    z-index: 60;
+    margin-top: 28px;
+    padding: 12px 0;
+    background: rgba(8, 8, 10, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pb-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .pb-tab {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--hairline);
+    color: var(--stone);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    padding: 5px 9px;
+    cursor: pointer;
+    transition: all 0.22s var(--ease-cinema);
+  }
+  .pb-tab:hover {
+    color: var(--parchment);
+    border-color: var(--hairline-strong);
+  }
+  .pb-tab.active {
+    background: var(--parchment);
+    color: var(--obsidian);
+    border-color: var(--parchment);
+    font-weight: 700;
+  }
+
+  .pb-stack {
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  .pb-plate {
+    background: var(--velvet);
+    border: 1px solid var(--hairline);
+    padding: 28px 28px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    scroll-margin-top: 132px;
+  }
+  @media (max-width: 680px) { .pb-plate { padding: 18px 16px 22px; } }
+  .pb-plate.hidden { display: none; }
+  .pb-plate::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(215, 168, 99, 0.55), transparent 55%);
+    pointer-events: none;
+  }
+
+  .pb-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .pb-head-title {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .pb-num {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 34px;
+    line-height: 0.9;
+    color: var(--kodak);
+  }
+  .pb-plate h2 {
+    font-family: var(--font-serif-cn);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--parchment);
+    letter-spacing: 0.02em;
+  }
+  .pb-plate h2 small {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--stone);
+    margin-left: 8px;
+  }
+  .pb-dept {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--stone);
+    border: 1px solid var(--hairline);
+    padding: 4px 10px;
+    background: var(--obsidian);
+  }
+
+  .pb-callout {
+    background: var(--obsidian);
+    border: 1px solid var(--hairline);
+    border-left: 2px solid var(--kodak);
+    padding: 14px 18px;
+    font-size: 13.5px;
+    color: var(--parchment);
+    line-height: 1.75;
+  }
+  .pb-callout strong { color: var(--kodak); font-weight: 600; }
+  .pb-callout code, .pb-card code, .pb-table code {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--kodak);
+    background: rgba(215, 168, 99, 0.08);
+    border: 1px solid rgba(215, 168, 99, 0.22);
+    padding: 1px 6px;
+  }
+
+  /* 35mm Beat Timeline */
+  .pb-beat-label {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 8px;
+  }
+  .pb-beat-bar {
+    display: flex;
+    border: 1px solid var(--hairline-strong);
+    background: var(--obsidian);
+    min-height: 62px;
+    overflow: hidden;
+  }
+  @media (max-width: 760px) {
+    .pb-beat-bar { flex-direction: column; }
+    .pb-beat-seg { width: 100% !important; border-right: none !important; border-bottom: 1px solid var(--hairline); }
+  }
+  .pb-beat-seg {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    border-right: 1px solid rgba(242, 239, 232, 0.14);
+    position: relative;
+  }
+  .pb-beat-seg:last-child { border-right: none; }
+  .pb-beat-seg b {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--parchment);
+  }
+  .pb-beat-seg span {
+    font-size: 12px;
+    color: rgba(242, 239, 232, 0.85);
+  }
+
+  .pb-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .pb-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .pb-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  @media (max-width: 960px) { .pb-grid-3, .pb-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .pb-grid-2, .pb-grid-3, .pb-grid-4 { grid-template-columns: 1fr; } }
+
+  .pb-card {
+    background: var(--velvet-2);
+    border: 1px solid var(--hairline);
+    padding: 18px 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: border-color 0.25s var(--ease-cinema);
+  }
+  .pb-card:hover { border-color: var(--hairline-strong); }
+  .pb-card h3 {
+    font-family: var(--font-serif-cn);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--parchment);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .pb-card p, .pb-card li {
+    font-size: 13px;
+    color: var(--stone);
+    line-height: 1.72;
+  }
+  .pb-card strong { color: var(--parchment); font-weight: 600; }
+  .pb-card ul { padding-left: 16px; display: flex; flex-direction: column; gap: 6px; }
+
+  .pb-stamp {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border: 1px solid rgba(215, 168, 99, 0.38);
+    color: var(--kodak);
+    background: rgba(215, 168, 99, 0.08);
+  }
+  .pb-stamp.crimson {
+    border-color: rgba(207, 53, 43, 0.48);
+    color: #ef6e66;
+    background: rgba(207, 53, 43, 0.12);
+  }
+  .pb-stamp.sage {
+    border-color: rgba(109, 168, 141, 0.45);
+    color: #87c5a8;
+    background: rgba(109, 168, 141, 0.1);
+  }
+  .pb-stamp.slate {
+    border-color: rgba(110, 158, 194, 0.45);
+    color: #93bede;
+    background: rgba(110, 158, 194, 0.1);
+  }
+
+  /* Cross-jump Reel Link Pill inside Playbook */
+  .reel-jump {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(215, 168, 99, 0.07);
+    border: 1px solid rgba(215, 168, 99, 0.3);
+    color: var(--kodak);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    padding: 2px 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.22s var(--ease-cinema);
+    margin: 2px 3px 2px 0;
+  }
+  .reel-jump:hover {
+    background: var(--kodak);
+    color: var(--obsidian);
+    border-color: var(--kodak);
+  }
+  .reel-jump-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: auto;
+    padding-top: 4px;
+  }
+
+  /* Archival Table */
+  .pb-table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--hairline);
+    background: var(--obsidian);
+  }
+  .pb-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    min-width: 680px;
+  }
+  .pb-table th, .pb-table td {
+    text-align: left;
+    padding: 13px 15px;
+    border-bottom: 1px solid var(--hairline);
+    vertical-align: top;
+    color: var(--stone);
+  }
+  .pb-table tr:last-child td { border-bottom: none; }
+  .pb-table th {
+    background: var(--velvet-2);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--kodak);
+  }
+  .pb-table td strong { color: var(--parchment); }
+  .pb-table tr:hover td { background: rgba(242, 239, 232, 0.025); }
+  .copy-chip {
+    appearance: none;
+    display: inline-block;
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--parchment);
+    background: var(--velvet-2);
+    border: 1px solid var(--hairline-strong);
+    padding: 5px 9px;
+    cursor: pointer;
+    transition: all 0.2s var(--ease-cinema);
+  }
+  .copy-chip:hover {
+    border-color: var(--kodak);
+    color: var(--kodak);
+  }
+
+  /* 4-Track Mixing Console */
+  .pb-mixer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .pb-track {
+    display: grid;
+    grid-template-columns: 190px 1fr 270px;
+    gap: 16px;
+    align-items: center;
+    background: var(--obsidian);
+    border: 1px solid var(--hairline);
+    border-left: 2px solid var(--kodak);
+    padding: 14px 16px;
+  }
+  .pb-track.t2 { border-left-color: #6da88d; }
+  .pb-track.t3 { border-left-color: #6e9ec2; }
+  .pb-track.t4 { border-left-color: var(--crimson); }
+  @media (max-width: 820px) { .pb-track { grid-template-columns: 1fr; gap: 8px; } }
+  .pb-track-name {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-start;
+  }
+  .pb-track-name strong {
+    font-family: var(--font-serif-cn);
+    font-size: 14.5px;
+    color: var(--parchment);
+  }
+  .pb-track-desc { font-size: 13px; color: var(--stone); }
+  .pb-track-rule {
+    font-size: 12px;
+    color: var(--parchment);
+    border-left: 1px solid var(--hairline);
+    padding-left: 14px;
+  }
+  @media (max-width: 820px) { .pb-track-rule { border-left: none; padding-left: 0; padding-top: 8px; border-top: 1px solid var(--hairline); } }
+
+  /* 4-Stage Greenlight Gate Strip */
+  .pb-gate {
+    background: var(--obsidian);
+    border: 1px solid var(--hairline);
+    border-top: 2px solid var(--crimson);
+    padding: 16px 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pb-gate.g2 { border-top-color: #6e9ec2; }
+  .pb-gate.g3 { border-top-color: var(--kodak); }
+  .pb-gate.g4 { border-top-color: #6da88d; }
+  .pb-gate strong {
+    font-family: var(--font-serif-cn);
+    font-size: 15px;
+    color: var(--parchment);
+  }
+  .pb-gate p { font-size: 12.5px; color: var(--stone); line-height: 1.68; }
+
+  /* Interactive Slate Checklist */
+  .pb-progress-bar {
+    height: 3px;
+    width: 100%;
+    background: var(--velvet-3);
+    overflow: hidden;
+  }
+  .pb-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--kodak);
+    transition: width 0.35s var(--ease-cinema);
+  }
+  .pb-checklist {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  @media (max-width: 760px) { .pb-checklist { grid-template-columns: 1fr; } }
+  .pb-check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--obsidian);
+    border: 1px solid var(--hairline);
+    padding: 13px 15px;
+    cursor: pointer;
+    user-select: none;
+    transition: border-color 0.2s, opacity 0.2s;
+  }
+  .pb-check-item:hover { border-color: var(--hairline-strong); }
+  .pb-check-item input {
+    margin-top: 3px;
+    accent-color: var(--kodak);
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .pb-check-item span { font-size: 13px; color: var(--parchment); line-height: 1.6; }
+  .pb-check-item .chk-num {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--kodak);
+    margin-right: 6px;
+  }
+  .pb-check-item.done {
+    opacity: 0.52;
+    border-color: rgba(109, 168, 141, 0.35);
+  }
+  .pb-check-item.done span { text-decoration: line-through; }
+
+  /* =========================================================
+     VIEW 03 · CINEMA PIPELINE v2.0 & FIVE STARS FEATURETTE
+     ========================================================= */
+  .pipe-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.85fr);
+    gap: 24px;
+    align-items: start;
+    margin-bottom: 36px;
+  }
+  @media (max-width: 980px) { .pipe-hero-grid { grid-template-columns: 1fr; } }
+  .pipe-video-frame {
+    position: relative;
+    background: #040406;
+    border: 1px solid var(--hairline-strong);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.72);
+    overflow: hidden;
+  }
+  .pipe-video-frame video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    object-fit: cover;
+  }
+  .pipe-video-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-top: 1px solid var(--hairline);
+    background: var(--velvet-2);
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    color: var(--stone);
+  }
+  .pipe-dossier {
+    border: 1px solid var(--hairline-strong);
+    background: rgba(16, 16, 20, 0.86);
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .pipe-spec-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    padding: 12px 0;
+  }
+  .pipe-spec-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .pipe-spec-k {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+  .pipe-spec-v {
+    font-size: 12.5px;
+    color: var(--parchment);
+    font-weight: 500;
+  }
+  .pipe-section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 34px 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .pipe-section-head h2 {
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--parchment);
+    margin: 0;
+  }
+  .pipe-section-head span {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--kodak);
+  }
+  .pipe-phase-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 1100px) { .pipe-phase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px)  { .pipe-phase-grid { grid-template-columns: 1fr; } }
+  .pipe-phase-card {
+    border: 1px solid var(--hairline);
+    background: rgba(15, 15, 19, 0.85);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: border-color 0.2s;
+  }
+  .pipe-phase-card:hover { border-color: rgba(215, 168, 99, 0.55); }
+  .pipe-phase-num {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    color: var(--kodak);
+  }
+  .pipe-phase-title {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--parchment);
+  }
+  .pipe-phase-desc {
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: rgba(242, 239, 232, 0.76);
+  }
+  .pipe-phase-tag {
+    margin-top: auto;
+    padding-top: 8px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--stone);
+    border-top: 1px dashed var(--hairline);
+  }
+  .pipe-gallery-5 {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (max-width: 1050px) { .pipe-gallery-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 640px)  { .pipe-gallery-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .pipe-gallery-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+  @media (max-width: 820px) { .pipe-gallery-3 { grid-template-columns: 1fr; } }
+  .pipe-thumb-card {
+    border: 1px solid var(--hairline);
+    background: #0a0a0d;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .pipe-thumb-card:hover { border-color: var(--kodak); transform: translateY(-2px); }
+  .pipe-thumb-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  .pipe-thumb-cap {
+    padding: 8px 10px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: rgba(242, 239, 232, 0.84);
+    border-top: 1px solid var(--hairline);
+  }
+  .pipe-scores-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (max-width: 1080px) { .pipe-scores-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px)  { .pipe-scores-grid { grid-template-columns: 1fr; } }
+  .pipe-score-card {
+    border: 1px solid var(--hairline);
+    background: rgba(15, 15, 19, 0.88);
+    padding: 13px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pipe-score-card audio {
+    width: 100%;
+    height: 32px;
+    filter: invert(0.92) hue-rotate(180deg);
+    opacity: 0.9;
+  }
+  .pipe-qc-wide {
+    margin-top: 14px;
+    border: 1px solid var(--hairline);
+    background: #070709;
+    cursor: pointer;
+    overflow: hidden;
+  }
+  .pipe-qc-wide img { display: block; width: 100%; height: auto; }
+
+  /* Skill Modal Multi Switcher */
+  .skill-switcher {
+    display: inline-flex;
+    border: 1px solid var(--hairline-strong);
+    background: var(--obsidian);
+  }
+  .skill-sw-btn {
+    appearance: none;
+    background: transparent;
+    border: none;
+    color: var(--stone);
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 7px 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .skill-sw-btn.active {
+    background: var(--kodak);
+    color: var(--obsidian);
+    font-weight: 700;
+  }
+
+  /* Toast Notification */
+  .toast {
+    position: fixed;
+    bottom: 26px;
+    right: 26px;
+    z-index: 950;
+    background: var(--parchment);
+    color: var(--obsidian);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 10px 18px;
+    border: 1px solid var(--kodak);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.75);
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: all 0.28s var(--ease-cinema);
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+<div class="film-grain"></div>
+<div class="ambient-glow" id="ambientGlow"></div>
+<div class="edge-rail">LDR CINEMA VAULT · ARCHIVE REELS 01—14 · 35MM DIGITAL MASTER</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#screening" id="brandHomeLink">
+      <span class="tally-dot"></span>
+      <span class="brand-name">LDR Cinema Vault</span>
+      <span class="brand-sub">14 VISUAL STYLES · DIRECTOR PLAYBOOK · PIPELINE V2</span>
+    </a>
+    <nav class="nav-actions" aria-label="Vault Primary Navigation">
+      <button class="nav-link active-room" id="navScreeningBtn" type="button" data-page="screening">01 · Screening Room</button>
+      <button class="nav-link" id="navPlaybookBtn" type="button" data-page="playbook">02 · Director Playbook</button>
+      <button class="nav-link" id="navPipelineBtn" type="button" data-page="pipeline">03 · Cinema Pipeline</button>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <button class="nav-link" id="openSkillModalBtn" type="button">Skill Vault</button>
+      <button class="nav-btn primary" id="openShowreelBtn">▶ Showreel · 113s</button>
+    </nav>
+  </div>
+</header>
+
+<main class="shell" id="top">
+  <!-- =========================================================
+       VIEW 01 · SCREENING ROOM & 14 ARCHIVAL VISUAL STYLES
+       ========================================================= -->
+  <div class="page-view active" id="viewScreening">
+  <!-- Editorial Masthead -->
+  <section class="masthead">
+    <div>
+      <div class="masthead-eyebrow">CURATED ANTHOLOGY ARCHIVE · VOL. I–IV · SCENE-AGNOSTIC FORMULAS</div>
+      <h1>Fourteen Ways to <em>See</em> a Short Film.</h1>
+      <p class="masthead-cn">《爱、死亡和机器人》14 大电影级纯画风典藏放映厅 —— 全部去场景化纯美术公式、14 条 8 秒双锁原声样片与导演制片全链路手册。</p>
+    </div>
+    <div class="masthead-stats">
+      <div class="stat"><span class="stat-val">14</span><span class="stat-lbl">Pure Styles</span></div>
+      <div class="stat"><span class="stat-val">113s</span><span class="stat-lbl">8s Dual-Lock Reels</span></div>
+      <div class="stat"><span class="stat-val">48kHz</span><span class="stat-lbl">Native Foley</span></div>
+    </div>
+  </section>
+
+  <!-- Hero Screening Room -->
+  <section class="screening-room" aria-label="Primary Screening Room">
+    <div class="screen-stage">
+      <div class="stage-hud-top">
+        <div><span class="live-reel" id="hudReel">REEL 01 / 14</span> · <span id="hudTech">OMNI 1.2 FLASH · DUAL-LOCK · 24FPS</span></div>
+        <div class="scope-toggle" role="group" aria-label="Aspect Ratio Mask">
+          <button class="scope-btn active" data-scope="169">16:9</button>
+          <button class="scope-btn" data-scope="239">2.39:1 SCOPE</button>
+        </div>
+      </div>
+
+      <div class="viewport-box" id="heroViewport">
+        <div class="letterbox-top"></div>
+        <div class="letterbox-bot"></div>
+        <div class="vf-mark vf-tl"></div>
+        <div class="vf-mark vf-tr"></div>
+        <div class="vf-mark vf-bl"></div>
+        <div class="vf-mark vf-br"></div>
+        <video id="heroVideo" autoplay loop muted playsinline preload="auto"></video>
+        <div class="play-overlay"><span class="play-pill" id="playPillText">PAUSE · SPACE</span></div>
+      </div>
+
+      <div class="transport">
+        <button class="t-btn" id="prevReelBtn" title="Previous Style (←)">← PREV</button>
+        <button class="t-btn" id="playPauseBtn" title="Play/Pause (Space)">PAUSE</button>
+        <button class="t-btn" id="nextReelBtn" title="Next Style (→)">NEXT →</button>
+        <div class="scrubber" id="scrubber" title="Seek">
+          <div class="scrubber-track"><div class="scrubber-fill" id="scrubberFill"></div></div>
+        </div>
+        <span class="timecode" id="timecode">00:00:00</span>
+        <button class="t-btn" id="muteBtn" title="Toggle Audio (M)">SOUND OFF</button>
+      </div>
+
+      <div class="stage-footer-specs">
+        <div class="spec-cell"><span class="spec-k">CAPTURE ENGINE</span><span class="spec-v">OMNI 1.2 FLASH</span></div>
+        <div class="spec-cell"><span class="spec-k">CONTINUITY</span><span class="spec-v">START+END DUAL-LOCK</span></div>
+        <div class="spec-cell"><span class="spec-k">SOUNDSTAGE</span><span class="spec-v">48KHZ NATIVE FOLEY</span></div>
+        <div class="spec-cell"><span class="spec-k">SHORTCUTS</span><span class="spec-v">← → · SPACE · M · C</span></div>
+      </div>
+    </div>
+
+    <aside class="dossier">
+      <div class="dossier-head">
+        <div class="dossier-num" id="dosNum">01</div>
+        <div class="dossier-prov" id="dosProv">BLUR STUDIO · FINCHER<br>BAD TRAVELLING</div>
+      </div>
+      <div>
+        <div class="dossier-title-cn" id="dosTitleCn">超写实电影级 3D CGI</div>
+        <div class="dossier-title-en" id="dosTitleEn">Ultra-Photorealistic Dark 3D CGI</div>
+      </div>
+      <div class="dossier-story">
+        <span>8-Second Showcase Micro-Story</span>
+        <div id="dosStory"></div>
+      </div>
+      <div class="dna-list">
+        <div class="dna-item"><b>Visual DNA</b><span id="dosDna"></span></div>
+        <div class="dna-item"><b>Pipeline</b><span id="dosRoute"></span></div>
+      </div>
+      <div class="prompt-mini">
+        <div class="prompt-mini-bar">
+          <span style="font-family:var(--font-mono);font-size:9.5px;letter-spacing:0.15em;color:var(--stone)">PURE STYLE PROMPT</span>
+          <div class="lang-switch">
+            <button class="lang-tab active" data-lang="en">EN</button>
+            <button class="lang-tab" data-lang="zh">中文</button>
+          </div>
+        </div>
+        <div class="prompt-mini-body" id="dosPrompt"></div>
+      </div>
+      <div class="dossier-actions">
+        <button class="btn-copy-main" id="dosCopyBtn">Copy Prompt · [C]</button>
+        <button class="btn-inspect" id="dosInspectBtn">Darkroom ↗</button>
+      </div>
+    </aside>
+  </section>
+
+  <!-- 35mm Sprocket Filmstrip -->
+  <section class="filmstrip-wrap" aria-label="35mm Filmstrip Reel Selector">
+    <div class="sprockets"></div>
+    <div class="filmstrip-track" id="filmstrip"></div>
+    <div class="sprockets bottom"></div>
+  </section>
+
+  <!-- Complete 14-Style Catalog -->
+  <section aria-label="Complete 14-Style Archive">
+    <div class="catalog-header">
+      <div>
+        <div class="masthead-eyebrow" style="margin-bottom:6px">COMPLETE INDEX · HOVER ANY REEL FOR LIVE PLAYBACK</div>
+        <h2>The Archival <em>Contact Sheet</em></h2>
+      </div>
+      <div class="catalog-controls">
+        <input class="search-input" id="searchInput" type="search" placeholder="Search style / studio... [/]">
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="pills" id="filterPills">
+        <button class="pill active" data-cat="all">All 14 Reels</button>
+        <button class="pill" data-cat="base">Core 01–06</button>
+        <button class="pill" data-cat="adv">NAS Archive 07–14</button>
+        <button class="pill" data-cat="2d">2D / 2.5D Painterly</button>
+        <button class="pill" data-cat="3d">3D / Clay / Miniature</button>
+      </div>
+      <div class="view-switch" role="group" aria-label="Catalog View Mode">
+        <button class="view-btn active" data-view="gallery">Gallery</button>
+        <button class="view-btn" data-view="ledger">Spine Ledger</button>
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <div class="ledger" id="spineLedger"></div>
+  </section>
+  </div><!-- /#viewScreening -->
+
+  <!-- =========================================================
+       VIEW 02 · DIRECTOR × PRODUCER 10-DIMENSION PLAYBOOK
+       ========================================================= -->
+  <div class="page-view" id="viewPlaybook" aria-label="Director and Producer 10-Dimension Playbook">
+    <section class="masthead">
+      <div>
+        <div class="masthead-eyebrow">PRODUCTION BIBLE · TEN DEPARTMENTS · GREENLIGHT PROTOCOL</div>
+        <h1>The Director’s &amp; Producer’s <em>Playbook.</em></h1>
+        <p class="masthead-cn">《爱、死亡和机器人》电影导演 × 执行制片人 10 大部门实战方法论 —— 从剧作节拍、角色锚点、五大运镜、四层混音到 S/A/B 预算路由与开拍 10 问闸门，直接联动 14 大纯画风放映厅。</p>
+      </div>
+      <div class="masthead-stats">
+        <div class="stat"><span class="stat-val">10</span><span class="stat-lbl">Departments</span></div>
+        <div class="stat"><span class="stat-val">04</span><span class="stat-lbl">Greenlight Gates</span></div>
+        <div class="stat"><span class="stat-val" id="pbHeroCheckStat">0/10</span><span class="stat-lbl">Slate Ready</span></div>
+      </div>
+    </section>
+
+    <div class="pb-toolbar" id="pbToolbar">
+      <div class="pb-tabs" id="pbTabs">
+        <button class="pb-tab active" data-sec="all" type="button">ALL 10</button>
+        <button class="pb-tab" data-sec="s1" type="button">01 剧作与节拍</button>
+        <button class="pb-tab" data-sec="s2" type="button">02 角色与美术</button>
+        <button class="pb-tab" data-sec="s3" type="button">03 运镜与布光</button>
+        <button class="pb-tab" data-sec="s4" type="button">04 剪辑与转场</button>
+        <button class="pb-tab" data-sec="s5" type="button">05 声音与配乐</button>
+        <button class="pb-tab" data-sec="s6" type="button">06 表演与节奏</button>
+        <button class="pb-tab" data-sec="s7" type="button">07 预算与闸门</button>
+        <button class="pb-tab" data-sec="s8" type="button">08 开拍质检</button>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button class="mini-btn" id="pbOpenSkillBtn" type="button">Playbook SKILL.md</button>
+      </div>
+    </div>
+
+    <div class="pb-stack">
+      <!-- DIM 01 · Story & Screenplay -->
+      <section class="pb-plate" data-pb-sec="s1" id="playbook-s1">
+        <div class="pb-head">
+          <div class="pb-head-title">
+            <span class="pb-num">01</span>
+            <h2>故事与剧作结构 <small>Story &amp; Screenplay</small></h2>
+          </div>
+          <span class="pb-dept">DEVELOPMENT · SCREENWRITING</span>
+        </div>
+        <div class="pb-callout">
+          <strong>短片第一铁律：</strong>短片不是长片的缩水版，而是 <code>1 个高概念规则（What If）</code> × <code>1 个不可调和的冲突</code> × <code>1 次终局认知重构</code> 的极致爆破。能用画面和声音演的，绝不写一句废话台词。
+        </div>
+        <div>
+          <div class="pb-beat-label">COMPRESSED TIMELINE · 分秒级压缩节拍轴（3 分钟 AI 短片 / 10 分钟完整短片对照）</div>
+          <div class="pb-beat-bar">
+            <div class="pb-beat-seg" style="width:12%;background:rgba(207,53,43,0.26)"><b>0–10%</b><span>强钩子入戏</span></div>
+            <div class="pb-beat-seg" style="width:23%;background:rgba(110,158,194,0.20)"><b>10–35%</b><span>视觉立规则（不念设定）</span></div>
+            <div class="pb-beat-seg" style="width:38%;background:rgba(215,168,99,0.22)"><b>35–75%</b><span>高频危机翻面（30–90s 升级）</span></div>
+            <div class="pb-beat-seg" style="width:17%;background:rgba(156,130,191,0.22)"><b>75–92%</b><span>感官 / 道德高潮</span></div>
+            <div class="pb-beat-seg" style="width:10%;background:rgba(109,168,141,0.24)"><b>92–100%</b><span>反转余韵</span></div>
+          </div>
+        </div>
+        <div class="pb-grid-3">
+          <div class="pb-card">
+            <h3><span class="pb-stamp crimson">P1</span>认知颠覆 / 现实塌陷</h3>
+            <p>前 85% 让观众完全相信主角所见为真，终局撕碎现实表象（《裂缝之外》《溺水巨人》）。</p>
+            <div class="reel-jump-row"><button class="reel-jump" data-jump-reel="10" type="button">▶ Reel 10 · Swarm</button></div>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp slate">P2</span>莫比乌斯死循环</h3>
+            <p>追杀与反杀在结局严丝合缝闭环，猎人与猎物互换宿命（《证人》）。</p>
+            <div class="reel-jump-row"><button class="reel-jump" data-jump-reel="02" type="button">▶ Reel 02 · The Witness</button></div>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp">P3</span>封闭空间道德博弈</h3>
+            <p>密闭容器 + 外部死局 + 群体投票背叛，用极小场景榨出极大人性张力（《差劲旅行》）。</p>
+            <div class="reel-jump-row"><button class="reel-jump" data-jump-reel="01" type="button">▶ Reel 01 · Bad Travelling</button></div>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp sage">P4</span>上帝视角荒诞讽刺</h3>
+            <p>用极度冷静/微小/局外视角，把人类傲慢与灾变拍成冷面喜剧（《迷你亡灵之夜》《自动化客户服务》）。</p>
+            <div class="reel-jump-row">
+              <button class="reel-jump" data-jump-reel="05" type="button">▶ Reel 05 · Mini Dead</button>
+              <button class="reel-jump" data-jump-reel="14" type="button">▶ Reel 14 · ACS</button>
+            </div>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp">P5</span>存在主义诗意寓言</h3>
+            <p>弱化正反派对抗，用一段旅程或演化追问“何为自我与真实”（《齐马蓝》《机器的脉动》）。</p>
+            <div class="reel-jump-row">
+              <button class="reel-jump" data-jump-reel="03" type="button">▶ Reel 03 · Zima Blue</button>
+              <button class="reel-jump" data-jump-reel="04" type="button">▶ Reel 04 · Pulse</button>
+            </div>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp crimson">P6 &amp; P7</span>无台词感官 / 切面奇观</h3>
+            <p>零对白全靠肢体与声场驱动欲望（《吉巴罗》），或只切最生猛的一战让观众脑补宏大世界（《杀戮小队》）。</p>
+            <div class="reel-jump-row">
+              <button class="reel-jump" data-jump-reel="12" type="button">▶ Reel 12 · Jibaro</button>
+              <button class="reel-jump" data-jump-reel="09" type="button">▶ Reel 09 · Kill Team</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIM 02 & 03 · Character & Art Direction -->
+      <section class="pb-plate" data-pb-sec="s2" id="playbook-s2">
+        <div class="pb-head">
+          <div class="pb-head-title">
+            <span class="pb-num">02—03</span>
+            <h2>角色视觉锚点 × 美术指导与色彩脚本 <small>Character &amp; Color Script</small></h2>
+          </div>
+          <span class="pb-dept">ART DIRECTION · CHARACTER DESIGN</span>
+        </div>
+        <div class="pb-grid-2">
+          <div class="pb-card">
+            <h3><span class="pb-stamp slate">CHARACTER</span>“3 秒识人”剪影与 AI 锁脸铁律</h3>
+            <ul>
+              <li><strong>纯黑剪影测试</strong>：去掉一切细节只剩黑影，仍能一眼认出角色（比例、头型、标志物）。</li>
+              <li><strong>人设反差公式</strong>：外壳身份 × 性格/处境强烈反差（老农 × 杀鼠机甲、萌机器人 × 毒舌橘猫）。</li>
+              <li><strong>3–4 个视觉锚点锁死</strong>：固定服装主色、1 件标志道具、1 处独特局部特征、1 个招牌微动作。开拍前先出三视图定妆卡。</li>
+            </ul>
+            <div class="reel-jump-row">
+              <button class="reel-jump" data-jump-reel="06" type="button">▶ Reel 06 · Three Robots</button>
+              <button class="reel-jump" data-jump-reel="11" type="button">▶ Reel 11 · Mason's Rats</button>
+            </div>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp">COLOR SCRIPT</span>形式服从主题 + 70/20/10 色彩脚本</h3>
+            <ul>
+              <li><strong>画风即叙事</strong>：选画风必须匹配故事内核（消费讽刺 → 软胶潮玩 3D；未知恐惧 → 厚涂油画隐去细节；欲望虚妄 → 写实珠玉撞粗犷油画背景）。</li>
+              <li><strong>70 / 20 / 10 色盘法则</strong>：70% 主情绪基底色 + 20% 环境过渡色 + 10% 高饱和叙事强调色（只给关键人物/危机/希望）。</li>
+              <li><strong>画风与场景解耦</strong>：直接调用 <code>ldr-visual-styles</code> 14 套纯画风公式，严禁把原片道具硬编码进新题材。</li>
+            </ul>
+            <div class="reel-jump-row">
+              <button class="reel-jump" data-jump-reel="07" type="button">▶ Reel 07 · Tall Grass</button>
+              <button class="reel-jump" data-jump-reel="13" type="button">▶ Reel 13 · Ice</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIM 04 & 05 · Cinematography & Lighting -->
+      <section class="pb-plate" data-pb-sec="s3" id="playbook-s3">
+        <div class="pb-head">
+          <div class="pb-head-title">
+            <span class="pb-num">04—05</span>
+            <h2>摄影运镜五大流派 × 以暗作画布光法 <small>Cinematography &amp; Lighting</small></h2>
+          </div>
+          <span class="pb-dept">DIRECTOR OF PHOTOGRAPHY · GAFFER</span>
+        </div>
+        <div class="pb-table-wrap">
+          <table class="pb-table">
+            <thead>
+              <tr>
+                <th style="width:190px">运镜流派 / 样片跳转</th>
+                <th style="width:190px">核心调度动作</th>
+                <th>叙事情绪功能</th>
+                <th style="width:270px">AI 镜头锚点（点击复制）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. 拟真手持失控派</strong><br><button class="reel-jump" data-jump-reel="02" type="button">▶ 02 证人</button><button class="reel-jump" data-jump-reel="12" type="button">▶ 12 吉巴罗</button></td>
+                <td>急甩镜、突兀急推拉、荷兰倾斜角、贴身跑酷跟拍、拉焦呼吸</td>
+                <td>制造焦虑、窒息、失控逃亡与感官过载</td>
+                <td><button class="copy-chip" data-copy="erratic handheld, whip pan, shallow racking focus" type="button">erratic handheld, whip pan, shallow racking focus</button></td>
+              </tr>
+              <tr>
+                <td><strong>2. 手术刀空间调度派</strong><br><button class="reel-jump" data-jump-reel="01" type="button">▶ 01 差劲旅行</button></td>
+                <td>克制匀速轨道平推、严守 180° 轴线、人物精准落点、压迫近景</td>
+                <td>锁死密室地理，强化心理博弈与无路可逃感</td>
+                <td><button class="copy-chip" data-copy="controlled slow dolly push-in, locked spatial blocking" type="button">controlled slow dolly push-in, locked spatial blocking</button></td>
+              </tr>
+              <tr>
+                <td><strong>3. 几何对称禅意派</strong><br><button class="reel-jump" data-jump-reel="03" type="button">▶ 03 齐马蓝</button><button class="reel-jump" data-jump-reel="13" type="button">▶ 13 冰</button></td>
+                <td>工整中心对称、建筑线条切割、缓慢平移、速率由快渐慢</td>
+                <td>宿命感、孤独感、存在主义沉思与宏大史诗</td>
+                <td><button class="copy-chip" data-copy="symmetrical architectural framing, slow lateral pan" type="button">symmetrical architectural framing, slow lateral pan</button></td>
+              </tr>
+              <tr>
+                <td><strong>4. 移轴微缩上帝派</strong><br><button class="reel-jump" data-jump-reel="05" type="button">▶ 05 迷你亡灵</button></td>
+                <td>高位固定俯拍、极端移轴微距浅景深、终局无限拉远至星河</td>
+                <td>荒诞黑色幽默、上帝视角俯瞰人类渺小</td>
+                <td><button class="copy-chip" data-copy="high-angle tilt-shift miniature diorama, locked overhead" type="button">high-angle tilt-shift miniature diorama, locked overhead</button></td>
+              </tr>
+              <tr>
+                <td><strong>5. 贴身动作奇观派</strong><br><button class="reel-jump" data-jump-reel="09" type="button">▶ 09 杀戮小队</button></td>
+                <td>过肩贴身跟拍、低机位仰拍造巨物压迫、速度曲线抽帧变速</td>
+                <td>硬核动作冲击、速度张力与怪兽尺度压迫</td>
+                <td><button class="copy-chip" data-copy="dynamic low-angle tracking shot, speed-ramp impact" type="button">dynamic low-angle tracking shot, speed-ramp impact</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pb-grid-2">
+          <div class="pb-card">
+            <h3><span class="pb-stamp">LIGHTING</span>以暗作画（Painting with Darkness）</h3>
+            <ul>
+              <li><strong>敢留 60% 暗部</strong>：把光只打在叙事焦点（眼神、手、关键道具）上，拒绝均匀“棚拍大白光”。</li>
+              <li><strong>实用光源驱动</strong>：光线必须来自画内动机（提灯、屏幕、车灯、炉火、生物荧光、窗缝月光）。</li>
+              <li><strong>冷暖色温对冲 + 细轮廓光</strong>：暖点光撞冷暗部建立心理反差，背侧轮廓光把主体从黑影里剥离。</li>
+            </ul>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp slate">OPTICS</span>6 招消除“AI / CG 塑料感”</h3>
+            <ul>
+              <li>主动注入：<strong>变形宽银幕眩光</strong>、轻微边缘色散、焦点呼吸效应、空气薄雾/微尘、180° 快门自然动态模糊。</li>
+              <li>终期全片叠一层<strong>统一的 35mm 胶片颗粒或画布纹理</strong>，把各镜画面熔成同一部电影。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIM 06 · Editing -->
+      <section class="pb-plate" data-pb-sec="s4" id="playbook-s4">
+        <div class="pb-head">
+          <div class="pb-head-title">
+            <span class="pb-num">06</span>
+            <h2>剪辑节奏与拯救 AI 拼贴感的三大电影术 <small>Editing &amp; Pacing</small></h2>
+          </div>
+          <span class="pb-dept">POST-PRODUCTION · EDITING</span>
+        </div>
+        <div class="pb-grid-3">
+          <div class="pb-card">
+            <h3><span class="pb-stamp crimson">J-CUT / L-CUT</span>声画错位无缝缝合</h3>
+            <p>下一镜的环境音、脚步或重音提前 <strong>0.5–1.2 秒</strong> 进场再切画面（J-Cut），或上镜尾音延续到下镜反应特写（L-Cut）——瞬间消灭 8 秒 AI 分段的 PPT 割裂感。</p>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp slate">INSERT SHOT</span>1 秒细节插镜救场</h3>
+            <p>两段 AI 镜头人物姿态微有跳变时，中间插入 <strong>1–1.5 秒局部特写</strong>（握拳、踩水、仪表亮红灯、眼神微缩），观众大脑会自动补全动作连续性。</p>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp">BREATHING WAVE</span>快中见慢的节奏波浪</h3>
+            <p>建立镜 3–5 秒 → 叙事推进 2–4 秒 → 高潮快切 0.8–1.8 秒 → <strong>在最震撼一击前刻意静音留白 0.5 秒</strong>，形成压倒性情绪爆破。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIM 07 · Sound Design & Score -->
+      <section class="pb-plate" data-pb-sec="s5" id="playbook-s5">
+        <div class="pb-head">
+          <div class="pb-head-title">
+            <span class="pb-num">07</span>
+            <h2>声音设计、拟音与配乐（占电影感 50%） <small>Four-Layer Audio Mix</small></h2>
+          </div>
+          <span class="pb-dept">SOUND DESIGN · COMPOSER</span>
+        </div>
+        <div class="pb-mixer">
+          <div class="pb-track">
+            <div class="pb-track-name"><span class="pb-stamp">CH 01 · AMBIENCE</span><strong>底层环境音床</strong></div>
+            <div class="pb-track-desc">雨夜、船舱木头吱呀、城市低频嗡鸣、深空闷响——定义空间大小与湿度。</div>
+            <div class="pb-track-rule"><strong>铁律：</strong>必须跨镜头贯穿整个场景，绝不能每 8 秒断一次。</div>
+          </div>
+          <div class="pb-track t2">
+            <div class="pb-track-name"><span class="pb-stamp sage">CH 02 · FOLEY</span><strong>高密度贴耳拟音</strong></div>
+            <div class="pb-track-desc">布料摩擦、金属刮擦、鞋底碎石、呼吸吞咽、电机伺服声——赋予画面“触觉重量”。</div>
+            <div class="pb-track-rule"><strong>铁律：</strong>画风越抽象/风格化，拟音越要写实细腻。</div>
+          </div>
+          <div class="pb-track t3">
+            <div class="pb-track-name"><span class="pb-stamp slate">CH 03 · SUBJECTIVE</span><strong>心理主观声场</strong></div>
+            <div class="pb-track-desc">耳鸣高频啸叫、心跳低频重击、水下闷响、<strong>瞬间全轨抽空静音（Audio Drop-out）</strong>。</div>
+            <div class="pb-track-rule"><strong>神技：</strong>《吉巴罗》式主观声场，比台词更直击生理恐惧。</div>
+          </div>
+          <div class="pb-track t4">
+            <div class="pb-track-name"><span class="pb-stamp crimson">CH 04 · SCORE</span><strong>配乐与主题动机</strong></div>
+            <div class="pb-track-desc">极简低频脉冲托底 + 1 段 4–8 小节主题动机变奏，或惨烈时刻配轻快复古曲造黑色反差。</div>
+            <div class="pb-track-rule"><strong>铁律：</strong>克制留白！严禁从头到尾铺廉价史诗罐头 BGM。</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIM 08 · Performance & Animation Cadence -->
+      <section class="pb-plate" data-pb-sec="s6" id="playbook-s6">
+        <div class="pb-head">
+          <div class="pb-head-title">
+            <span class="pb-num">08</span>
+            <h2>表演指导与 AI 单镜头动作负荷铁律 <small>Performance &amp; Cadence</small></h2>
+          </div>
+          <span class="pb-dept">DIRECTING · ANIMATION</span>
+        </div>
+        <div class="pb-grid-3">
+          <div class="pb-card">
+            <h3><span class="pb-stamp slate">REALISTIC</span>微表情胜过嘶吼</h3>
+            <p>眼神躲闪、眨眼频率、喉结吞咽、肩膀微僵——克制微动作在 AI 视频中还原度极高且极具电影高级感；大喊大叫反而最容易面部崩坏。</p>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp">STYLIZED</span>顿点与抽帧出喜剧</h3>
+            <p>善用 <strong>0.5 秒冷面停顿（Comedic Beat）</strong> 与抽帧节奏（<code>12fps stepped</code> / <code>stop-motion cadence</code>），讽刺喜剧节奏翻倍。</p>
+            <div class="reel-jump-row"><button class="reel-jump" data-jump-reel="08" type="button">▶ Reel 08 · Clay Stop-Motion</button></div>
+          </div>
+          <div class="pb-card">
+            <h3><span class="pb-stamp crimson">AI IRON LAW</span>单镜“1 动作 + 1 转折”</h3>
+            <p>每条 5–8 秒 AI 镜头只安排 <strong>1 个明确物理主动作 + 1 次视线/微表情转折</strong>。绝不塞 3 个连续大动作——用拆镜和剪辑解决复杂戏。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIM 09 · Producer Budget & Greenlight Gates -->
+      <section class="pb-plate" data-pb-sec="s7" id="playbook-s7">
+        <div class="pb-head">
+          <div class="pb-head-title">
+            <span class="pb-num">09</span>
+            <h2>制片人视角：S/A/B 预算分层与四道绿灯闸门 <small>Executive Producer Pipeline</small></h2>
+          </div>
+          <span class="pb-dept">PRODUCING · PIPELINE ROUTING</span>
+        </div>
+        <div class="pb-table-wrap">
+          <table class="pb-table">
+            <thead>
+              <tr>
+                <th style="width:140px">镜头等级</th>
+                <th style="width:95px">全片占比</th>
+                <th>镜头类型</th>
+                <th>AI 军火库最优路由</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="pb-stamp crimson">S 级英雄镜</span></td>
+                <td><strong>15–20%</strong></td>
+                <td>开场定调奇观、核心大特写、高难打斗/舞蹈、终局反转定格</td>
+                <td>Antigravity 精修首尾帧双锁 + <strong>LibTV</strong>（<code>MAGI-2</code> / <code>Kling 3.0</code> / <code>Seedance 2.5</code> / <code>HappyWan</code>）</td>
+              </tr>
+              <tr>
+                <td><span class="pb-stamp">A 级主叙事</span></td>
+                <td><strong>50–55%</strong></td>
+                <td>常规角色交互、中近景表演、情绪推进镜</td>
+                <td>Antigravity 垫三视图出首帧 + <strong>Google Flow Ultra</strong>（<code>Omni 1.2 Flash</code>，仅 24 点/8 秒含 48kHz 原声）</td>
+              </tr>
+              <tr>
+                <td><span class="pb-stamp sage">B 级氛围插镜</span></td>
+                <td><strong>25–30%</strong></td>
+                <td>环境建立空镜、手/道具细节 Insert Shot、过渡镜头</td>
+                <td><strong>RTX 5080 ComfyUI 本地</strong>（<code>LTX-2.5</code> / <code>Wan 2.2</code>，0 边际成本无限抽卡）或 Google Flow</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pb-grid-4">
+          <div class="pb-gate">
+            <span class="pb-stamp crimson" style="align-self:flex-start">GATE 01</span>
+            <strong>动态分镜 Animatic</strong>
+            <p>先拿静态分镜图 + 临时配音/音效剪出全片节奏。不花 1 分视频算力先验证故事成立！</p>
+          </div>
+          <div class="pb-gate g2">
+            <span class="pb-stamp slate" style="align-self:flex-start">GATE 02</span>
+            <strong>Look-Dev 压力测试</strong>
+            <p>出三视图后只测 2 个跨场景镜，核验人脸锚点与手绘笔触不漂移再放行量产。</p>
+          </div>
+          <div class="pb-gate g3">
+            <span class="pb-stamp" style="align-self:flex-start">GATE 03</span>
+            <strong>逐镜抽帧 QC</strong>
+            <p>每条成片用 <code>ffmpeg</code> 抽 2×2 动态帧肉眼检查穿帮、轴线与起止姿态衔接。</p>
+          </div>
+          <div class="pb-gate g4">
+            <span class="pb-stamp sage" style="align-self:flex-start">GATE 04</span>
+            <strong>精剪混音与统一调色</strong>
+            <p>J/L-Cut 缝合 + 贯穿环境音床 + 四层混音 + 统一 Lut 颗粒，彻底抹平 AI 拼贴感。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIM 10 · Interactive Pre-Shoot Greenlight Checklist -->
+      <section class="pb-plate" data-pb-sec="s8" id="playbook-s8">
+        <div class="pb-head">
+          <div class="pb-head-title">
+            <span class="pb-num">10</span>
+            <h2>开拍前 10 问交互质检清单 <small>Pre-Production Greenlight Slate</small></h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="pb-dept" id="pbCheckProgress">COMPLETED 0 / 10</span>
+            <button class="mini-btn" id="pbResetChecksBtn" type="button">Reset</button>
+          </div>
+        </div>
+        <div class="pb-progress-bar"><div class="pb-progress-fill" id="pbProgressFill"></div></div>
+        <div class="pb-checklist" id="pbChecklist"></div>
+      </section>
+    </div>
+  </div><!-- /#viewPlaybook -->
+
+  <!-- =========================================================
+       VIEW 03 · CINEMA PIPELINE v2.0 & FIVE STARS FEATURETTE
+       ========================================================= -->
+  <div class="page-view" id="viewPipeline" aria-label="Google Flow Cinema Pipeline v2.0 and Five Stars Featurette">
+    <section class="masthead">
+      <div>
+        <div class="masthead-eyebrow">END-TO-END AI FEATURETTE STUDIO · PIPELINE V2.0 · VERIFIED ON TWO 8–9 MIN FILMS</div>
+        <h1>From Script to <em>1080p Master</em>.</h1>
+        <p class="masthead-cn"><code>google-flow-cinema-pipeline v2.0</code> 全链路实战展映 —— 以 Style 06 原创 8 分 26 秒短片《FIVE STARS / 五星好评》为实拍样本：Antigravity/Codex 定妆、VoxCPM2 MLX 4-bit 六角色英文配音、Google Flow 原生角色防卡死批产、Flow Music 五幕原声、Anime4K 1080p 超分与自适应双语母带。</p>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <button class="mini-btn solid" id="pipeOpenSkillBtn" type="button">Read Pipeline v2.0 SKILL.md</button>
+        <button class="mini-btn" type="button" data-jump-reel="06">Inspect Style 06 Reel →</button>
+      </div>
+    </section>
+
+    <!-- Featured Film Screening: FIVE STARS -->
+    <div class="pipe-hero-grid">
+      <div class="pipe-video-frame">
+        <video id="fiveStarsTrailer" controls preload="metadata" playsinline poster="media/fivestars/stills/still_act1.jpg">
+          <source src="media/fivestars/FIVE_STARS_Trailer_720p.mp4" type="video/mp4">
+        </video>
+        <div class="pipe-video-bar">
+          <span>FEATURETTE HIGHLIGHT REEL · 73s · 720P FASTSTART</span>
+          <span>VOXCPM2 ENGLISH DUB + BILINGUAL SUBS + 5-ACT SCORE</span>
+        </div>
+      </div>
+
+      <aside class="pipe-dossier">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.16em;color:var(--kodak)">FEATURETTE CASE STUDY · STYLE 06 PBR 3D</div>
+        <div style="font-family:var(--font-display);font-size:30px;line-height:1.1;color:var(--parchment)">FIVE STARS <span style="font-family:var(--font-sans);font-size:16px;color:var(--stone);font-weight:400">五星好评</span></div>
+        <p style="font-size:13px;line-height:1.65;color:rgba(242,239,232,0.8);margin:0">
+          人类灭绝 300 年后，两台复古考古机器人扫描一杯末日最后 17 秒下单的石化珍珠奶茶，意外触发“不给五星好评绝不放人”的太阳能门店系统，招来断腿外卖骑手疯狂逼单，并揭开人类灭绝前最温柔又荒诞的真相。
+        </p>
+        <div class="pipe-spec-list">
+          <div class="pipe-spec-item"><span class="pipe-spec-k">Full Master</span><span class="pipe-spec-v">8m 26s · 40 Shots · 1080p</span></div>
+          <div class="pipe-spec-item"><span class="pipe-spec-k">Voice Engine</span><span class="pipe-spec-v">VoxCPM2-4bit MLX (6 Cast)</span></div>
+          <div class="pipe-spec-item"><span class="pipe-spec-k">Video Engine</span><span class="pipe-spec-v">Flow Omni 1.2 Flash (12s)</span></div>
+          <div class="pipe-spec-item"><span class="pipe-spec-k">Score &amp; Mix</span><span class="pipe-spec-v">Flow Music 5-Act · -16 LUFS</span></div>
+        </div>
+        <div style="font-size:12px;line-height:1.6;color:var(--stone)">
+          <strong style="color:var(--parchment)">为什么零穿帮：</strong>Google Flow 视频阶段锁死纯环境拟音（Zero Speech），全部 54 句英文台词交由本地 VoxCPM2 两阶段克隆＋分角色声学 EQ 接管，配合 54 处余弦平滑自动避让与 Swift 自适应中英双语字幕。
+        </div>
+      </aside>
+    </div>
+
+    <!-- 8-Phase Pipeline v2.0 Architecture -->
+    <div class="pipe-section-head">
+      <h2>8-Phase Production Pipeline <em>v2.0</em></h2>
+      <span>REPRODUCIBLE END-TO-END WORKFLOW</span>
+    </div>
+    <div class="pipe-phase-grid">
+      <div class="pipe-phase-card">
+        <div class="pipe-phase-num">PHASE 01 · SCREENPLAY</div>
+        <div class="pipe-phase-title">5 幕结构化分镜清单</div>
+        <div class="pipe-phase-desc">40–44 镜 <code>shots_manifest.json</code>：锁定纯画风 DNA、每镜 ≤3 角色/场景素材、逐句英文对白与中文翻译、并写死 Flow 纯 Foley 拟音纪律。</div>
+        <div class="pipe-phase-tag">shots_manifest.json</div>
+      </div>
+      <div class="pipe-phase-card">
+        <div class="pipe-phase-num">PHASE 02 · LOOK-DEV</div>
+        <div class="pipe-phase-title">定妆照与原生角色绑定</div>
+        <div class="pipe-phase-desc">Antigravity / Codex 零积分生成角色三视图与主场景；注册至 Google Flow 原生「角色」库与「上传内容」，确保跨 40 镜零脸崩。</div>
+        <div class="pipe-phase-tag">Antigravity · Codex · Flow Characters</div>
+      </div>
+      <div class="pipe-phase-card">
+        <div class="pipe-phase-num">PHASE 03 · VOXCPM2 MLX</div>
+        <div class="pipe-phase-title">多角色本地英文配音</div>
+        <div class="pipe-phase-desc">Apple M4 跑 <code>VoxCPM2-4bit</code>（~2.3 GB 内存）：Stage 1 Voice Design 铸造 6 角色基准声线 → Stage 2 Reference Cloning + 情绪指令 + 分角色声学 EQ。</div>
+        <div class="pipe-phase-tag">scripts/generate_voices_voxcpm.py</div>
+      </div>
+      <div class="pipe-phase-card">
+        <div class="pipe-phase-num">PHASE 04 · ANTI-HANG BATCH</div>
+        <div class="pipe-phase-title">防风控防假死批产 + 双 QC</div>
+        <div class="pipe-phase-desc">严格 2 并发 / 10s 间距 / 18s 冷却；<code>清除提示</code> + <code>搜索资源</code> 精准选材 + 每 3 组自动回收标签页防卡死；40 格视觉总览＋拟音听检双闸门。</div>
+        <div class="pipe-phase-tag">scripts/flow_video_batch.mjs</div>
+      </div>
+      <div class="pipe-phase-card">
+        <div class="pipe-phase-num">PHASE 05 · 5-ACT SCORE</div>
+        <div class="pipe-phase-title">Flow Music 五幕纯器乐</div>
+        <div class="pipe-phase-desc">纯配器描述（禁作曲家/片名）生成每幕 2.5–3 分钟立体声原声（无需循环）；通过唯一属性标记首条 Take 解决同名双版下载冲突。</div>
+        <div class="pipe-phase-tag">scripts/flow_music_batch.mjs</div>
+      </div>
+      <div class="pipe-phase-card">
+        <div class="pipe-phase-num">PHASE 06 · NEURAL UPSCALE</div>
+        <div class="pipe-phase-title">M4 GPU 1080p 神经超分</div>
+        <div class="pipe-phase-desc"><code>mpv</code> + Anime4K v4.0.1 CNN GLSL + VideoToolbox 12 Mbps，单条 12s 镜仅 ~4 秒，40 镜 3 分钟全量无损感升至 1080p。</div>
+        <div class="pipe-phase-tag">scripts/upscale_anime4k_1080p.py</div>
+      </div>
+      <div class="pipe-phase-card">
+        <div class="pipe-phase-num">PHASE 07 · AUTOFIT SUBS</div>
+        <div class="pipe-phase-title">自适应防溢出双语字幕</div>
+        <div class="pipe-phase-desc">零依赖 macOS Swift CoreGraphics 渲染 1920×1080 电影卡片与逐句双语字幕，超宽英文字幕自动微缩字号与居中换行，零裁切。</div>
+        <div class="pipe-phase-tag">scripts/render_cards.swift</div>
+      </div>
+      <div class="pipe-phase-card">
+        <div class="pipe-phase-num">PHASE 08 · MASTER MIX</div>
+        <div class="pipe-phase-title">余弦避让与 -16 LUFS 母带</div>
+        <div class="pipe-phase-desc">Python 采样级余弦自动避让（绕开 FFmpeg 嵌套表达式深度崩溃）+ 超长句 <code>≤1.18×</code> 保音高微变速 + 轻胶片颗粒与广电标准封装。</div>
+        <div class="pipe-phase-tag">scripts/build_master_1080p.py</div>
+      </div>
+    </div>
+
+    <!-- 5-Act Flow Music Interactive Preview -->
+    <div class="pipe-section-head">
+      <h2>5-Act Bespoke Score Preview</h2>
+      <span>GOOGLE FLOW MUSIC · PURE INSTRUMENTAL</span>
+    </div>
+    <div class="pipe-scores-grid">
+      <div class="pipe-score-card">
+        <div class="pipe-phase-num">ACT I · ORDER #0404</div>
+        <div class="pipe-phase-title">悬疑拨弦爵士</div>
+        <div class="pipe-phase-desc">C Major · 104 BPM · 拨弦、木琴、单簧管</div>
+        <audio controls preload="none" class="pipe-score-audio" src="media/fivestars/scores/act1_preview.mp3"></audio>
+      </div>
+      <div class="pipe-score-card">
+        <div class="pipe-phase-num">ACT II · SATISFACTION</div>
+        <div class="pipe-phase-title">讽刺波萨诺瓦</div>
+        <div class="pipe-phase-desc">F Major · 118 BPM · 电梯爵士 × 弱音小号</div>
+        <audio controls preload="none" class="pipe-score-audio" src="media/fivestars/scores/act2_preview.mp3"></audio>
+      </div>
+      <div class="pipe-score-card">
+        <div class="pipe-phase-num">ACT III · FOUR STARS</div>
+        <div class="pipe-phase-title">疯狂大乐队追逐</div>
+        <div class="pipe-phase-desc">D Minor · 146 BPM · 疾走木琴 × 铜管切分</div>
+        <audio controls preload="none" class="pipe-score-audio" src="media/fivestars/scores/act3_preview.mp3"></audio>
+      </div>
+      <div class="pipe-score-card">
+        <div class="pipe-phase-num">ACT IV · LAST 17s</div>
+        <div class="pipe-phase-title">独奏钢琴与大提琴</div>
+        <div class="pipe-phase-desc">A Minor · 68 BPM · 毛毡钢琴 × 抒情大提琴</div>
+        <audio controls preload="none" class="pipe-score-audio" src="media/fivestars/scores/act4_preview.mp3"></audio>
+      </div>
+      <div class="pipe-score-card">
+        <div class="pipe-phase-num">ACT V · FIVE STARS</div>
+        <div class="pipe-phase-title">暖心管弦转欢快终章</div>
+        <div class="pipe-phase-desc">G Major · 92 BPM · 吉他弦乐 × 俏皮铜管收尾</div>
+        <audio controls preload="none" class="pipe-score-audio" src="media/fivestars/scores/act5_preview.mp3"></audio>
+      </div>
+    </div>
+
+    <!-- Character Look-Dev + Final Master Stills + 40-Shot QC -->
+    <div class="pipe-section-head">
+      <h2>Character Lock Sheets, 1080p Stills &amp; 40-Shot QC Grid</h2>
+      <span>CLICK ANY PLATE TO INSPECT IN DARKROOM</span>
+    </div>
+    <div class="pipe-gallery-5">
+      <div class="pipe-thumb-card" data-pipe-img="media/fivestars/refs/char_K04.jpg" data-pipe-cap="CHAR LOCK · K-04 (薄荷绿英式考古馆长)">
+        <img src="media/fivestars/refs/char_K04.jpg" alt="K-04 Character Sheet" loading="lazy">
+        <div class="pipe-thumb-cap">CHAR · K-04 考古馆长</div>
+      </div>
+      <div class="pipe-thumb-card" data-pipe-img="media/fivestars/refs/char_B99.jpg" data-pipe-cap="CHAR LOCK · B-99 (奶油橘微波炉胖墩)">
+        <img src="media/fivestars/refs/char_B99.jpg" alt="B-99 Character Sheet" loading="lazy">
+        <div class="pipe-thumb-cap">CHAR · B-99 暴躁胖墩</div>
+      </div>
+      <div class="pipe-thumb-card" data-pipe-img="media/fivestars/refs/char_R07.jpg" data-pipe-cap="CHAR LOCK · R-07 (亮黄断腿外卖骑手)">
+        <img src="media/fivestars/refs/char_R07.jpg" alt="R-07 Character Sheet" loading="lazy">
+        <div class="pipe-thumb-cap">CHAR · R-07 执念骑手</div>
+      </div>
+      <div class="pipe-thumb-card" data-pipe-img="media/fivestars/refs/loc_bobashop.jpg" data-pipe-cap="SET LOCK · 末日藤蔓废弃奶茶店（主战场）">
+        <img src="media/fivestars/refs/loc_bobashop.jpg" alt="Boba Shop Interior" loading="lazy">
+        <div class="pipe-thumb-cap">SET · 末日废弃奶茶店</div>
+      </div>
+      <div class="pipe-thumb-card" data-pipe-img="media/fivestars/refs/loc_street.jpg" data-pipe-cap="SET LOCK · 末日马卡龙商业街（终幕反转）">
+        <img src="media/fivestars/refs/loc_street.jpg" alt="Pastel Ruined Street" loading="lazy">
+        <div class="pipe-thumb-cap">SET · 末日马卡龙商业街</div>
+      </div>
+    </div>
+
+    <div class="pipe-gallery-3">
+      <div class="pipe-thumb-card" data-pipe-img="media/fivestars/stills/still_act1.jpg" data-pipe-cap="1080P MASTER · ACT I S02（石化珍珠奶茶激光扫描 + 自适应双语字幕）">
+        <img src="media/fivestars/stills/still_act1.jpg" alt="Act I Master Still" loading="lazy">
+        <div class="pipe-thumb-cap">1080P STILL · ACT I 激光扫描</div>
+      </div>
+      <div class="pipe-thumb-card" data-pipe-img="media/fivestars/stills/still_act4.jpg" data-pipe-cap="1080P MASTER · ACT IV S29（最后 17 秒订单备注全息投影）">
+        <img src="media/fivestars/stills/still_act4.jpg" alt="Act IV Master Still" loading="lazy">
+        <div class="pipe-thumb-cap">1080P STILL · ACT IV 最后 17 秒</div>
+      </div>
+      <div class="pipe-thumb-card" data-pipe-img="media/fivestars/stills/still_act5.jpg" data-pipe-cap="1080P MASTER · ACT V S39（47 家联名商铺自动续费神反转）">
+        <img src="media/fivestars/stills/still_act5.jpg" alt="Act V Master Still" loading="lazy">
+        <div class="pipe-thumb-cap">1080P STILL · ACT V 47 商铺反转</div>
+      </div>
+    </div>
+
+    <div class="pipe-qc-wide" data-pipe-img="media/fivestars/stills/qc_grid_40.jpg" data-pipe-cap="FULL 40-SHOT VISUAL QC CONTACT SHEET · S01—S40 ZERO CHARACTER/STYLE DRIFT">
+      <img src="media/fivestars/stills/qc_grid_40.jpg" alt="40-Shot Visual QC Grid" loading="lazy">
+      <div class="pipe-thumb-cap" style="display:flex;justify-content:space-between;align-items:center">
+        <span>40-SHOT VISUAL QC CONTACT SHEET（S01–S40 全片抽帧总览 · 零角色漂移）</span>
+        <span style="color:var(--kodak)">CLICK TO ENLARGE</span>
+      </div>
+    </div>
+  </div><!-- /#viewPipeline -->
+
+  <!-- Colophon / Vault Links -->
+  <footer class="colophon">
+    <div>
+      <h4>About This Vault</h4>
+      <p>独立沉淀的 AI 电影画风、导演方法论与端到端制片管线典藏库。所有 14 套 Prompt 均已完成<strong>画风与原片场景解耦</strong>，配套 <code>google-flow-cinema-pipeline v2.0</code> 可直接稳定量产 8–10 分钟双语成片。</p>
+    </div>
+    <div>
+      <h4>Bundled Skills &amp; Playbooks</h4>
+      <ul>
+        <li><a href="#screening" data-page-link="screening">01 · Screening Room（14 大纯画风放映厅）</a></li>
+        <li><a href="#playbook" data-page-link="playbook">02 · Director Playbook（10 维度导演制片手册）</a></li>
+        <li><a href="#pipeline" data-page-link="pipeline">03 · Cinema Pipeline v2.0 &amp;《五星好评》展映</a></li>
+        <li><a href="skills/ldr-visual-styles/SKILL.md" target="_blank">skills/ldr-visual-styles/SKILL.md（14 大纯画风 Skill）</a></li>
+        <li><a href="skills/ldr-director-playbook/SKILL.md" target="_blank">skills/ldr-director-playbook/SKILL.md（导演方法论 Skill）</a></li>
+        <li><a href="skills/google-flow-cinema-pipeline/SKILL.md" target="_blank">skills/google-flow-cinema-pipeline/SKILL.md（制片管线 v2.0 Skill）</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Screening Room Shortcuts</h4>
+      <ul>
+        <li><span class="kbd">←</span><span class="kbd">→</span> Switch Reel（切换前后画风）</li>
+        <li><span class="kbd">SPACE</span> Play / Pause（播放或暂停）</li>
+        <li><span class="kbd">M</span> Sound On / Off（开关原声拟音）</li>
+        <li><span class="kbd">C</span> Copy Active Prompt（一键复制）</li>
+        <li><span class="kbd">/</span> Search Archive（搜索画风）</li>
+      </ul>
+    </div>
+  </footer>
+</main>
+
+<!-- Floating Projector Preview for Spine Ledger -->
+<div class="hover-projector" id="hoverProjector"><img id="hoverProjImg" alt="Preview"></div>
+
+<!-- Darkroom Lightbox Modal -->
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <div class="modal-bar">
+      <span id="modalTitle">DARKROOM INSPECTOR · REEL 01</span>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button class="t-btn" id="modalPrevBtn">← PREV</button>
+        <button class="t-btn" id="modalNextBtn">NEXT →</button>
+        <button class="t-btn" id="modalCloseBtn">ESC · CLOSE</button>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast">PROMPT COPIED TO CLIPBOARD</div>
+
+<script>
+const STYLES = [
+  {
+    id: "01",
+    cats: ["base", "3d"],
+    cn: "超写实电影级 3D CGI",
+    en: "Ultra-Photorealistic Dark 3D CGI",
+    studio: "Blur Studio · David Fincher",
+    ref: "Bad Travelling",
+    tint: "212, 138, 62",
+    story: "深海高压潜水舱内，满脸冷汗的打捞员晃动手电筒扫过舷窗，漆黑深渊外一只巨型发光深海巨兽瞳孔缓缓睁开直视他。",
+    dna: "次表面散射皮肤与湿润微距织物 + 70% 以暗作画 + 单点实用暖光 + 35mm 变形宽银幕色散颗粒",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash · Seedance 2.5",
+    tags: ["以暗作画", "实用单光源", "35mm 变形宽银幕"],
+    promptEn: "Ultra-photorealistic dark 3D CGI cinema film still in the art style of Bad Travelling (Blur Studio / David Fincher). {SUBJECT}. Hyper-tactile subsurface scattering skin, damp fabric micro-fibers, condensation and weathered patina; extreme low-key painting with darkness lighting with 70% deep shadow and one motivated practical warm light carving crisp specular highlights. 35mm anamorphic cinema lens, ultra-shallow depth of field, subtle chromatic aberration and Kodak Vision3 500T film grain, no text, no watermark.",
+    promptZh: "电影级超写实暗黑 3D CGI 剧照（《差劲旅行》Blur/芬奇美学）。{主体与场景}。电影级次表面散射皮肤、潮湿织物微纤维与做旧包浆细节；极低调“以暗作画”布光，70% 画面沉入层次深影，仅靠单一画内实用暖光勾勒锐利高光。35mm 变形宽银幕浅景深、轻微色散与 Kodak 500T 胶片颗粒，无文字，无水印。"
+  },
+  {
+    id: "02",
+    cats: ["base", "2d"],
+    cn: "印象派手绘 2.5D",
+    en: "Impressionistic Hand-Painted 2.5D",
+    studio: "Pinkman.tv · Alberto Mielgo",
+    ref: "The Witness",
+    tint: "218, 68, 132",
+    story: "暴雨赛博霓虹夜，穿亮黄雨衣的年轻快递员在湿滑天台回头疾跑，纵身跃过霓虹深渊扑向对面青色招牌。",
+    dna: "3D 空间透视叠加粗犷 2D 油画/水粉笔触 + 高饱和品红/电青/琥珀霓虹撞色 + 拟真手持荷兰角",
+    route: "Antigravity 首尾双锁（防漂写实） · Google Flow Omni 1.2 Flash",
+    tags: ["手绘笔触 2.5D", "赛博撞色", "手持荷兰角"],
+    promptEn: "Expressive hand-painted 2.5D stylized animation film still in the art style of The Witness (Alberto Mielgo). {SUBJECT}. 3D architectural perspective aggressively wrapped in raw visible 2D oil and gouache brushstrokes, bold graphic color planes, explosive high-saturation cyberpunk magenta, electric cyan, and amber highlights across wet reflective surfaces. Dynamic handheld Dutch-angle energy, painted motion streaks, strictly preserve visible hand-painted brushwork, do NOT turn smooth photorealistic 3D, no text, no watermark.",
+    promptZh: "印象派手绘质感 2.5D 动画剧照（《证人》Alberto Mielgo 美学）。{主体与场景}。3D 空间透视结构上叠加粗犷清晰的 2D 油画与水粉手绘笔触，大胆块面色彩，湿润反光表面炸裂高饱和赛博品红、电光青与暖琥珀高光。动感手持荷兰角张力，严格保留可见手绘笔触，严禁变为光滑写实 3D，无文字，无水印。"
+  },
+  {
+    id: "03",
+    cats: ["base", "2d"],
+    cn: "极简欧漫扁平几何 2D",
+    en: "Minimalist Geometric Graphic-Novel 2D",
+    studio: "Passion Animation · Robert Valley",
+    ref: "Zima Blue",
+    tint: "42, 134, 245",
+    story: "无垠淡灰镜面盐湖与纯白巨拱下，修长几何孤影缓步轻触悬浮的“齐马蓝”立方体，水面荡开唯一一圈锐利蓝光涟漪。",
+    dna: "锐利粗黑硬墨线 + 修长棱角比例 + 大面积宁静平涂留白 + 唯一高饱和“齐马蓝”主题色点睛",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash（纯 2D 锁风格极稳）",
+    tags: ["极简几何 2D", "建筑对称", "单主题色"],
+    promptEn: "Minimalist European graphic-novel flat geometric 2D animation film still in the art style of Zima Blue (Robert Valley). {SUBJECT}. Razor-sharp bold black ink outlines, elongated angular stylized proportions, vast serene flat-colored architectural planes with subtle matte paper grain; restrained monochrome pale-grey and slate palette punctuated by ONE single high-saturation electric-blue focal accent. Perfectly symmetrical wide architectural framing, poetic existential stillness, strictly 2D flat graphic art, no 3D rendering, no text, no watermark.",
+    promptZh: "极简欧漫扁平几何 2D 动画剧照（《齐马蓝》Robert Valley 美学）。{主体与场景}。锐利粗黑硬墨线描边，修长棱角人物比例，大面积宁静平涂色块与细腻纸张肌理；克制的浅灰与冷岩灰单色基底上，仅以唯一一块高饱和“齐马蓝”作为视觉焦点。完美对称广角建筑构图与诗意留白，严格保持纯 2D 平面欧漫，无文字，无水印。"
+  },
+  {
+    id: "04",
+    cats: ["base", "2d"],
+    cn: "莫比乌斯 / 迷幻三渲二",
+    en: "Moebius Psychedelic Ligne-Claire",
+    studio: "Polygon Pictures · Moebius",
+    ref: "The Very Pulse of the Machine",
+    tint: "176, 118, 224",
+    story: "双月悬空的结晶紫沙丘上，复古橙白宇航服旅人停步仰望，风沙化作发光极光丝带环绕他螺旋升空。",
+    dna: "欧漫清线（Ligne Claire）细黑轮廓 + 硫磺黄/薰衣草紫/珊瑚粉渐变色带 + 诗意迷幻漫游感",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash / Vidu Q4",
+    tags: ["欧漫清线", "粉彩渐变", "太空诗意"],
+    promptEn: "Classic European Moebius ligne-claire psychedelic cel-shaded animation film still in the art style of The Very Pulse of the Machine. {SUBJECT}. Delicate clean fine black ink linework combined with flat atmospheric pastel gradients of sulfur-yellow, dusty lavender, coral pink, and deep cosmic indigo; surreal ethereal light bands and poetic sci-fi wonder. Strictly graphic ink-and-cel illustration aesthetic, do NOT turn photorealistic CGI, no text, no watermark.",
+    promptZh: "莫比乌斯清线迷幻三渲二动画剧照（《机器的脉动》美学）。{主体与场景}。精致利落的欧漫细黑清线轮廓叠加梦幻粉彩渐变色带（硫磺黄、薰衣草紫、珊瑚粉与深空靛蓝），超现实流动光带与诗意漫游气质。严格保持手绘墨线赛璐璐美学，严禁变为写实 CGI，无文字，无水印。"
+  },
+  {
+    id: "05",
+    cats: ["base", "3d"],
+    cn: "移轴微缩沙盘风",
+    en: "Tilt-Shift Miniature Diorama",
+    studio: "BUCK Studios",
+    ref: "Night of the Mini Dead",
+    tint: "102, 168, 214",
+    story: "阿尔卑斯雪谷石桥上，暖灯蒸汽小火车呼啸而过，山谷深处伸出巨型机械触手像捏玩具一样轻轻拎起一节车厢。",
+    dna: "135mm 长焦高位锁定俯拍 + 上下极浅移轴景深虚化 + 蚂蚁级 2% 微缩比例 + 加速定格玩具节奏",
+    route: "Antigravity 锁机位双帧 · Google Flow 5–8s 双锁",
+    tags: ["135mm 移轴", "HO 比例沙盘", "荒诞喜剧"],
+    promptEn: "Locked high-angle 135mm telephoto tilt-shift miniature diorama film still in the style of Night of the Mini Dead (BUCK Studios). {SUBJECT}. Extreme shallow optical tilt-shift bokeh heavily blurring the top and bottom frame edges so real architecture and ant-scale tiny figures (2% frame height) look like an intricate physical HO-scale tabletop model. Subdued realistic cinema daylight or moody twilight shadows, fine 35mm film grain, absurd deadpan miniature scale, no text, no watermark.",
+    promptZh: "高位移轴微缩沙盘电影剧照（《迷你亡灵之夜》BUCK 美学）。{主体与场景}。135mm 长焦高位锁定俯拍，画面上下缘极浅移轴景深强烈虚化，将建筑与蚂蚁级微小人物（占画面高度 2%）化作精致物理 HO 比例微缩模型沙盘。克制电影级自然光或暗夜冷暖反差，细腻 35mm 胶片颗粒，无文字，无水印。"
+  },
+  {
+    id: "06",
+    cats: ["base", "3d"],
+    cn: "风格化卡通讽刺 3D",
+    en: "Stylized Satirical PBR 3D",
+    studio: "Blow Studio",
+    ref: "Three Robots",
+    tint: "72, 194, 174",
+    story: "藤蔓爬满的末日废弃奶茶店里，两台复古涂装小机器人晃动石化珍珠奶茶并射出全息激光疯狂扫描。",
+    dna: "明快干净风格化 PBR 3D + 复古哑光漆面与细微擦痕 + 通透明亮日光 + 冷面停顿喜剧节奏",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash / RTX 5080 LTX-2.5",
+    tags: ["风格化 PBR", "复古涂装", "冷面喜剧"],
+    promptEn: "Clean bright stylized satirical PBR 3D animation film still in the art style of Three Robots (Blow Studio). {SUBJECT}. Charming quirky stylized proportions, crisp matte-painted metal and weathered tactile surfaces with subtle scuffs, bright warm sunlit natural lighting with airy cinematic depth of field, expressive deadpan comedic body language. High-craft feature-animation PBR polish, no text, no watermark.",
+    promptZh: "明快风格化卡通讽刺 3D 动画剧照（《三个机器人》Blow Studio 美学）。{主体与场景}。讨喜怪趣的风格化比例，干净哑光漆面与细微做旧擦痕的高质感 PBR 材质，温暖明亮的自然日光与通透电影景深，极具冷面喜剧感的肢体语言，无文字，无水印。"
+  },
+  {
+    id: "07",
+    cats: ["adv", "2d"],
+    cn: "幽暗厚涂油画笔触 2.5D",
+    en: "Moody Impasto Oil-Brush 2.5D",
+    studio: "Axis Studios",
+    ref: "S02E05 · The Tall Grass",
+    tint: "48, 152, 118",
+    story: "墨绿浓雾笼罩的古老木码头，棱角分明的侦探缓缓举起暖橙煤油灯，漆黑雾海深处无声浮出幽灵巨船船头。",
+    dna: "瘦长棱角 3D 造型叠加厚重可见油画刮刀笔触 + 深墨绿低压影调 + 单点暖橙微光勾边",
+    route: "Antigravity 首尾双锁（强锁定油画笔触） · Google Flow Omni 1.2 Flash",
+    tags: ["油画刮刀厚涂", "深墨绿低调", "单点暖勾边"],
+    promptEn: "Painterly 2.5D stylized 3D animation film still in the art style of The Tall Grass (Axis Studios). {SUBJECT}. Angular stylized 3D character and object forms heavily wrapped in visible thick oil-painting and palette-knife brushstrokes, moody low-key emerald-teal and pitch-black shadow palette, subtle atmospheric haze, a single small warm amber accent light carving crisp rim highlights out of deep darkness. 2.39:1 anamorphic framing, fine painterly canvas grain, strictly preserve visible oil brushwork, do NOT turn clean photorealistic, no text, no watermark.",
+    promptZh: "幽暗厚涂油画笔触 2.5D 动画剧照（《高草丛》Axis 美学）。{主体与场景}。瘦长棱角 3D 造型表面叠加厚重清晰的油画刮刀手绘笔触，极低调深墨绿与纯黑暗部影调，柔和暗夜雾气，仅靠单一微弱暖橙点光勾勒轮廓光。严格保留可见油画厚涂肌理，严禁变为干净写实，无文字，无水印。"
+  },
+  {
+    id: "08",
+    cats: ["adv", "3d"],
+    cn: "暗黑手作黏土定格风",
+    en: "Dark Handcrafted Clay Stop-Motion",
+    studio: "Blink Industries",
+    ref: "S02E06 · All Through the House",
+    tint: "198, 128, 66",
+    story: "冷月蓝与暖烛光交错的阁楼厨房，满是指纹肌理的油泥毛毡小怪兽掀开银汤锅盖，露出六对惨白发亮的小眼睛。",
+    dna: "手工油泥微缩指纹、毛毡与湿润硅胶表皮 + 暖烛光撞冷月蓝 + 微距极浅景深 12fps 定格感",
+    route: "Antigravity 首尾双锁 · Google Flow / RTX 5080 Wan 2.2",
+    tags: ["油泥指纹", "冷暖反差", "12fps 定格"],
+    promptEn: "Dark tactile claymation stop-motion animation film still in the art style of All Through the House (Blink Industries). {SUBJECT}. Handcrafted sculpted plasticine clay surfaces with subtle tiny sculptor fingerprints, matte miniature wool felt fabrics, and glistening wet silicone micro-textures. High-contrast dual lighting clashing warm practical candlelight/tungsten glow against cold midnight-blue ambient shadows, macro cinema lens with ultra-shallow depth of field, uncanny tactile miniature stop-motion realism, no text, no watermark.",
+    promptZh: "暗黑手作黏土定格动画剧照（《全屋寂静》Blink 美学）。{主体与场景}。手工塑形油泥肌理与细微指纹、哑光微缩毛毡织物与局部湿润硅胶表皮并存；暖烛/钨丝点光与冷冽午夜蓝暗影形成强烈心理反差，微距镜头极浅景深，手作微缩定格质感，无文字，无水印。"
+  },
+  {
+    id: "09",
+    cats: ["adv", "2d"],
+    cn: "80s 硬核粗线美漫 2D",
+    en: "1980s Gritty Bold-Ink Comic 2D",
+    studio: "Titmouse",
+    ref: "S03E05 · Kill Team Kill",
+    tint: "210, 110, 52",
+    story: "烟雾缭绕的 80s 地下酒吧，刀疤硬汉与生锈重型机械臂猛力掰手腕，一记重砸把铁桌劈成两半、火星蒸汽四溅。",
+    dna: "狂放变粗黑硬墨线 + 锯齿状块面硬切排线阴影 + 军绿/铁锈暖琥珀高反差赛璐璐与复古颗粒",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash / Vidu Q4",
+    tags: ["粗黑硬墨线", "锯齿排线", "80s 赛璐璐"],
+    promptEn: "Gritty 1980s R-rated American adult comic 2D animation film still in the art style of Kill Team Kill (Titmouse). {SUBJECT}. Heavy bold variable-weight black ink outlines, jagged angular cross-hatched black ink shadows, exaggerated rugged geometric character silhouettes, harsh flat cel-shaded colors in desaturated olive-drab, rust-orange, and warm amber highlights. Raw hand-drawn graphic energy, subtle vintage 1980s cel-animation grain, strictly maintain flat 2D comic ink aesthetic, do NOT turn 3D photorealistic, no text, no watermark.",
+    promptZh: "80 年代硬核粗线美漫 2D 动画剧照（《杀戮小队》Titmouse 美学）。{主体与场景}。狂放粗黑变线硬墨线勾边，锯齿状硬切黑色排线阴影，夸张硬朗几何体块，低饱和军绿、铁锈橙与暖琥珀高反差赛璐璐硬光与复古 80s 颗粒。严格保持纯 2D 平面墨线风格，严禁转 3D 写实，无文字，无水印。"
+  },
+  {
+    id: "10",
+    cats: ["adv", "3d"],
+    cn: "幽暗生物荧光写实 CGI",
+    en: "Dark Bioluminescent Realistic CGI",
+    studio: "Blur Studio",
+    ref: "S03E06 · Swarm",
+    tint: "48, 198, 224",
+    story: "漆黑深渊水下洞窟，孤独潜航者失重悬浮，一只半透明脉动电光青蓝纹路的巨型荧光深海浮游生物从身旁无声掠过。",
+    dna: "超写实次表面散射（SSS）潮湿半透明肌理 + 极低调体积雾暗部 + 纯幽蓝/冰青生物自发光与漂浮微尘",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash / Seedance 2.5",
+    tags: ["SSS 半透明", "生物自发光", "深渊体积雾"],
+    promptEn: "Dark bioluminescent photorealistic 3D CGI film still in the art style of Swarm (Blur Studio). {SUBJECT}. Ultra-realistic subsurface scattering, subtly wet translucent organic surface shaders, deep low-key murky darkness filled with dense atmospheric volumetric haze. Illuminated primarily by eerie glowing cyan and deep-blue bioluminescent light sources with delicate luminous micro-particles drifting in the air, 35mm anamorphic lens shallow depth of field, cinematic dark sci-fi realism, no text, no watermark.",
+    promptZh: "幽暗生物荧光超写实 3D CGI 剧照（《虫群》Blur 美学）。{主体与场景}。电影级次表面散射与潮湿半透明有机肌理，沉浸在极低调深暗体积雾中；仅靠幽蓝与冰青生物自发光照亮，空气漂浮微光尘埃粒子，35mm 变形宽银幕浅景深，无文字，无水印。"
+  },
+  {
+    id: "11",
+    cats: ["adv", "3d"],
+    cn: "英式偶动画手作 PBR 3D",
+    en: "British Handcrafted Puppet PBR 3D",
+    studio: "Axis Studios",
+    ref: "S03E07 · Mason's Rats",
+    tint: "168, 146, 112",
+    story: "阴雨英式阁楼里，瘦长偶动画老钟表匠拧紧最后一下发条，拉丝精钢发条渡鸦骤然展翅把满桌齿轮图纸掀飞。",
+    dna: "偶动画夸张瘦长比例（细长肢体/雕塑感五官）+ 粗毛呢/旧木与冷硬拉丝精钢并置的高触感 PBR + 阴天柔光",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash（PBR 锁定极稳）",
+    tags: ["偶动画比例", "毛呢撞精钢", "阴天漫射光"],
+    promptEn: "Stylized British handcrafted puppet-inspired 3D animation film still in the art style of Mason's Rats (Axis Studios). {SUBJECT}. Caricatured lanky puppet-like proportions with elongated thin limbs and expressive sculpted facial features, ultra-tactile PBR surface shading juxtaposing rough woven wool tweed fabrics, weathered wood grain, and cold brushed-steel mechanical parts. Soft overcast diffused natural daylight, rich miniature-like depth of field, witty tactile handcrafted 3D cinematography, no text, no watermark.",
+    promptZh: "英式偶动画手作 PBR 3D 动画剧照（《梅森的老鼠》Axis 美学）。{主体与场景}。夸张瘦长偶动画比例（细长肢体与雕塑感五官），高触感 PBR 材质将粗砺手工毛呢、风化旧木与冷硬拉丝精钢巧妙并置，柔和阴天漫反射自然光与微缩电影景深，无文字，无水印。"
+  },
+  {
+    id: "12",
+    cats: ["adv", "3d", "2d"],
+    cn: "极繁巴洛克印象派写实 3D",
+    en: "Ornate Baroque Impressionistic 3D",
+    studio: "Pinkman.tv · Alberto Mielgo",
+    ref: "S03E09 · Jibaro",
+    tint: "215, 168, 72",
+    story: "斑驳日光下，戴湿润敲打黄金面具、缀满红宝石珠链的舞者凝视镜头后骤然猛旋，水珠金粉飞溅撞上粗犷油画虚化背景。",
+    dna: "前景微距极致写实触感（湿润皮肤/敲打古金与珠饰）强撞背景粗犷印象派油画笔触虚化 + 手持浅焦",
+    route: "Antigravity 首尾双锁 · Google Flow / Kling 3.0 动作迁移",
+    tags: ["微距金饰写实", "油画虚化背景", "手持拉焦"],
+    promptEn: "Ornate baroque magic-realism 3D animation film still in the art style of Jibaro (Alberto Mielgo / Pinkman.tv). {SUBJECT}. Hyper-tactile micro-detailed foreground rendering featuring glistening wet textures, intricate antique hammered metallic filigree, rich jewel specular glints, and raw realistic skin shading, violently contrasted against a completely loose, raw impressionistic oil-brushstroke background dissolved into creamy painterly bokeh. High-contrast dappled natural sunlight, restless handheld documentary lens energy, no text, no watermark.",
+    promptZh: "极繁巴洛克印象派写实 3D 动画剧照（《吉巴罗》Alberto Mielgo 美学）。{主体与场景}。前景主体微距极致写实（湿润皮肤、敲打古金与珠饰高光），与背景粗犷印象派油画笔触大光斑虚化激烈碰撞；高反差斑驳自然日光，纪录片式手持浅焦呼吸感，无文字，无水印。"
+  },
+  {
+    id: "13",
+    cats: ["adv", "2d"],
+    cn: "强对比霓虹剪影欧漫 2D",
+    en: "High-Contrast Neon Silhouette 2D",
+    studio: "Passion Animation · Robert Valley",
+    ref: "S02E02 · Ice",
+    tint: "218, 52, 64",
+    story: "炭黑墨青风暴夜的崩塌高架桥上，修长纯黑剪影骑手驾电光青尾焰机车腾空飞跃断口，身后炸开炽烈猩红干笔浓烟。",
+    dna: "修长锐利棱角几何造型 + 大面积纯黑剪影 + 墨青炭黑暗底炸裂电光青/猩红双色霓虹 + 干笔水粉 2D",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash（强色块极稳）",
+    tags: ["纯黑剪影", "青红霓虹撞色", "干笔水粉 2D"],
+    promptEn: "High-contrast neon graphic-novel 2D animation film still in the art style of Ice (Robert Valley / Passion Animation Studios). {SUBJECT}. Sharp elongated angular character geometry, bold solid-black silhouette planes, deep abyssal ink-teal and charcoal shadow base slashed dramatically by explosive high-saturation electric cyan and blazing crimson neon color accents. Expressive raw dry-brush gouache 2D brushwork, flat-plane graphic lighting, bold low-horizon wide framing, strictly 2D stylized graphic art, no text, no watermark.",
+    promptZh: "强对比霓虹剪影欧漫 2D 动画剧照（《冰》Robert Valley 美学）。{主体与场景}。修长锐利棱角几何造型与大面积纯黑剪影色块，深墨青炭黑暗底上仅炸裂高饱和电光青与炽烈猩红双色霓虹撞色，干笔水粉 2D 粗笔触与低地平线宽幅构图，无文字，无水印。"
+  },
+  {
+    id: "14",
+    cats: ["adv", "3d"],
+    cn: "夸张软胶潮玩讽刺 3D",
+    en: "Caricatured Vinyl-Toy Satirical 3D",
+    studio: "Ataboy Studios",
+    ref: "S02E01 · Automated Customer Service",
+    tint: "110, 198, 178",
+    story: "明亮复古马卡龙阳光厨房里，细胳膊大头麻木上班族刚端起空杯，光滑智能咖啡机突然弹出三只机械臂把咖啡喷得满天花板。",
+    dna: "极度夸张卡通讽刺比例（细长四肢、大头雕塑脸、厚眼睑）+ 光滑软胶/哑光塑料 3D + 复古马卡龙日光",
+    route: "Antigravity 首尾双锁 · Google Flow Omni 1.2 Flash / RTX 5080 LTX-2.5",
+    tags: ["夸张潮玩比例", "光滑软胶 3D", "马卡龙讽刺"],
+    promptEn: "Exaggerated caricatured designer-toy stylized 3D animation film still in the art style of Automated Customer Service (Ataboy Studios). {SUBJECT}. Extreme satirical cartoon character proportions with spindly thin limbs, elongated necks, oversized sculpted heads, and heavy-lidded deadpan expressive features; clean smooth satin-vinyl and matte-plastic stylized 3D surface shading paired with crisp simplified geometric props. Bright sunlit retro mid-century pastel color harmony (mint-teal, warm cream, burnt orange, walnut accents), crisp clean daylight, deadpan satirical comedy aesthetic, no text, no watermark.",
+    promptZh: "夸张软胶潮玩讽刺 3D 动画剧照（《自动化客户服务》Ataboy 美学）。{主体与场景}。极度夸张卡通讽刺比例（细长肢体、拉长脖颈、大头雕塑脸与厚眼睑麻木神态），干净光滑软胶与哑光潮玩 3D 着色，明快通透日光与复古马卡龙配色（薄荷青、奶油白、暖橘、胡桃木），冷面讽刺喜剧质感，无文字，无水印。"
+  }
+];
+
+let activeIdx = 0;
+let activeLang = "en";
+let activeCat = "all";
+let activeView = "gallery";
+let searchQuery = "";
+let modalMode = null; // "style" | "showreel"
+let modalIdx = 0;
+
+const heroVideo = document.getElementById("heroVideo");
+const heroViewport = document.getElementById("heroViewport");
+const playPauseBtn = document.getElementById("playPauseBtn");
+const playPillText = document.getElementById("playPillText");
+const muteBtn = document.getElementById("muteBtn");
+const scrubberFill = document.getElementById("scrubberFill");
+const timecodeEl = document.getElementById("timecode");
+const toastEl = document.getElementById("toast");
+
+function highlightSubject(txt) {
+  return txt
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/(\{SUBJECT\}|\{主体与场景\})/g, "<mark>$1</mark>");
+}
+
+let toastTimer = null;
+function showToast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1800);
+}
+
+async function copyText(str, label) {
+  try {
+    await navigator.clipboard.writeText(str);
+  } catch {
+    const ta = document.createElement("textarea");
+    ta.value = str;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+  }
+  showToast(label || "PROMPT COPIED TO CLIPBOARD");
+}
+
+function formatTimecode(sec) {
+  const s = Math.floor(sec || 0);
+  const f = Math.floor(((sec || 0) - s) * 24);
+  const mm = String(Math.floor(s / 60)).padStart(2, "0");
+  const ss = String(s % 60).padStart(2, "0");
+  const ff = String(f).padStart(2, "0");
+  return `${mm}:${ss}:${ff}`;
+}
+
+function selectReel(idx, shouldUnmute = false) {
+  activeIdx = (idx + STYLES.length) % STYLES.length;
+  const s = STYLES[activeIdx];
+
+  document.documentElement.style.setProperty("--ambient-rgb", s.tint);
+  document.getElementById("hudReel").textContent = `REEL ${s.id} / 14`;
+  document.getElementById("dosNum").textContent = s.id;
+  document.getElementById("dosProv").innerHTML = `${s.studio}<br>${s.ref}`;
+  document.getElementById("dosTitleCn").textContent = s.cn;
+  document.getElementById("dosTitleEn").textContent = s.en;
+  document.getElementById("dosStory").textContent = s.story;
+  document.getElementById("dosDna").textContent = s.dna;
+  document.getElementById("dosRoute").textContent = s.route;
+  renderDossierPrompt();
+
+  const wasMuted = shouldUnmute ? false : heroVideo.muted;
+  heroVideo.poster = `media/thumbs/style_${s.id}.jpg`;
+  heroVideo.src = `media/videos/style_${s.id}.mp4`;
+  heroVideo.muted = wasMuted;
+  heroVideo.play().catch(() => {});
+  syncTransportState();
+
+  // Highlight filmstrip frame
+  document.querySelectorAll(".film-frame").forEach((el, i) => {
+    el.classList.toggle("active", i === activeIdx);
+    if (i === activeIdx) {
+      el.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    }
+  });
+}
+
+function renderDossierPrompt() {
+  const s = STYLES[activeIdx];
+  const txt = activeLang === "en" ? s.promptEn : s.promptZh;
+  document.getElementById("dosPrompt").innerHTML = highlightSubject(txt);
+}
+
+function syncTransportState() {
+  const paused = heroVideo.paused;
+  heroViewport.classList.toggle("paused", paused);
+  playPauseBtn.textContent = paused ? "PLAY" : "PAUSE";
+  playPillText.textContent = paused ? "PLAY · SPACE" : "PAUSE · SPACE";
+  muteBtn.textContent = heroVideo.muted ? "SOUND OFF" : "SOUND ON";
+  muteBtn.classList.toggle("active", !heroVideo.muted);
+}
+
+heroVideo.addEventListener("timeupdate", () => {
+  const dur = heroVideo.duration || 8;
+  const pct = Math.min(100, (heroVideo.currentTime / dur) * 100);
+  scrubberFill.style.width = `${pct}%`;
+  timecodeEl.textContent = formatTimecode(heroVideo.currentTime);
+});
+heroVideo.addEventListener("play", syncTransportState);
+heroVideo.addEventListener("pause", syncTransportState);
+
+function togglePlay() {
+  if (heroVideo.paused) heroVideo.play().catch(() => {});
+  else heroVideo.pause();
+}
+function toggleMute() {
+  heroVideo.muted = !heroVideo.muted;
+  syncTransportState();
+}
+
+heroViewport.addEventListener("click", togglePlay);
+playPauseBtn.addEventListener("click", togglePlay);
+muteBtn.addEventListener("click", toggleMute);
+document.getElementById("prevReelBtn").addEventListener("click", () => selectReel(activeIdx - 1));
+document.getElementById("nextReelBtn").addEventListener("click", () => selectReel(activeIdx + 1));
+
+document.getElementById("scrubber").addEventListener("click", (e) => {
+  const rect = e.currentTarget.getBoundingClientRect();
+  const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+  if (heroVideo.duration) heroVideo.currentTime = ratio * heroVideo.duration;
+});
+
+document.querySelectorAll(".scope-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".scope-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    heroViewport.classList.toggle("scope", btn.dataset.scope === "239");
+  });
+});
+
+document.querySelectorAll(".lang-tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".lang-tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeLang = btn.dataset.lang;
+    renderDossierPrompt();
+  });
+});
+
+document.getElementById("dosCopyBtn").addEventListener("click", () => {
+  const s = STYLES[activeIdx];
+  const txt = activeLang === "en" ? s.promptEn : s.promptZh;
+  copyText(txt, `COPIED STYLE ${s.id} (${activeLang.toUpperCase()}) PROMPT`);
+});
+document.getElementById("dosInspectBtn").addEventListener("click", () => openStyleModal(activeIdx));
+
+// Build 35mm Filmstrip + Smooth Wheel & Drag Scrubbing
+function buildFilmstrip() {
+  const strip = document.getElementById("filmstrip");
+  strip.innerHTML = "";
+  STYLES.forEach((s, i) => {
+    const el = document.createElement("div");
+    el.className = "film-frame" + (i === activeIdx ? " active" : "");
+    el.innerHTML = `
+      <div class="film-thumb"><img src="media/thumbs/style_${s.id}.jpg" alt="Style ${s.id} ${s.cn}" loading="lazy" draggable="false"></div>
+      <div class="film-code"><span>KODAK ${s.id}</span><span>8.0S</span></div>
+    `;
+    el.addEventListener("click", () => {
+      if (strip.dataset.wasDragged === "1") return;
+      selectReel(i);
+    });
+    strip.appendChild(el);
+  });
+
+  // Mouse wheel horizontal scrub + click-and-drag celluloid feel
+  strip.addEventListener("wheel", (e) => {
+    if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+      e.preventDefault();
+      strip.scrollLeft += e.deltaY * 1.1;
+    }
+  }, { passive: false });
+
+  let isDown = false, startX = 0, startLeft = 0, moved = false;
+  strip.addEventListener("mousedown", (e) => {
+    isDown = true; moved = false;
+    strip.dataset.wasDragged = "0";
+    strip.classList.add("dragging");
+    startX = e.pageX; startLeft = strip.scrollLeft;
+  });
+  window.addEventListener("mousemove", (e) => {
+    if (!isDown) return;
+    const dx = e.pageX - startX;
+    if (Math.abs(dx) > 5) moved = true;
+    strip.scrollLeft = startLeft - dx;
+  });
+  window.addEventListener("mouseup", () => {
+    if (!isDown) return;
+    isDown = false;
+    strip.classList.remove("dragging");
+    if (moved) {
+      strip.dataset.wasDragged = "1";
+      setTimeout(() => { strip.dataset.wasDragged = "0"; }, 60);
+    }
+  });
+}
+
+// Build Editorial Gallery & Spine Ledger
+const hoverProjector = document.getElementById("hoverProjector");
+const hoverProjImg = document.getElementById("hoverProjImg");
+
+function matchesFilter(s) {
+  const catOk = activeCat === "all" || s.cats.includes(activeCat);
+  if (!catOk) return false;
+  if (!searchQuery) return true;
+  const q = searchQuery.toLowerCase();
+  return `${s.id} ${s.cn} ${s.en} ${s.studio} ${s.ref} ${s.dna} ${s.story} ${s.tags.join(" ")}`.toLowerCase().includes(q);
+}
+
+function buildCatalog() {
+  const grid = document.getElementById("galleryGrid");
+  const ledger = document.getElementById("spineLedger");
+  grid.innerHTML = "";
+  ledger.innerHTML = "";
+
+  STYLES.forEach((s, i) => {
+    const visible = matchesFilter(s);
+
+    // Gallery Card
+    const card = document.createElement("article");
+    card.className = "cinema-card" + (visible ? "" : " hidden");
+    card.innerHTML = `
+      <div class="card-frame">
+        <img src="media/thumbs/style_${s.id}.jpg" alt="${s.id} ${s.cn}" loading="lazy">
+        <video muted loop playsinline preload="none" data-src="media/videos/style_${s.id}.mp4"></video>
+        <span class="card-stamp">REEL ${s.id} · 8S</span>
+        <span class="card-hover-hint">LIVE PREVIEW · CLICK TO INSPECT</span>
+      </div>
+      <div class="card-content">
+        <div class="card-top">
+          <div>
+            <div class="card-name">${s.cn}</div>
+            <div class="card-en">${s.en}</div>
+          </div>
+          <div class="card-studio">${s.studio}<br><span style="color:var(--stone)">${s.ref}</span></div>
+        </div>
+        <div class="card-dna">${s.dna}</div>
+        <div class="card-foot">
+          <div class="card-tags">${s.tags.map(t => `<span class="tag-mini">${t}</span>`).join("")}</div>
+          <div class="card-btns">
+            <button class="mini-btn" data-act="screen">Screen</button>
+            <button class="mini-btn" data-act="copy">Copy</button>
+            <button class="mini-btn solid" data-act="inspect">Inspect</button>
+          </div>
+        </div>
+      </div>
+    `;
+
+    // Hover-to-play silent video preview
+    const vid = card.querySelector("video");
+    card.addEventListener("mouseenter", () => {
+      if (!vid.src) vid.src = vid.dataset.src;
+      vid.play().then(() => card.classList.add("playing")).catch(() => {});
+    });
+    card.addEventListener("mouseleave", () => {
+      card.classList.remove("playing");
+      vid.pause();
+    });
+
+    card.querySelector(".card-frame").addEventListener("click", () => openStyleModal(i));
+    card.querySelector('[data-act="screen"]').addEventListener("click", () => {
+      selectReel(i, false);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    card.querySelector('[data-act="copy"]').addEventListener("click", () => {
+      copyText(s.promptEn, `COPIED STYLE ${s.id} EN PROMPT`);
+    });
+    card.querySelector('[data-act="inspect"]').addEventListener("click", () => openStyleModal(i));
+    grid.appendChild(card);
+
+    // Criterion Spine Ledger Row
+    const row = document.createElement("div");
+    row.className = "ledger-row" + (visible ? "" : " hidden");
+    row.innerHTML = `
+      <div class="ledger-num">${s.id}</div>
+      <div class="ledger-title"><b>${s.cn}</b><span>${s.en}</span></div>
+      <div class="ledger-meta ledger-col-hide">${s.studio}<br>${s.ref}</div>
+      <div class="ledger-meta ledger-col-hide">${s.tags.join(" · ")}</div>
+      <div style="display:flex;gap:6px;justify-content:flex-end">
+        <button class="mini-btn" data-act="copy">Prompt</button>
+        <button class="mini-btn solid" data-act="inspect">Screen ↗</button>
+      </div>
+    `;
+    row.addEventListener("mouseenter", () => {
+      hoverProjImg.src = `media/thumbs/style_${s.id}.jpg`;
+      hoverProjector.classList.add("show");
+    });
+    row.addEventListener("mousemove", (e) => {
+      const x = Math.min(window.innerWidth - 344, e.clientX + 24);
+      const y = Math.max(76, Math.min(window.innerHeight - 204, e.clientY - 90));
+      hoverProjector.style.left = `${x}px`;
+      hoverProjector.style.top = `${y}px`;
+    });
+    row.addEventListener("mouseleave", () => hoverProjector.classList.remove("show"));
+    row.querySelector('[data-act="copy"]').addEventListener("click", (e) => {
+      e.stopPropagation();
+      copyText(s.promptEn, `COPIED STYLE ${s.id} EN PROMPT`);
+    });
+    row.querySelector('[data-act="inspect"]').addEventListener("click", (e) => {
+      e.stopPropagation();
+      openStyleModal(i);
+    });
+    row.addEventListener("click", () => openStyleModal(i));
+    ledger.appendChild(row);
+  });
+}
+
+// Filters & View Switching
+document.querySelectorAll("#filterPills .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#filterPills .pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeCat = btn.dataset.cat;
+    buildCatalog();
+  });
+});
+
+document.querySelectorAll(".view-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".view-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeView = btn.dataset.view;
+    document.getElementById("galleryGrid").classList.toggle("hidden-view", activeView !== "gallery");
+    document.getElementById("spineLedger").classList.toggle("active", activeView === "ledger");
+  });
+});
+
+const searchInput = document.getElementById("searchInput");
+searchInput.addEventListener("input", (e) => {
+  searchQuery = e.target.value.trim();
+  buildCatalog();
+});
+
+// Modal (Darkroom Inspector + 113s Showreel Theater)
+const modalBackdrop = document.getElementById("modalBackdrop");
+const modalBody = document.getElementById("modalBody");
+const modalTitle = document.getElementById("modalTitle");
+const modalPrevBtn = document.getElementById("modalPrevBtn");
+const modalNextBtn = document.getElementById("modalNextBtn");
+
+function openStyleModal(idx) {
+  modalMode = "style";
+  modalIdx = (idx + STYLES.length) % STYLES.length;
+  const s = STYLES[modalIdx];
+  heroVideo.pause();
+  modalTitle.textContent = `DARKROOM INSPECTOR · REEL ${s.id} / 14 · ${s.cn}`;
+  modalPrevBtn.style.display = "";
+  modalNextBtn.style.display = "";
+  modalBody.innerHTML = `
+    <div class="modal-video-wrap">
+      <video controls autoplay loop playsinline src="media/videos/style_${s.id}.mp4" poster="media/thumbs/style_${s.id}.jpg"></video>
+    </div>
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--hairline);padding-bottom:14px">
+      <div>
+        <div class="dossier-title-cn">${s.id} · ${s.cn}</div>
+        <div class="dossier-title-en">${s.en}</div>
+      </div>
+      <div class="dossier-prov">${s.studio}<br>${s.ref}</div>
+    </div>
+    <div class="dna-list">
+      <div class="dna-item"><b>8s Story</b>${s.story}</div>
+      <div class="dna-item"><b>Visual DNA</b>${s.dna}</div>
+      <div class="dna-item"><b>AI Route</b>${s.route}</div>
+    </div>
+    <div class="modal-prompts">
+      <div class="p-panel">
+        <div class="p-panel-head">
+          <span>ENGLISH PURE-STYLE TEMPLATE</span>
+          <button class="mini-btn solid" id="mCopyEn">Copy EN</button>
+        </div>
+        <div class="p-panel-text">${highlightSubject(s.promptEn)}</div>
+      </div>
+      <div class="p-panel">
+        <div class="p-panel-head">
+          <span>中文纯画风对应模板</span>
+          <button class="mini-btn" id="mCopyZh">复制中文</button>
+        </div>
+        <div class="p-panel-text">${highlightSubject(s.promptZh)}</div>
+      </div>
+    </div>
+  `;
+  document.getElementById("mCopyEn").addEventListener("click", () => copyText(s.promptEn, `COPIED STYLE ${s.id} EN PROMPT`));
+  document.getElementById("mCopyZh").addEventListener("click", () => copyText(s.promptZh, `已复制画风 ${s.id} 中文模板`));
+  modalBackdrop.classList.add("open");
+}
+
+function openShowreelModal() {
+  modalMode = "showreel";
+  heroVideo.pause();
+  modalTitle.textContent = "ANTHOLOGY THEATER · COMPLETE 14-STYLE SHOWREEL (113 SECONDS · 48KHZ STEREO)";
+  modalPrevBtn.style.display = "none";
+  modalNextBtn.style.display = "none";
+  modalBody.innerHTML = `
+    <div class="modal-video-wrap">
+      <video controls autoplay playsinline src="media/LDR_14_Styles_8s_Showreel.mp4" poster="media/thumbs/style_01.jpg"></video>
+    </div>
+    <div style="font-size:13px;color:var(--stone);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
+      <span>14 套纯画风 × 8 秒首尾双锁实拍连播（按编号 01 → 14 顺序呈现，已做 -16 LUFS 响度统一）。</span>
+      <span style="font-family:var(--font-mono);color:var(--kodak)">GOOGLE FLOW OMNI 1.2 FLASH · 720P 24FPS</span>
+    </div>
+  `;
+  modalBackdrop.classList.add("open");
+}
+
+function closeModal() {
+  modalBackdrop.classList.remove("open");
+  const mv = modalBody.querySelector("video");
+  if (mv) mv.pause();
+  modalMode = null;
+}
+
+async function openSkillModal(defaultSkill = "styles") {
+  modalMode = "skill";
+  heroVideo.pause();
+  const fsTrailer = document.getElementById("fiveStarsTrailer");
+  if (fsTrailer) fsTrailer.pause();
+  modalTitle.textContent = "AGENT SKILL VAULT · TRIPLE SKILL MANIFEST";
+  modalPrevBtn.style.display = "none";
+  modalNextBtn.style.display = "none";
+  modalBody.innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div class="skill-switcher" role="tablist">
+        <button class="skill-sw-btn ${defaultSkill === "styles" ? "active" : ""}" data-sk="styles" type="button">01 · Visual Styles (14)</button>
+        <button class="skill-sw-btn ${defaultSkill === "playbook" ? "active" : ""}" data-sk="playbook" type="button">02 · Director Playbook (10 Dim)</button>
+        <button class="skill-sw-btn ${defaultSkill === "pipeline" ? "active" : ""}" data-sk="pipeline" type="button">03 · Cinema Pipeline v2.0</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="mini-btn" id="dlActiveSkillBtn" href="skills/ldr-visual-styles/SKILL.md" download="SKILL.md">Download Active</a>
+        <button class="mini-btn solid" id="copyFullSkillBtn" type="button">Copy Full SKILL.md</button>
+      </div>
+    </div>
+    <div style="font-size:12.5px;color:var(--stone)">可直接复制到 Claude Code / Codex / Antigravity / Orca 的 <code>skills/</code> 目录即插即用。</div>
+    <div class="p-panel">
+      <div class="p-panel-head"><span id="skillPanelLabel">SKILLS/LDR-VISUAL-STYLES/SKILL.MD</span><span>MARKDOWN</span></div>
+      <div class="p-panel-text" id="skillPreviewPre" style="max-height:56vh;overflow-y:auto">Loading skill manifest...</div>
+    </div>
+  `;
+  modalBackdrop.classList.add("open");
+
+  const SKILL_META = {
+    styles: {
+      path: "skills/ldr-visual-styles/SKILL.md",
+      dl: "ldr-visual-styles-SKILL.md",
+      label: "SKILLS/LDR-VISUAL-STYLES/SKILL.MD · 14 PURE VISUAL STYLES",
+      toast: "COPIED 14-STYLE SKILL.MD",
+      fallback: () => "---\nname: ldr-visual-styles\ndescription: 《爱、死亡和机器人》全 14 大电影级画风纯画风解耦库（01–14）\n---\n\n" +
+        STYLES.map(s => `### ${s.id} · ${s.cn}（${s.ref}）\n- EN: ${s.promptEn}\n- ZH: ${s.promptZh}`).join("\n\n")
+    },
+    playbook: {
+      path: "skills/ldr-director-playbook/SKILL.md",
+      dl: "ldr-director-playbook-SKILL.md",
+      label: "SKILLS/LDR-DIRECTOR-PLAYBOOK/SKILL.MD · 10-DIMENSION PLAYBOOK",
+      toast: "COPIED DIRECTOR PLAYBOOK SKILL.MD",
+      fallback: () => "---\nname: ldr-director-playbook\ndescription: 《爱、死亡和机器人》电影导演 × 执行制片人 10 大维度实战方法论\n---\n\n请通过 HTTP 服务或 GitHub Pages 浏览完整 Markdown，或直接打开本地 skills/ldr-director-playbook/SKILL.md。"
+    },
+    pipeline: {
+      path: "skills/google-flow-cinema-pipeline/SKILL.md",
+      dl: "google-flow-cinema-pipeline-SKILL.md",
+      label: "SKILLS/GOOGLE-FLOW-CINEMA-PIPELINE/SKILL.MD · V2.0 END-TO-END PIPELINE",
+      toast: "COPIED CINEMA PIPELINE V2.0 SKILL.MD",
+      fallback: () => "---\nname: google-flow-cinema-pipeline\ndescription: 8-10 分钟 AI 短片端到端制片管线 v2.0（VoxCPM2 MLX 4-bit + Google Flow 防卡死批产 + Flow Music 5 幕原声 + Anime4K 1080p + Swift 自适应双语字幕 + Python 余弦自动避让）\n---\n\n请通过 HTTP 服务或 GitHub Pages 浏览完整 Markdown。"
+    }
+  };
+
+  let currentRaw = "";
+  let currentToast = SKILL_META[defaultSkill].toast;
+
+  async function loadSkillTab(key) {
+    const meta = SKILL_META[key];
+    currentToast = meta.toast;
+    document.getElementById("skillPanelLabel").textContent = meta.label;
+    const dlBtn = document.getElementById("dlActiveSkillBtn");
+    dlBtn.href = meta.path;
+    dlBtn.setAttribute("download", meta.dl);
+    const pre = document.getElementById("skillPreviewPre");
+    pre.textContent = "Loading skill manifest...";
+    pre.scrollTop = 0;
+    let raw = "";
+    try {
+      const resp = await fetch(meta.path);
+      if (resp.ok) raw = await resp.text();
+    } catch {}
+    currentRaw = raw || meta.fallback();
+    pre.textContent = currentRaw;
+  }
+
+  modalBody.querySelectorAll(".skill-sw-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      modalBody.querySelectorAll(".skill-sw-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      loadSkillTab(btn.dataset.sk);
+    });
+  });
+
+  document.getElementById("copyFullSkillBtn").addEventListener("click", () => copyText(currentRaw, currentToast));
+  loadSkillTab(defaultSkill);
+}
+
+/* =========================================================
+   UNIFIED PAGE VIEW ROUTER (SCREENING <-> PLAYBOOK <-> PIPELINE)
+   ========================================================= */
+let activePageView = "screening";
+const viewScreening = document.getElementById("viewScreening");
+const viewPlaybook = document.getElementById("viewPlaybook");
+const viewPipeline = document.getElementById("viewPipeline");
+const navScreeningBtn = document.getElementById("navScreeningBtn");
+const navPlaybookBtn = document.getElementById("navPlaybookBtn");
+const navPipelineBtn = document.getElementById("navPipelineBtn");
+const edgeRailEl = document.querySelector(".edge-rail");
+
+function switchPageView(page, { updateHash = true, scrollTop = true } = {}) {
+  const target = page === "playbook" ? "playbook" : (page === "pipeline" ? "pipeline" : "screening");
+  activePageView = target;
+  viewScreening.classList.toggle("active", target === "screening");
+  viewPlaybook.classList.toggle("active", target === "playbook");
+  viewPipeline.classList.toggle("active", target === "pipeline");
+  navScreeningBtn.classList.toggle("active-room", target === "screening");
+  navPlaybookBtn.classList.toggle("active-room", target === "playbook");
+  navPipelineBtn.classList.toggle("active-room", target === "pipeline");
+
+  const fsTrailer = document.getElementById("fiveStarsTrailer");
+  if (target !== "pipeline" && fsTrailer) fsTrailer.pause();
+
+  if (target === "playbook") {
+    heroVideo.pause();
+    document.documentElement.style.setProperty("--ambient-rgb", "215, 168, 99");
+    if (edgeRailEl) edgeRailEl.textContent = "LDR CINEMA VAULT · DIRECTOR & PRODUCER PLAYBOOK · TEN DEPARTMENTS";
+  } else if (target === "pipeline") {
+    heroVideo.pause();
+    document.documentElement.style.setProperty("--ambient-rgb", "72, 194, 174");
+    if (edgeRailEl) edgeRailEl.textContent = "LDR CINEMA VAULT · CINEMA PIPELINE V2.0 · FIVE STARS FEATURETTE";
+  } else {
+    const s = STYLES[activeIdx];
+    if (s) document.documentElement.style.setProperty("--ambient-rgb", s.tint);
+    if (edgeRailEl) edgeRailEl.textContent = "LDR CINEMA VAULT · ARCHIVE REELS 01—14 · 35MM DIGITAL MASTER";
+  }
+
+  if (updateHash) {
+    const nextHash = target === "playbook" ? "#playbook" : (target === "pipeline" ? "#pipeline" : "#screening");
+    if (location.hash !== nextHash) history.replaceState(null, "", nextHash);
+  }
+  if (scrollTop) window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function jumpToReel(idStr) {
+  const idx = STYLES.findIndex(s => s.id === String(idStr).padStart(2, "0"));
+  if (idx < 0) return;
+  switchPageView("screening", { updateHash: false, scrollTop: true });
+  history.replaceState(null, "", `#reel-${STYLES[idx].id}`);
+  selectReel(idx);
+  window.scrollTo({ top: 0, behavior: "instant" });
+  showToast(`LOADED REEL ${STYLES[idx].id} · ${STYLES[idx].cn}`);
+}
+
+function applyHashRoute() {
+  const h = (location.hash || "").toLowerCase();
+  if (h.startsWith("#playbook")) {
+    switchPageView("playbook", { updateHash: false, scrollTop: h === "#playbook" });
+    const secMatch = h.match(/^#playbook-(s[1-8])$/);
+    if (secMatch) {
+      filterPlaybookDim(secMatch[1]);
+      const el = document.getElementById(`playbook-${secMatch[1]}`);
+      if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+    }
+    return;
+  }
+  if (h.startsWith("#pipeline")) {
+    switchPageView("pipeline", { updateHash: false, scrollTop: true });
+    return;
+  }
+  const reelMatch = h.match(/^#reel-(\d{1,2})$/);
+  if (reelMatch) {
+    const idx = STYLES.findIndex(s => s.id === reelMatch[1].padStart(2, "0"));
+    switchPageView("screening", { updateHash: false, scrollTop: true });
+    if (idx >= 0) selectReel(idx);
+    return;
+  }
+  switchPageView("screening", { updateHash: false, scrollTop: false });
+}
+
+navScreeningBtn.addEventListener("click", () => switchPageView("screening"));
+navPlaybookBtn.addEventListener("click", () => switchPageView("playbook"));
+navPipelineBtn.addEventListener("click", () => switchPageView("pipeline"));
+document.getElementById("brandHomeLink").addEventListener("click", (e) => {
+  e.preventDefault();
+  switchPageView("screening");
+});
+document.getElementById("pbOpenSkillBtn").addEventListener("click", () => openSkillModal("playbook"));
+document.getElementById("pipeOpenSkillBtn").addEventListener("click", () => openSkillModal("pipeline"));
+document.querySelectorAll("[data-page-link]").forEach(a => {
+  a.addEventListener("click", (e) => {
+    e.preventDefault();
+    switchPageView(a.dataset.pageLink);
+  });
+});
+document.querySelectorAll("[data-jump-reel]").forEach(btn => {
+  btn.addEventListener("click", () => jumpToReel(btn.dataset.jumpReel));
+});
+// Mutual-exclusion audio players for 5-Act Flow Music preview
+const pipeAudios = Array.from(document.querySelectorAll(".pipe-score-audio"));
+pipeAudios.forEach(a => {
+  a.addEventListener("play", () => {
+    pipeAudios.forEach(other => { if (other !== a) other.pause(); });
+    const tr = document.getElementById("fiveStarsTrailer");
+    if (tr) tr.pause();
+  });
+});
+// Clickable Darkroom lightbox for character sheets, 1080p stills & 40-shot QC grid
+document.querySelectorAll("[data-pipe-img]").forEach(card => {
+  card.addEventListener("click", () => {
+    modalMode = "plate";
+    modalTitle.textContent = card.dataset.pipeCap || "DARKROOM PLATE INSPECTOR";
+    modalPrevBtn.style.display = "none";
+    modalNextBtn.style.display = "none";
+    modalBody.innerHTML = `<img src="${card.dataset.pipeImg}" alt="${card.dataset.pipeCap || ''}" style="width:100%;height:auto;border:1px solid var(--hairline-strong);display:block">`;
+    modalBackdrop.classList.add("open");
+  });
+});
+document.querySelectorAll("[data-copy]").forEach(btn => {
+  btn.addEventListener("click", () => copyText(btn.dataset.copy, "CAMERA ANCHOR COPIED"));
+});
+window.addEventListener("hashchange", applyHashRoute);
+
+/* =========================================================
+   PLAYBOOK DIMENSION TABS & INTERACTIVE GREENLIGHT SLATE
+   ========================================================= */
+function filterPlaybookDim(targetSec) {
+  document.querySelectorAll("#pbTabs .pb-tab").forEach(b => {
+    b.classList.toggle("active", b.dataset.sec === targetSec);
+  });
+  document.querySelectorAll("#viewPlaybook .pb-plate").forEach(plate => {
+    plate.classList.toggle("hidden", targetSec !== "all" && plate.dataset.pbSec !== targetSec);
+  });
+}
+document.querySelectorAll("#pbTabs .pb-tab").forEach(btn => {
+  btn.addEventListener("click", () => filterPlaybookDim(btn.dataset.sec));
+});
+
+const PB_CHECKS = [
+  "一句话 Logline（≤30字）：说清「谁 + 反常危机 + 终局反转」",
+  "前 15 秒钩子：零废话开场，第一镜就有异常事件或视觉奇观",
+  "画风服从主题：已选纯画风解耦模板，未混入无关原片场景",
+  "角色 3–4 视觉锚点：已出三视图定妆卡，纯黑剪影可一眼认出",
+  "色彩脚本 70/20/10：主基底色、过渡色与情绪强调色已锁定",
+  "空间 180° 轴线：所有对手戏/追逐戏的人物朝向已标清不乱跳",
+  "单镜动作负荷：无任何 5–8 秒分镜塞入超过 2 个大动作",
+  "声场预设计：已规划贯穿全场的环境音床、静音留白点与配乐切入点",
+  "Gate 1 Animatic：已用静态分镜 + 临时声音验证故事节奏成立",
+  "S/A/B 预算路由：已标出 20% S 级英雄镜与 80% Flow/5080 铺量镜"
+];
+const PB_STORE_KEY = "ldr_vault_greenlight_checks_v1";
+
+function buildPlaybookChecklist() {
+  const container = document.getElementById("pbChecklist");
+  const progressText = document.getElementById("pbCheckProgress");
+  const progressFill = document.getElementById("pbProgressFill");
+  const heroStat = document.getElementById("pbHeroCheckStat");
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem(PB_STORE_KEY) || "[]"); } catch {}
+
+  function syncProgress() {
+    const boxes = [...container.querySelectorAll("input[type=checkbox]")];
+    const doneIndices = boxes.map((b, i) => b.checked ? i : -1).filter(i => i >= 0);
+    const count = doneIndices.length;
+    progressText.textContent = `COMPLETED ${count} / ${PB_CHECKS.length}`;
+    heroStat.textContent = `${count}/${PB_CHECKS.length}`;
+    progressFill.style.width = `${(count / PB_CHECKS.length) * 100}%`;
+    try { localStorage.setItem(PB_STORE_KEY, JSON.stringify(doneIndices)); } catch {}
+  }
+
+  container.innerHTML = "";
+  PB_CHECKS.forEach((txt, i) => {
+    const label = document.createElement("label");
+    label.className = "pb-check-item";
+    const checked = saved.includes(i);
+    if (checked) label.classList.add("done");
+    label.innerHTML = `<input type="checkbox" ${checked ? "checked" : ""}><span><span class="chk-num">${String(i + 1).padStart(2, "0")}</span>${txt}</span>`;
+    label.querySelector("input").addEventListener("change", (e) => {
+      label.classList.toggle("done", e.target.checked);
+      syncProgress();
+    });
+    container.appendChild(label);
+  });
+  syncProgress();
+
+  document.getElementById("pbResetChecksBtn").addEventListener("click", () => {
+    container.querySelectorAll("input[type=checkbox]").forEach(b => {
+      b.checked = false;
+      b.closest(".pb-check-item").classList.remove("done");
+    });
+    syncProgress();
+    showToast("GREENLIGHT CHECKLIST RESET");
+  });
+}
+
+document.getElementById("openSkillModalBtn").addEventListener("click", () => openSkillModal(activePageView === "playbook" ? "playbook" : (activePageView === "pipeline" ? "pipeline" : "styles")));
+document.getElementById("openShowreelBtn").addEventListener("click", openShowreelModal);
+document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
+modalPrevBtn.addEventListener("click", () => openStyleModal(modalIdx - 1));
+modalNextBtn.addEventListener("click", () => openStyleModal(modalIdx + 1));
+modalBackdrop.addEventListener("click", (e) => { if (e.target === modalBackdrop) closeModal(); });
+
+// Keyboard Cinema Shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.activeElement === searchInput) {
+    if (e.key === "Escape") searchInput.blur();
+    return;
+  }
+  if (e.key === "Escape" && modalBackdrop.classList.contains("open")) {
+    closeModal();
+    return;
+  }
+  if (modalMode === "style") {
+    if (e.key === "ArrowLeft") openStyleModal(modalIdx - 1);
+    if (e.key === "ArrowRight") openStyleModal(modalIdx + 1);
+    return;
+  }
+  if (modalMode === "showreel" || modalMode === "skill") return;
+  if (activePageView !== "screening") return;
+
+  if (e.key === "/") {
+    e.preventDefault();
+    searchInput.focus();
+    return;
+  }
+  if (e.key === "ArrowLeft") selectReel(activeIdx - 1);
+  else if (e.key === "ArrowRight") selectReel(activeIdx + 1);
+  else if (e.key === " ") { e.preventDefault(); togglePlay(); }
+  else if (e.key.toLowerCase() === "m") toggleMute();
+  else if (e.key.toLowerCase() === "c") {
+    const s = STYLES[activeIdx];
+    copyText(activeLang === "en" ? s.promptEn : s.promptZh, `COPIED STYLE ${s.id} PROMPT`);
+  }
+});
+
+// Initialize
+buildFilmstrip();
+buildCatalog();
+buildPlaybookChecklist();
+selectReel(0);
+applyHashRoute();
+</script>
+</body>
+</html>

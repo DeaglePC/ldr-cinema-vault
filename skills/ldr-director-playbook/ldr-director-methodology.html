@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LDR CINEMA VAULT — Director &amp; Producer 10-Dimension Playbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: dark;
+    --obsidian: #08080a;
+    --velvet: #101014;
+    --velvet-2: #18171d;
+    --velvet-3: #222129;
+    --parchment: #f2efe8;
+    --stone: #918c84;
+    --stone-dim: #5e5a54;
+    --hairline: rgba(242, 239, 232, 0.11);
+    --hairline-strong: rgba(242, 239, 232, 0.24);
+    --crimson: #cf352b;
+    --kodak: #d7a863;
+    --font-display: 'Instrument Serif', 'Noto Serif SC', Georgia, serif;
+    --font-serif-cn: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+    --font-sans: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --ease-cinema: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(242, 239, 232, 0.16) transparent;
+  }
+  ::-webkit-scrollbar { width: 5px; height: 5px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(242, 239, 232, 0.14); border-radius: 999px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(215, 168, 99, 0.58); }
+  ::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+  ::-webkit-scrollbar-corner { background: transparent; }
+  ::selection { background: rgba(215, 168, 99, 0.3); color: var(--parchment); }
+  :focus-visible { outline: 1px solid var(--kodak); outline-offset: 2px; }
+
+  html {
+    color-scheme: dark;
+    background: var(--obsidian);
+    color: var(--parchment);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--obsidian);
+    color: var(--parchment);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.65;
+    overflow-x: hidden;
+    position: relative;
+  }
+  .film-grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 900;
+    opacity: 0.032;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .ambient-glow {
+    position: fixed;
+    top: -180px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120vw;
+    height: 760px;
+    pointer-events: none;
+    z-index: 0;
+    background: radial-gradient(ellipse 55% 50% at 38% 36%, rgba(215, 168, 99, 0.14), rgba(215, 168, 99, 0.03) 48%, transparent 75%);
+  }
+  .edge-rail {
+    position: fixed;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    writing-mode: vertical-rl;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.24em;
+    color: var(--stone-dim);
+    text-transform: uppercase;
+    white-space: nowrap;
+    z-index: 20;
+    pointer-events: none;
+    user-select: none;
+  }
+  @media (max-width: 1360px) { .edge-rail { display: none; } }
+
+  /* Unified Cinema Topbar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8, 8, 10, 0.8);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .topbar-inner {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 0 28px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--parchment);
+  }
+  .tally-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--crimson);
+    box-shadow: 0 0 12px rgba(207, 53, 43, 0.85);
+    animation: pulse-tally 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse-tally {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.86); }
+  }
+  .brand-name {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--stone);
+    padding-left: 12px;
+    border-left: 1px solid var(--hairline);
+  }
+  @media (max-width: 760px) { .brand-sub { display: none; } }
+  .nav-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .nav-link {
+    appearance: none;
+    background: transparent;
+    color: var(--stone);
+    border: 1px solid transparent;
+    border-radius: 2px;
+    padding: 6px 12px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s var(--ease-cinema);
+  }
+  .nav-link:hover { color: var(--parchment); border-color: var(--hairline-strong); }
+  .nav-link.active-room {
+    color: var(--kodak);
+    border-color: rgba(215, 168, 99, 0.45);
+    background: rgba(215, 168, 99, 0.08);
+  }
+  .mini-btn {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--hairline-strong);
+    color: var(--parchment);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s var(--ease-cinema);
+  }
+  .mini-btn:hover { border-color: var(--kodak); color: var(--kodak); }
+  .mini-btn.solid {
+    background: var(--parchment);
+    color: var(--obsidian);
+    border-color: var(--parchment);
+    font-weight: 700;
+  }
+  .mini-btn.solid:hover { background: var(--kodak); border-color: var(--kodak); color: var(--obsidian); }
+
+  .shell {
+    position: relative;
+    z-index: 2;
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 0 28px 96px;
+  }
+  @media (max-width: 680px) { .topbar-inner, .shell { padding-left: 16px; padding-right: 16px; } }
+
+  .masthead {
+    padding: 36px 0 26px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 24px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  @media (max-width: 820px) { .masthead { grid-template-columns: 1fr; } }
+  .masthead-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    color: var(--kodak);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .masthead h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(2.4rem, 5vw, 4.4rem);
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+    color: var(--parchment);
+  }
+  .masthead h1 em { font-style: italic; color: var(--kodak); }
+  .masthead-cn {
+    margin-top: 10px;
+    font-family: var(--font-serif-cn);
+    font-size: 15px;
+    color: var(--stone);
+    letter-spacing: 0.04em;
+    max-width: 720px;
+  }
+  .masthead-stats { display: flex; gap: 28px; align-items: flex-end; }
+  .stat { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+  @media (max-width: 820px) { .stat { align-items: flex-start; } }
+  .stat-val { font-family: var(--font-display); font-size: 32px; line-height: 1; color: var(--parchment); }
+  .stat-lbl { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.16em; color: var(--stone); text-transform: uppercase; }
+
+  .pb-toolbar {
+    position: sticky;
+    top: 60px;
+    z-index: 60;
+    margin-top: 28px;
+    padding: 12px 0;
+    background: rgba(8, 8, 10, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pb-tabs { display: flex; flex-wrap: wrap; gap: 5px; }
+  .pb-tab {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--hairline);
+    color: var(--stone);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    padding: 5px 9px;
+    cursor: pointer;
+    transition: all 0.22s var(--ease-cinema);
+  }
+  .pb-tab:hover { color: var(--parchment); border-color: var(--hairline-strong); }
+  .pb-tab.active { background: var(--parchment); color: var(--obsidian); border-color: var(--parchment); font-weight: 700; }
+
+  .pb-stack { margin-top: 28px; display: flex; flex-direction: column; gap: 28px; }
+  .pb-plate {
+    background: var(--velvet);
+    border: 1px solid var(--hairline);
+    padding: 28px 28px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    scroll-margin-top: 132px;
+  }
+  @media (max-width: 680px) { .pb-plate { padding: 18px 16px 22px; } }
+  .pb-plate.hidden { display: none; }
+  .pb-plate::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(215, 168, 99, 0.55), transparent 55%);
+    pointer-events: none;
+  }
+  .pb-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .pb-head-title { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  .pb-num { font-family: var(--font-display); font-style: italic; font-size: 34px; line-height: 0.9; color: var(--kodak); }
+  .pb-plate h2 { font-family: var(--font-serif-cn); font-size: 20px; font-weight: 700; color: var(--parchment); }
+  .pb-plate h2 small { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: 16px; color: var(--stone); margin-left: 8px; }
+  .pb-dept {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--stone);
+    border: 1px solid var(--hairline);
+    padding: 4px 10px;
+    background: var(--obsidian);
+  }
+  .pb-callout {
+    background: var(--obsidian);
+    border: 1px solid var(--hairline);
+    border-left: 2px solid var(--kodak);
+    padding: 14px 18px;
+    font-size: 13.5px;
+    color: var(--parchment);
+    line-height: 1.75;
+  }
+  .pb-callout strong { color: var(--kodak); font-weight: 600; }
+  code {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--kodak);
+    background: rgba(215, 168, 99, 0.08);
+    border: 1px solid rgba(215, 168, 99, 0.22);
+    padding: 1px 6px;
+  }
+  .pb-beat-label {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 8px;
+  }
+  .pb-beat-bar {
+    display: flex;
+    border: 1px solid var(--hairline-strong);
+    background: var(--obsidian);
+    min-height: 62px;
+    overflow: hidden;
+  }
+  @media (max-width: 760px) {
+    .pb-beat-bar { flex-direction: column; }
+    .pb-beat-seg { width: 100% !important; border-right: none !important; border-bottom: 1px solid var(--hairline); }
+  }
+  .pb-beat-seg {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    border-right: 1px solid rgba(242, 239, 232, 0.14);
+  }
+  .pb-beat-seg:last-child { border-right: none; }
+  .pb-beat-seg b { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.1em; color: var(--parchment); }
+  .pb-beat-seg span { font-size: 12px; color: rgba(242, 239, 232, 0.85); }
+
+  .pb-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .pb-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .pb-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  @media (max-width: 960px) { .pb-grid-3, .pb-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .pb-grid-2, .pb-grid-3, .pb-grid-4 { grid-template-columns: 1fr; } }
+
+  .pb-card {
+    background: var(--velvet-2);
+    border: 1px solid var(--hairline);
+    padding: 18px 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: border-color 0.25s var(--ease-cinema);
+  }
+  .pb-card:hover { border-color: var(--hairline-strong); }
+  .pb-card h3 { font-family: var(--font-serif-cn); font-size: 15px; font-weight: 700; color: var(--parchment); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pb-card p, .pb-card li { font-size: 13px; color: var(--stone); line-height: 1.72; }
+  .pb-card strong { color: var(--parchment); font-weight: 600; }
+  .pb-card ul { padding-left: 16px; display: flex; flex-direction: column; gap: 6px; }
+
+  .pb-stamp {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border: 1px solid rgba(215, 168, 99, 0.38);
+    color: var(--kodak);
+    background: rgba(215, 168, 99, 0.08);
+  }
+  .pb-stamp.crimson { border-color: rgba(207, 53, 43, 0.48); color: #ef6e66; background: rgba(207, 53, 43, 0.12); }
+  .pb-stamp.sage { border-color: rgba(109, 168, 141, 0.45); color: #87c5a8; background: rgba(109, 168, 141, 0.1); }
+  .pb-stamp.slate { border-color: rgba(110, 158, 194, 0.45); color: #93bede; background: rgba(110, 158, 194, 0.1); }
+
+  .reel-jump {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(215, 168, 99, 0.07);
+    border: 1px solid rgba(215, 168, 99, 0.3);
+    color: var(--kodak);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    padding: 2px 8px;
+    text-decoration: none;
+    transition: all 0.22s var(--ease-cinema);
+    margin: 2px 3px 2px 0;
+  }
+  .reel-jump:hover { background: var(--kodak); color: var(--obsidian); border-color: var(--kodak); }
+  .reel-jump-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: auto; padding-top: 4px; }
+
+  .pb-table-wrap { overflow-x: auto; border: 1px solid var(--hairline); background: var(--obsidian); }
+  .pb-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 680px; }
+  .pb-table th, .pb-table td { text-align: left; padding: 13px 15px; border-bottom: 1px solid var(--hairline); vertical-align: top; color: var(--stone); }
+  .pb-table tr:last-child td { border-bottom: none; }
+  .pb-table th { background: var(--velvet-2); font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--kodak); }
+  .pb-table td strong { color: var(--parchment); }
+  .pb-table tr:hover td { background: rgba(242, 239, 232, 0.025); }
+  .copy-chip {
+    appearance: none;
+    display: inline-block;
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--parchment);
+    background: var(--velvet-2);
+    border: 1px solid var(--hairline-strong);
+    padding: 5px 9px;
+    cursor: pointer;
+    transition: all 0.2s var(--ease-cinema);
+  }
+  .copy-chip:hover { border-color: var(--kodak); color: var(--kodak); }
+
+  .pb-mixer { display: flex; flex-direction: column; gap: 10px; }
+  .pb-track {
+    display: grid;
+    grid-template-columns: 190px 1fr 270px;
+    gap: 16px;
+    align-items: center;
+    background: var(--obsidian);
+    border: 1px solid var(--hairline);
+    border-left: 2px solid var(--kodak);
+    padding: 14px 16px;
+  }
+  .pb-track.t2 { border-left-color: #6da88d; }
+  .pb-track.t3 { border-left-color: #6e9ec2; }
+  .pb-track.t4 { border-left-color: var(--crimson); }
+  @media (max-width: 820px) { .pb-track { grid-template-columns: 1fr; gap: 8px; } }
+  .pb-track-name { display: flex; flex-direction: column; gap: 5px; align-items: flex-start; }
+  .pb-track-name strong { font-family: var(--font-serif-cn); font-size: 14.5px; color: var(--parchment); }
+  .pb-track-desc { font-size: 13px; color: var(--stone); }
+  .pb-track-rule { font-size: 12px; color: var(--parchment); border-left: 1px solid var(--hairline); padding-left: 14px; }
+  @media (max-width: 820px) { .pb-track-rule { border-left: none; padding-left: 0; padding-top: 8px; border-top: 1px solid var(--hairline); } }
+
+  .pb-gate {
+    background: var(--obsidian);
+    border: 1px solid var(--hairline);
+    border-top: 2px solid var(--crimson);
+    padding: 16px 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pb-gate.g2 { border-top-color: #6e9ec2; }
+  .pb-gate.g3 { border-top-color: var(--kodak); }
+  .pb-gate.g4 { border-top-color: #6da88d; }
+  .pb-gate strong { font-family: var(--font-serif-cn); font-size: 15px; color: var(--parchment); }
+  .pb-gate p { font-size: 12.5px; color: var(--stone); line-height: 1.68; }
+
+  .pb-progress-bar { height: 3px; width: 100%; background: var(--velvet-3); overflow: hidden; }
+  .pb-progress-fill { height: 100%; width: 0%; background: var(--kodak); transition: width 0.35s var(--ease-cinema); }
+  .pb-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 760px) { .pb-checklist { grid-template-columns: 1fr; } }
+  .pb-check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--obsidian);
+    border: 1px solid var(--hairline);
+    padding: 13px 15px;
+    cursor: pointer;
+    user-select: none;
+    transition: border-color 0.2s, opacity 0.2s;
+  }
+  .pb-check-item:hover { border-color: var(--hairline-strong); }
+  .pb-check-item input { margin-top: 3px; accent-color: var(--kodak); width: 15px; height: 15px; flex-shrink: 0; cursor: pointer; }
+  .pb-check-item span { font-size: 13px; color: var(--parchment); line-height: 1.6; }
+  .pb-check-item .chk-num { font-family: var(--font-mono); font-size: 11px; color: var(--kodak); margin-right: 6px; }
+  .pb-check-item.done { opacity: 0.52; border-color: rgba(109, 168, 141, 0.35); }
+  .pb-check-item.done span { text-decoration: line-through; }
+
+  .colophon {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--hairline);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    color: var(--stone);
+    font-family: var(--font-mono);
+    font-size: 11px;
+  }
+  .colophon a { color: var(--parchment); text-decoration: none; border-bottom: 1px solid var(--hairline); }
+  .colophon a:hover { color: var(--kodak); border-color: var(--kodak); }
+
+  .toast {
+    position: fixed;
+    bottom: 26px;
+    right: 26px;
+    z-index: 950;
+    background: var(--parchment);
+    color: var(--obsidian);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 10px 18px;
+    border: 1px solid var(--kodak);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.75);
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: all 0.28s var(--ease-cinema);
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+<div class="film-grain"></div>
+<div class="ambient-glow"></div>
+<div class="edge-rail">LDR CINEMA VAULT · DIRECTOR &amp; PRODUCER PLAYBOOK · TEN DEPARTMENTS</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../index.html#screening">
+      <span class="tally-dot"></span>
+      <span class="brand-name">LDR Cinema Vault</span>
+      <span class="brand-sub">14 ARCHIVAL VISUAL STYLES · DIRECTOR PLAYBOOK</span>
+    </a>
+    <nav class="nav-actions">
+      <a class="nav-link" href="../../index.html#screening">01 · Screening Room</a>
+      <a class="nav-link active-room" href="../../index.html#playbook">02 · Director Playbook</a>
+      <a class="mini-btn" href="SKILL.md" download="ldr-director-playbook-SKILL.md">Download SKILL.md</a>
+    </nav>
+  </div>
+</header>
+
+<main class="shell">
+  <section class="masthead">
+    <div>
+      <div class="masthead-eyebrow">PRODUCTION BIBLE · TEN DEPARTMENTS · GREENLIGHT PROTOCOL</div>
+      <h1>The Director’s &amp; Producer’s <em>Playbook.</em></h1>
+      <p class="masthead-cn">《爱、死亡和机器人》电影导演 × 执行制片人 10 大部门实战方法论 —— 从剧作节拍、角色锚点、五大运镜、四层混音到 S/A/B 预算路由与开拍 10 问闸门，直接联动 14 大纯画风放映厅。</p>
+    </div>
+    <div class="masthead-stats">
+      <div class="stat"><span class="stat-val">10</span><span class="stat-lbl">Departments</span></div>
+      <div class="stat"><span class="stat-val">04</span><span class="stat-lbl">Greenlight Gates</span></div>
+      <div class="stat"><span class="stat-val" id="pbHeroCheckStat">0/10</span><span class="stat-lbl">Slate Ready</span></div>
+    </div>
+  </section>
+
+  <div class="pb-toolbar">
+    <div class="pb-tabs" id="pbTabs">
+      <button class="pb-tab active" data-sec="all" type="button">ALL 10</button>
+      <button class="pb-tab" data-sec="s1" type="button">01 剧作与节拍</button>
+      <button class="pb-tab" data-sec="s2" type="button">02 角色与美术</button>
+      <button class="pb-tab" data-sec="s3" type="button">03 运镜与布光</button>
+      <button class="pb-tab" data-sec="s4" type="button">04 剪辑与转场</button>
+      <button class="pb-tab" data-sec="s5" type="button">05 声音与配乐</button>
+      <button class="pb-tab" data-sec="s6" type="button">06 表演与节奏</button>
+      <button class="pb-tab" data-sec="s7" type="button">07 预算与闸门</button>
+      <button class="pb-tab" data-sec="s8" type="button">08 开拍质检</button>
+    </div>
+    <a class="mini-btn" href="SKILL.md" download="ldr-director-playbook-SKILL.md">Playbook SKILL.md</a>
+  </div>
+
+  <div class="pb-stack">
+    <section class="pb-plate" data-pb-sec="s1">
+      <div class="pb-head">
+        <div class="pb-head-title"><span class="pb-num">01</span><h2>故事与剧作结构 <small>Story &amp; Screenplay</small></h2></div>
+        <span class="pb-dept">DEVELOPMENT · SCREENWRITING</span>
+      </div>
+      <div class="pb-callout"><strong>短片第一铁律：</strong>短片不是长片的缩水版，而是 <code>1 个高概念规则（What If）</code> × <code>1 个不可调和的冲突</code> × <code>1 次终局认知重构</code> 的极致爆破。能用画面和声音演的，绝不写一句废话台词。</div>
+      <div>
+        <div class="pb-beat-label">COMPRESSED TIMELINE · 分秒级压缩节拍轴（3 分钟 AI 短片 / 10 分钟完整短片对照）</div>
+        <div class="pb-beat-bar">
+          <div class="pb-beat-seg" style="width:12%;background:rgba(207,53,43,0.26)"><b>0–10%</b><span>强钩子入戏</span></div>
+          <div class="pb-beat-seg" style="width:23%;background:rgba(110,158,194,0.20)"><b>10–35%</b><span>视觉立规则（不念设定）</span></div>
+          <div class="pb-beat-seg" style="width:38%;background:rgba(215,168,99,0.22)"><b>35–75%</b><span>高频危机翻面（30–90s 升级）</span></div>
+          <div class="pb-beat-seg" style="width:17%;background:rgba(156,130,191,0.22)"><b>75–92%</b><span>感官 / 道德高潮</span></div>
+          <div class="pb-beat-seg" style="width:10%;background:rgba(109,168,141,0.24)"><b>92–100%</b><span>反转余韵</span></div>
+        </div>
+      </div>
+      <div class="pb-grid-3">
+        <div class="pb-card"><h3><span class="pb-stamp crimson">P1</span>认知颠覆 / 现实塌陷</h3><p>前 85% 让观众完全相信主角所见为真，终局撕碎现实表象（《裂缝之外》《溺水巨人》）。</p><div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-10">▶ Reel 10 · Swarm</a></div></div>
+        <div class="pb-card"><h3><span class="pb-stamp slate">P2</span>莫比乌斯死循环</h3><p>追杀与反杀在结局严丝合缝闭环，猎人与猎物互换宿命（《证人》）。</p><div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-02">▶ Reel 02 · The Witness</a></div></div>
+        <div class="pb-card"><h3><span class="pb-stamp">P3</span>封闭空间道德博弈</h3><p>密闭容器 + 外部死局 + 群体投票背叛，用极小场景榨出极大人性张力（《差劲旅行》）。</p><div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-01">▶ Reel 01 · Bad Travelling</a></div></div>
+        <div class="pb-card"><h3><span class="pb-stamp sage">P4</span>上帝视角荒诞讽刺</h3><p>用极度冷静/微小/局外视角，把人类傲慢与灾变拍成冷面喜剧（《迷你亡灵之夜》《自动化客户服务》）。</p><div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-05">▶ Reel 05 · Mini Dead</a><a class="reel-jump" href="../../index.html#reel-14">▶ Reel 14 · ACS</a></div></div>
+        <div class="pb-card"><h3><span class="pb-stamp">P5</span>存在主义诗意寓言</h3><p>弱化正反派对抗，用一段旅程或演化追问“何为自我与真实”（《齐马蓝》《机器的脉动》）。</p><div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-03">▶ Reel 03 · Zima Blue</a><a class="reel-jump" href="../../index.html#reel-04">▶ Reel 04 · Pulse</a></div></div>
+        <div class="pb-card"><h3><span class="pb-stamp crimson">P6 &amp; P7</span>无台词感官 / 切面奇观</h3><p>零对白全靠肢体与声场驱动欲望（《吉巴罗》），或只切最生猛的一战让观众脑补宏大世界（《杀戮小队》）。</p><div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-12">▶ Reel 12 · Jibaro</a><a class="reel-jump" href="../../index.html#reel-09">▶ Reel 09 · Kill Team</a></div></div>
+      </div>
+    </section>
+
+    <section class="pb-plate" data-pb-sec="s2">
+      <div class="pb-head">
+        <div class="pb-head-title"><span class="pb-num">02—03</span><h2>角色视觉锚点 × 美术指导与色彩脚本 <small>Character &amp; Color Script</small></h2></div>
+        <span class="pb-dept">ART DIRECTION · CHARACTER DESIGN</span>
+      </div>
+      <div class="pb-grid-2">
+        <div class="pb-card">
+          <h3><span class="pb-stamp slate">CHARACTER</span>“3 秒识人”剪影与 AI 锁脸铁律</h3>
+          <ul>
+            <li><strong>纯黑剪影测试</strong>：去掉一切细节只剩黑影，仍能一眼认出角色（比例、头型、标志物）。</li>
+            <li><strong>人设反差公式</strong>：外壳身份 × 性格/处境强烈反差（老农 × 杀鼠机甲、萌机器人 × 毒舌橘猫）。</li>
+            <li><strong>3–4 个视觉锚点锁死</strong>：固定服装主色、1 件标志道具、1 处独特局部特征、1 个招牌微动作。开拍前先出三视图定妆卡。</li>
+          </ul>
+          <div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-06">▶ Reel 06 · Three Robots</a><a class="reel-jump" href="../../index.html#reel-11">▶ Reel 11 · Mason's Rats</a></div>
+        </div>
+        <div class="pb-card">
+          <h3><span class="pb-stamp">COLOR SCRIPT</span>形式服从主题 + 70/20/10 色彩脚本</h3>
+          <ul>
+            <li><strong>画风即叙事</strong>：选画风必须匹配故事内核（消费讽刺 → 软胶潮玩 3D；未知恐惧 → 厚涂油画隐去细节；欲望虚妄 → 写实珠玉撞粗犷油画背景）。</li>
+            <li><strong>70 / 20 / 10 色盘法则</strong>：70% 主情绪基底色 + 20% 环境过渡色 + 10% 高饱和叙事强调色（只给关键人物/危机/希望）。</li>
+            <li><strong>画风与场景解耦</strong>：直接调用 <code>ldr-visual-styles</code> 14 套纯画风公式，严禁把原片道具硬编码进新题材。</li>
+          </ul>
+          <div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-07">▶ Reel 07 · Tall Grass</a><a class="reel-jump" href="../../index.html#reel-13">▶ Reel 13 · Ice</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-plate" data-pb-sec="s3">
+      <div class="pb-head">
+        <div class="pb-head-title"><span class="pb-num">04—05</span><h2>摄影运镜五大流派 × 以暗作画布光法 <small>Cinematography &amp; Lighting</small></h2></div>
+        <span class="pb-dept">DIRECTOR OF PHOTOGRAPHY · GAFFER</span>
+      </div>
+      <div class="pb-table-wrap">
+        <table class="pb-table">
+          <thead>
+            <tr>
+              <th style="width:190px">运镜流派 / 样片跳转</th>
+              <th style="width:190px">核心调度动作</th>
+              <th>叙事情绪功能</th>
+              <th style="width:270px">AI 镜头锚点（点击复制）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. 拟真手持失控派</strong><br><a class="reel-jump" href="../../index.html#reel-02">▶ 02 证人</a><a class="reel-jump" href="../../index.html#reel-12">▶ 12 吉巴罗</a></td><td>急甩镜、突兀急推拉、荷兰倾斜角、贴身跑酷跟拍、拉焦呼吸</td><td>制造焦虑、窒息、失控逃亡与感官过载</td><td><button class="copy-chip" data-copy="erratic handheld, whip pan, shallow racking focus" type="button">erratic handheld, whip pan, shallow racking focus</button></td></tr>
+            <tr><td><strong>2. 手术刀空间调度派</strong><br><a class="reel-jump" href="../../index.html#reel-01">▶ 01 差劲旅行</a></td><td>克制匀速轨道平推、严守 180° 轴线、人物精准落点、压迫近景</td><td>锁死密室地理，强化心理博弈与无路可逃感</td><td><button class="copy-chip" data-copy="controlled slow dolly push-in, locked spatial blocking" type="button">controlled slow dolly push-in, locked spatial blocking</button></td></tr>
+            <tr><td><strong>3. 几何对称禅意派</strong><br><a class="reel-jump" href="../../index.html#reel-03">▶ 03 齐马蓝</a><a class="reel-jump" href="../../index.html#reel-13">▶ 13 冰</a></td><td>工整中心对称、建筑线条切割、缓慢平移、速率由快渐慢</td><td>宿命感、孤独感、存在主义沉思与宏大史诗</td><td><button class="copy-chip" data-copy="symmetrical architectural framing, slow lateral pan" type="button">symmetrical architectural framing, slow lateral pan</button></td></tr>
+            <tr><td><strong>4. 移轴微缩上帝派</strong><br><a class="reel-jump" href="../../index.html#reel-05">▶ 05 迷你亡灵</a></td><td>高位固定俯拍、极端移轴微距浅景深、终局无限拉远至星河</td><td>荒诞黑色幽默、上帝视角俯瞰人类渺小</td><td><button class="copy-chip" data-copy="high-angle tilt-shift miniature diorama, locked overhead" type="button">high-angle tilt-shift miniature diorama, locked overhead</button></td></tr>
+            <tr><td><strong>5. 贴身动作奇观派</strong><br><a class="reel-jump" href="../../index.html#reel-09">▶ 09 杀戮小队</a></td><td>过肩贴身跟拍、低机位仰拍造巨物压迫、速度曲线抽帧变速</td><td>硬核动作冲击、速度张力与怪兽尺度压迫</td><td><button class="copy-chip" data-copy="dynamic low-angle tracking shot, speed-ramp impact" type="button">dynamic low-angle tracking shot, speed-ramp impact</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pb-grid-2">
+        <div class="pb-card">
+          <h3><span class="pb-stamp">LIGHTING</span>以暗作画（Painting with Darkness）</h3>
+          <ul>
+            <li><strong>敢留 60% 暗部</strong>：把光只打在叙事焦点（眼神、手、关键道具）上，拒绝均匀“棚拍大白光”。</li>
+            <li><strong>实用光源驱动</strong>：光线必须来自画内动机（提灯、屏幕、车灯、炉火、生物荧光、窗缝月光）。</li>
+            <li><strong>冷暖色温对冲 + 细轮廓光</strong>：暖点光撞冷暗部建立心理反差，背侧轮廓光把主体从黑影里剥离。</li>
+          </ul>
+        </div>
+        <div class="pb-card">
+          <h3><span class="pb-stamp slate">OPTICS</span>6 招消除“AI / CG 塑料感”</h3>
+          <ul>
+            <li>主动注入：<strong>变形宽银幕眩光</strong>、轻微边缘色散、焦点呼吸效应、空气薄雾/微尘、180° 快门自然动态模糊。</li>
+            <li>终期全片叠一层<strong>统一的 35mm 胶片颗粒或画布纹理</strong>，把各镜画面熔成同一部电影。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-plate" data-pb-sec="s4">
+      <div class="pb-head">
+        <div class="pb-head-title"><span class="pb-num">06</span><h2>剪辑节奏与拯救 AI 拼贴感的三大电影术 <small>Editing &amp; Pacing</small></h2></div>
+        <span class="pb-dept">POST-PRODUCTION · EDITING</span>
+      </div>
+      <div class="pb-grid-3">
+        <div class="pb-card"><h3><span class="pb-stamp crimson">J-CUT / L-CUT</span>声画错位无缝缝合</h3><p>下一镜的环境音、脚步或重音提前 <strong>0.5–1.2 秒</strong> 进场再切画面（J-Cut），或上镜尾音延续到下镜反应特写（L-Cut）——瞬间消灭 8 秒 AI 分段的 PPT 割裂感。</p></div>
+        <div class="pb-card"><h3><span class="pb-stamp slate">INSERT SHOT</span>1 秒细节插镜救场</h3><p>两段 AI 镜头人物姿态微有跳变时，中间插入 <strong>1–1.5 秒局部特写</strong>（握拳、踩水、仪表亮红灯、眼神微缩），观众大脑会自动补全动作连续性。</p></div>
+        <div class="pb-card"><h3><span class="pb-stamp">BREATHING WAVE</span>快中见慢的节奏波浪</h3><p>建立镜 3–5 秒 → 叙事推进 2–4 秒 → 高潮快切 0.8–1.8 秒 → <strong>在最震撼一击前刻意静音留白 0.5 秒</strong>，形成压倒性情绪爆破。</p></div>
+      </div>
+    </section>
+
+    <section class="pb-plate" data-pb-sec="s5">
+      <div class="pb-head">
+        <div class="pb-head-title"><span class="pb-num">07</span><h2>声音设计、拟音与配乐（占电影感 50%） <small>Four-Layer Audio Mix</small></h2></div>
+        <span class="pb-dept">SOUND DESIGN · COMPOSER</span>
+      </div>
+      <div class="pb-mixer">
+        <div class="pb-track"><div class="pb-track-name"><span class="pb-stamp">CH 01 · AMBIENCE</span><strong>底层环境音床</strong></div><div class="pb-track-desc">雨夜、船舱木头吱呀、城市低频嗡鸣、深空闷响——定义空间大小与湿度。</div><div class="pb-track-rule"><strong>铁律：</strong>必须跨镜头贯穿整个场景，绝不能每 8 秒断一次。</div></div>
+        <div class="pb-track t2"><div class="pb-track-name"><span class="pb-stamp sage">CH 02 · FOLEY</span><strong>高密度贴耳拟音</strong></div><div class="pb-track-desc">布料摩擦、金属刮擦、鞋底碎石、呼吸吞咽、电机伺服声——赋予画面“触觉重量”。</div><div class="pb-track-rule"><strong>铁律：</strong>画风越抽象/风格化，拟音越要写实细腻。</div></div>
+        <div class="pb-track t3"><div class="pb-track-name"><span class="pb-stamp slate">CH 03 · SUBJECTIVE</span><strong>心理主观声场</strong></div><div class="pb-track-desc">耳鸣高频啸叫、心跳低频重击、水下闷响、<strong>瞬间全轨抽空静音（Audio Drop-out）</strong>。</div><div class="pb-track-rule"><strong>神技：</strong>《吉巴罗》式主观声场，比台词更直击生理恐惧。</div></div>
+        <div class="pb-track t4"><div class="pb-track-name"><span class="pb-stamp crimson">CH 04 · SCORE</span><strong>配乐与主题动机</strong></div><div class="pb-track-desc">极简低频脉冲托底 + 1 段 4–8 小节主题动机变奏，或惨烈时刻配轻快复古曲造黑色反差。</div><div class="pb-track-rule"><strong>铁律：</strong>克制留白！严禁从头到尾铺廉价史诗罐头 BGM。</div></div>
+      </div>
+    </section>
+
+    <section class="pb-plate" data-pb-sec="s6">
+      <div class="pb-head">
+        <div class="pb-head-title"><span class="pb-num">08</span><h2>表演指导与 AI 单镜头动作负荷铁律 <small>Performance &amp; Cadence</small></h2></div>
+        <span class="pb-dept">DIRECTING · ANIMATION</span>
+      </div>
+      <div class="pb-grid-3">
+        <div class="pb-card"><h3><span class="pb-stamp slate">REALISTIC</span>微表情胜过嘶吼</h3><p>眼神躲闪、眨眼频率、喉结吞咽、肩膀微僵——克制微动作在 AI 视频中还原度极高且极具电影高级感；大喊大叫反而最容易面部崩坏。</p></div>
+        <div class="pb-card"><h3><span class="pb-stamp">STYLIZED</span>顿点与抽帧出喜剧</h3><p>善用 <strong>0.5 秒冷面停顿（Comedic Beat）</strong> 与抽帧节奏（<code>12fps stepped</code> / <code>stop-motion cadence</code>），讽刺喜剧节奏翻倍。</p><div class="reel-jump-row"><a class="reel-jump" href="../../index.html#reel-08">▶ Reel 08 · Clay Stop-Motion</a></div></div>
+        <div class="pb-card"><h3><span class="pb-stamp crimson">AI IRON LAW</span>单镜“1 动作 + 1 转折”</h3><p>每条 5–8 秒 AI 镜头只安排 <strong>1 个明确物理主动作 + 1 次视线/微表情转折</strong>。绝不塞 3 个连续大动作——用拆镜和剪辑解决复杂戏。</p></div>
+      </div>
+    </section>
+
+    <section class="pb-plate" data-pb-sec="s7">
+      <div class="pb-head">
+        <div class="pb-head-title"><span class="pb-num">09</span><h2>制片人视角：S/A/B 预算分层与四道绿灯闸门 <small>Executive Producer Pipeline</small></h2></div>
+        <span class="pb-dept">PRODUCING · PIPELINE ROUTING</span>
+      </div>
+      <div class="pb-table-wrap">
+        <table class="pb-table">
+          <thead>
+            <tr><th style="width:140px">镜头等级</th><th style="width:95px">全片占比</th><th>镜头类型</th><th>AI 军火库最优路由</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="pb-stamp crimson">S 级英雄镜</span></td><td><strong>15–20%</strong></td><td>开场定调奇观、核心大特写、高难打斗/舞蹈、终局反转定格</td><td>Antigravity 精修首尾帧双锁 + <strong>LibTV</strong>（<code>MAGI-2</code> / <code>Kling 3.0</code> / <code>Seedance 2.5</code> / <code>HappyWan</code>）</td></tr>
+            <tr><td><span class="pb-stamp">A 级主叙事</span></td><td><strong>50–55%</strong></td><td>常规角色交互、中近景表演、情绪推进镜</td><td>Antigravity 垫三视图出首帧 + <strong>Google Flow Ultra</strong>（<code>Omni 1.2 Flash</code>，仅 24 点/8 秒含 48kHz 原声）</td></tr>
+            <tr><td><span class="pb-stamp sage">B 级氛围插镜</span></td><td><strong>25–30%</strong></td><td>环境建立空镜、手/道具细节 Insert Shot、过渡镜头</td><td><strong>RTX 5080 ComfyUI 本地</strong>（<code>LTX-2.5</code> / <code>Wan 2.2</code>，0 边际成本无限抽卡）或 Google Flow</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pb-grid-4">
+        <div class="pb-gate"><span class="pb-stamp crimson" style="align-self:flex-start">GATE 01</span><strong>动态分镜 Animatic</strong><p>先拿静态分镜图 + 临时配音/音效剪出全片节奏。不花 1 分视频算力先验证故事成立！</p></div>
+        <div class="pb-gate g2"><span class="pb-stamp slate" style="align-self:flex-start">GATE 02</span><strong>Look-Dev 压力测试</strong><p>出三视图后只测 2 个跨场景镜，核验人脸锚点与手绘笔触不漂移再放行量产。</p></div>
+        <div class="pb-gate g3"><span class="pb-stamp" style="align-self:flex-start">GATE 03</span><strong>逐镜抽帧 QC</strong><p>每条成片用 <code>ffmpeg</code> 抽 2×2 动态帧肉眼检查穿帮、轴线与起止姿态衔接。</p></div>
+        <div class="pb-gate g4"><span class="pb-stamp sage" style="align-self:flex-start">GATE 04</span><strong>精剪混音与统一调色</strong><p>J/L-Cut 缝合 + 贯穿环境音床 + 四层混音 + 统一 Lut 颗粒，彻底抹平 AI 拼贴感。</p></div>
+      </div>
+    </section>
+
+    <section class="pb-plate" data-pb-sec="s8">
+      <div class="pb-head">
+        <div class="pb-head-title"><span class="pb-num">10</span><h2>开拍前 10 问交互质检清单 <small>Pre-Production Greenlight Slate</small></h2></div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span class="pb-dept" id="pbCheckProgress">COMPLETED 0 / 10</span>
+          <button class="mini-btn" id="pbResetChecksBtn" type="button">Reset</button>
+        </div>
+      </div>
+      <div class="pb-progress-bar"><div class="pb-progress-fill" id="pbProgressFill"></div></div>
+      <div class="pb-checklist" id="pbChecklist"></div>
+    </section>
+  </div>
+
+  <footer class="colophon">
+    <span>SKILL: skills/ldr-director-playbook/SKILL.md · UNIFIED CRITERION × A24 ARCHIVAL EDITION</span>
+    <a href="../../index.html#screening">← 返回 14 大纯画风放映厅主页</a>
+  </footer>
+</main>
+
+<div class="toast" id="toast">COPIED</div>
+
+<script>
+const toastEl = document.getElementById("toast");
+let toastTimer = null;
+function showToast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
+}
+document.querySelectorAll("[data-copy]").forEach(btn => {
+  btn.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(btn.dataset.copy); } catch {}
+    showToast("CAMERA ANCHOR COPIED");
+  });
+});
+document.querySelectorAll("#pbTabs .pb-tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#pbTabs .pb-tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    const target = btn.dataset.sec;
+    document.querySelectorAll(".pb-plate").forEach(p => {
+      p.classList.toggle("hidden", target !== "all" && p.dataset.pbSec !== target);
+    });
+  });
+});
+
+const PB_CHECKS = [
+  "一句话 Logline（≤30字）：说清「谁 + 反常危机 + 终局反转」",
+  "前 15 秒钩子：零废话开场，第一镜就有异常事件或视觉奇观",
+  "画风服从主题：已选纯画风解耦模板，未混入无关原片场景",
+  "角色 3–4 视觉锚点：已出三视图定妆卡，纯黑剪影可一眼认出",
+  "色彩脚本 70/20/10：主基底色、过渡色与情绪强调色已锁定",
+  "空间 180° 轴线：所有对手戏/追逐戏的人物朝向已标清不乱跳",
+  "单镜动作负荷：无任何 5–8 秒分镜塞入超过 2 个大动作",
+  "声场预设计：已规划贯穿全场的环境音床、静音留白点与配乐切入点",
+  "Gate 1 Animatic：已用静态分镜 + 临时声音验证故事节奏成立",
+  "S/A/B 预算路由：已标出 20% S 级英雄镜与 80% Flow/5080 铺量镜"
+];
+const STORE_KEY = "ldr_vault_greenlight_checks_v1";
+const container = document.getElementById("pbChecklist");
+const progressText = document.getElementById("pbCheckProgress");
+const progressFill = document.getElementById("pbProgressFill");
+const heroStat = document.getElementById("pbHeroCheckStat");
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); } catch {}
+
+function syncProgress() {
+  const boxes = [...container.querySelectorAll("input[type=checkbox]")];
+  const doneIndices = boxes.map((b, i) => b.checked ? i : -1).filter(i => i >= 0);
+  const count = doneIndices.length;
+  progressText.textContent = `COMPLETED ${count} / ${PB_CHECKS.length}`;
+  heroStat.textContent = `${count}/${PB_CHECKS.length}`;
+  progressFill.style.width = `${(count / PB_CHECKS.length) * 100}%`;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(doneIndices)); } catch {}
+}
+PB_CHECKS.forEach((txt, i) => {
+  const label = document.createElement("label");
+  label.className = "pb-check-item";
+  const checked = saved.includes(i);
+  if (checked) label.classList.add("done");
+  label.innerHTML = `<input type="checkbox" ${checked ? "checked" : ""}><span><span class="chk-num">${String(i + 1).padStart(2, "0")}</span>${txt}</span>`;
+  label.querySelector("input").addEventListener("change", (e) => {
+    label.classList.toggle("done", e.target.checked);
+    syncProgress();
+  });
+  container.appendChild(label);
+});
+syncProgress();
+document.getElementById("pbResetChecksBtn").addEventListener("click", () => {
+  container.querySelectorAll("input[type=checkbox]").forEach(b => {
+    b.checked = false;
+    b.closest(".pb-check-item").classList.remove("done");
+  });
+  syncProgress();
+  showToast("GREENLIGHT CHECKLIST RESET");
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+name: Deploy LDR Cinema Vault to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify vault assets and skills
+        run: |
+          test -f index.html
+          test -f skills/ldr-visual-styles/SKILL.md
+          test -f skills/ldr-director-playbook/SKILL.md
+          test -f skills/ldr-director-playbook/ldr-director-methodology.html
+          test -f skills/google-flow-cinema-pipeline/SKILL.md
+          test -f media/fivestars/FIVE_STARS_Trailer_720p.mp4
+          for i in $(seq -w 1 14); do
+            test -f "media/videos/style_${i}.mp4" || { echo "Missing style_${i}.mp4"; exit 1; }
+            test -f "media/thumbs/style_${i}.jpg" || { echo "Missing style_${i}.jpg"; exit 1; }
+          done
+          echo "All 14 styles, videos, thumbnails, pipeline v2.0 skill, and Five Stars showcase verified."
+
+      - name: Stage static site artifact
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html README.md LICENSE _site/
+          touch _site/.nojekyll
+          cp -R skills media _site/
+          du -sh _site
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
