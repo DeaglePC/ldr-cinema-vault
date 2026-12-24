@@ -1,174 +1,120 @@
 ---
 name: google-flow-cinema-pipeline
-description: End-to-end v2.0 8–10 minute AI animated/sci-fi featurette production pipeline using Antigravity/Codex character sheets, VoxCPM2 MLX 4-bit multi-character voice design & reference cloning (48kHz on Apple Silicon), Google Flow native Characters + Omni 1.2 Flash (anti-throttle + auto tab-recycling resumable batch), Google Flow Music 5-Act pure-instrumental scoring, Apple Silicon GPU Anime4K CNN 1080p neural super-resolution, auto-fit native 1920x1080 macOS Swift CoreGraphics bilingual cards/subtitles, and Python cosine auto-ducking -16 LUFS cinema mastering. Use whenever the user asks to produce a complete multi-minute AI short film (3–12 min) with cross-shot character consistency, multi-character voice acting, bespoke cinema soundtrack, bilingual subtitles, and 1080p super-resolution.
+description: End-to-end v3.0 AI featurette production pipeline calibrated against 6 original Love, Death & Robots 1080p episodes: unified 24fps integer-frame + 48kHz PCM single-encode mastering (zero audio drift), variable-length timeline.edl.json with J/L-Cuts and explicit no_score silence windows, STFT 1.8–4.5 kHz speech-clarity ducking, content-addressed VoxCPM2 MLX 4-bit multi-character dubbing, cross-shot SHA-256 deduplicated Google Flow batching, multi-profile frame-preserving 1080p upscaling, clean-stroke Swift subtitles + external SRTs, and an automated 10-case regression suite.
 ---
 
-# Google Flow Cinema Pipeline v2.0（完整长短片端到端制片管线）
+# Google Flow Cinema Pipeline v3.0（原片实测校准 · 帧级同步工业版）
 
-一套经过 **《RED HORIZON / 红土梦航》（9m18s · 44 镜 · 单人旁白）** 与 **《FIVE STARS / 五星好评》（8m26s · 40 镜 · 6 角色 VoxCPM2 英文配音 · 中英双语字幕 · 5 幕原声）** 双片全链路实跑验证的工业级 AI 电影制片技能。
-
----
-
-## 0. 环境、存储与工具路由
-
-| 组件 | 用途 | 关键约定与避坑铁律 |
-| --- | --- | --- |
-| **外置盘大文件路由** | 模型缓存、虚拟环境、1080p 中间缓存与母带 | 16 GB 内存 / 256 GB 内置盘 Mac 优先将项目与 `HF_HOME` / `MODELSCOPE_CACHE` 放到外置 SSD（如 `/Volumes/256`） |
-| **生图与定妆（0 积分）** | 角色三视图、场景设定图 | 优先 Antigravity 内置 `image-generator`；遇偶发拒图或需备选时可用 Codex CLI，**不消耗 LibTV 积分** |
-| **VoxCPM2 多角色配音** | 本地免费 48 kHz 英文/中英多角色配音 | **严禁在 16 GB Mac 上用原版 PyTorch MPS `float32`（会换页卡死）！**必须走 `mlx-audio` + ModelScope **`mlx-community/VoxCPM2-4bit`**（仅占 ~2.3 GB 内存，单句 4–9s） |
-| **Google Flow（`ego-browser`）** | 原生角色锁定 + `Omni 1.2 Flash` 批产（720p · 12s） | 必须用 Ultra 账号 `/u/2/`（`https://flow.google.com/u/2/`）；强制 2 并发 + 10s 间距 + 18s 冷却 + **每 3 组自动回收标签页防 Chromium 假死** |
-| **Google Flow Music（`ego-browser`）** | 5 幕定制纯器乐交响/爵士原声 | `https://www.flowmusic.app/` 开启 `Instrumental`；禁止提作曲家/电影名；同名双版用 `data-dl-target` 精准锁定首条下载 |
-| **本机超分（2D / 风格化 3D）** | Apple Silicon GPU 实时 1080p 超分（~4s/镜） | `mpv --vf=gpu=w=1920:h=1080` + Anime4K v4.0.1 CNN GLSL + `h264_videotoolbox`（实测 2D 清线与风格化 PBR 3D 均极锐利） |
-| **写实超分备选** | 超写实皮肤/微纹理扩散超分 | 路由至自有 RTX 5080（16GB）跑 `Real-ESRGAN x2plus` / `SeedVR2` |
-| **字幕与卡片渲染** | 原生 `1920×1080` 自适应防溢出中英双语卡片与字幕 | 零 Python 依赖：本技能 `scripts/render_cards.swift`（自动缩字与折行，彻底杜绝长英文溢出画面） |
-| **混音母带** | 5 幕原声跨幕淡变 + Python 余弦平滑避让 + `-16 LUFS` | 本技能 `scripts/build_master_1080p.py`（彻底解决 FFmpeg 嵌套 `if()` 超过 50 句报错 234 的坑） |
+基于本机 NAS **6 集 1080p《爱、死亡和机器人》原片**与 8 分 26 秒实拍片《五星好评》的深度法医级审片重构而成，根治了 v2.0 时代的五大隐形工程事故（逐段 AAC 拼接 1.31 秒音画漂移、跨镜错片重片、288→287 掉帧、192 kHz 预处理采样率漂移、6 帧双字幕重合与全片音乐压死动态）。
 
 ---
 
-## 1. Phase 1 · 5 幕结构化分镜与多角色剧本清单（`shots_manifest.json`）
+## 0. v3.0 核心架构铁律（与 v2.0 的本质区别）
 
-1. **体量规划**：8–10 分钟标准短片 = **40–44 条 12 秒镜头** + 片头卡（5s）+ 5 张幕间卡（3.2s×5）+ 片尾卡（6.5s）。
-2. **画风与纯拟音铁律（最关键！）**：
-   - 将 `ldr-visual-styles` 选定的纯画风 DNA 写入 `style_prefix`，注入每镜 Prompt；
-   - **当使用 VoxCPM2 独立配音时**，每镜 Google Flow Prompt 末尾必须写死：
-     `Audio: pure crisp ambient foley, mechanical servos, and environmental acoustics only; strictly zero spoken dialogue, zero narration, zero human voices, zero singing.`
-   - 让 Google Flow 专注输出电影级 48 kHz 环境拟音，100% 干净的人声对白全部由 VoxCPM2 接管，彻底消除 AI 视频口型穿帮与语种乱语。
-3. **v2.0 `shots_manifest.json` 标准结构**：
-   ```json
-   {
-     "title_en": "FIVE STARS",
-     "title_cn": "五星好评",
-     "eyebrow": "AN ORIGINAL AI SHORT FILM",
-     "tagline": "...",
-     "style_prefix": "...",
-     "audio_suffix": "Audio: pure crisp ambient foley ... strictly zero spoken dialogue ...",
-     "acts": [
-       { "id": "ACT_I", "num": "ACT I", "en": "ORDER #0404", "cn": "第一幕 · 0404 号订单", "sub": "...", "palette": "ochre", "shots": [1, 7] }
-     ],
-     "voices": {
-       "K04": {
-         "name": "K-04",
-         "cn_name": "K-04",
-         "design_prompt": "A refined middle-aged British male museum curator, dry scholarly tone...",
-         "seed_line": "Fascinating. Notice how the carbon-based primates sealed their beverages.",
-         "eq_filter": "highpass=f=240,lowpass=f=5600,acompressor=threshold=-16dB:ratio=3:attack=5:release=60,aecho=0.8:0.88:12:0.14"
-       }
-     },
-     "shots": [
-       {
-         "id": "S01",
-         "act": "ACT_I",
-         "ingredients": ["K04", "B99", "BobaShop"],
-         "prompt": "...",
-         "lines": [
-           { "speaker": "K04", "start": 1.2, "style": "calm scholarly wonder", "en": "...", "cn": "..." }
-         ]
-       }
-     ]
-   }
-   ```
+1. **统一时钟与单次编码（根治 1.31 秒音画漂移）**：
+   - 全片锁定 **24 fps 整数帧** 与 **48 kHz 浮点 PCM**（`1 帧 = 2,000 采样` 精确对齐）；
+   - **严禁逐段编码 AAC 再 `concat -c copy`！** 画面走纯视频帧裁切拼接（`-an`），音频全部在 48 kHz PCM 下混成独立分轨（`DX` / `AMB_Foley` / `MX` / `ME` / `Master`），末端只执行**一次两遍 EBU R128 `loudnorm` + 单次 AAC 编码**。
+2. **12 秒是素材上限，不是成片镜长（`timeline.edl.json`）**：
+   - 支持可变镜长裁切 `[src_in_f, src_out_f)`、全局时间轴对白（允许跨切口 J-Cut / L-Cut）、显式 `no_score_windows_f`（30%–45% 真实无乐留白，在 `stems/MX.wav` 可独听验真）。
+   - 素材预算按“有效可用秒数 × 80% 验收率”估算，不再按“40×12=480 秒”硬拼凑。
+3. **身份唯一归属 + 跨镜 SHA-256 防重片（根治 S04==S15 错片）**：
+   - 废弃“只剩 1 条就猜”和 55 字前缀认领；必须全 Prompt 精确匹配 + 下载至 `.part` + `ffprobe` 完整解码 + 与现有 `clips/*.mp4` 逐一比对 SHA-256，任何碰撞或未匹配文件立即隔离至 `clips/_quarantine/` 并返回非零退出码。
+4. **剧情屏幕/数字严禁依赖生成模型直出**：
+   - 决定因果的订单号、时间、评分星级必须拍空白屏，在后期平面跟踪 + 2× 矢量重绘合成，终态保持 `24–36 帧` 清晰可读。
+5. **三态干净交付（Clean + SRT + Optional Clean-Stroke Burned）**：
+   - 默认交付**无字幕干净 1080p 母版**（`MASTER_1080p_Clean.mp4`）+ 同步外挂 `subtitles_en.srt` / `subtitles_cn.srt` / `subtitles_bilingual.srt`；按需烧录时默认使用**无大灰条细描边电影字幕**，并强制帧级互斥（`min_gap >= 2 帧`，零重合）。
 
 ---
 
-## 2. Phase 2 · 角色定妆与 Google Flow 原生角色/素材锁定
+## 1. 环境与存储路由
 
-1. **三视图/双视图定妆（0 积分）**：用 Antigravity `image-generator`（或 Codex）并行生成 3–4 位核心角色正侧面定妆照 + 2–3 张核心主场景宽幅概念图，所有图用 `read_file` 亲眼核验画风统一。
-2. **注册为 Google Flow 原生资产**：
-   - 在 `ego-browser` 打开 `https://flow.google.com/u/2/` 新建项目，设好 **`视频 · 素材(Ingredients) · 16:9 · Omni 1.2 Flash · 720p · 12 秒 · x1`**；
-   - 切到 **`角色`** 页用真实 `page.click` 触发 FileChooser 上传角色图并命名（如 `K04` / `B99` / `R07`）；
-   - 切到 **`所有媒体`** 通过 `添加媒体菜单 → 上传` 上传场景图（如 `loc_bobashop.jpg`、`loc_street.jpg`）；
-   - **每镜绑定素材严格 `≤ 3` 项**，符合 Google Flow Ingredients 上限。
+| 组件 | 推荐配置与避坑铁律 |
+| :--- | :--- |
+| **外置盘缓存** | 16 GB / 256 GB Mac 务必将项目、`HF_HOME`、`MODELSCOPE_CACHE` 与 `voxcpm-env` 放在外置 SSD（如 `/Volumes/256`） |
+| **生图与定妆（0 积分）** | 优先 Antigravity 内置 `image-generator`，备选 Codex CLI；绝不把含烧录字幕的参考帧作图像锚点 |
+| **VoxCPM2 多角色配音** | Apple Silicon 必须用 `mlx-audio` + ModelScope `mlx-community/VoxCPM2-4bit`（~2.3 GB 内存，单句 4–9s），严禁 16 GB 机器跑 PyTorch MPS `float32` |
+| **Google Flow 批产** | Ultra `/u/2/`；每项目独立 `--job` 与独立 TaskSpace；严格 2 并发 / 10s 间距 / 18s 冷却 / 每 3 组回收自建标签页；修正版进度正则 `/(?:^|[^\d])(100|[1-9]?\d)\s*[%％](?!\d)/gu` |
+| **Google Flow Music** | 独立 `--job` 与 TaskSpace；开启并回读验证 `Instrumental`；严禁从 `~/Downloads` 猜文件，强制 `waitForEvent("download").saveAs(.part)` + `ffprobe` 校验后原子落盘 |
+| **1080p 超分路由** | 按材质选 `--profile`：`lanczos`（PBR 3D/黏土/写实，零振铃）、`anime4k_light`（轻度风格化 2.5D/3D）、`anime4k_full`（2D 墨线/清线）；强制验证 `nb_read_frames == src_frames`（零掉帧）与显式 BT.709 标签 |
 
 ---
 
-## 3. Phase 3 · VoxCPM2 多角色本地英文/双语配音（Apple M4 MLX 4-bit）
+## 2. 八阶段端到端标准工作流
 
-使用本技能脚本 `scripts/generate_voices_voxcpm.py`（自动走 ModelScope 拉取 `mlx-community/VoxCPM2-4bit`，100% 断点续跑）：
+### Phase 1 · 剧本清单、四张台账与静音 Animatic（Gate 1）
+- 配合 `ldr-director-playbook` 写出含 `visible_change / audible_change / decision / line_function` 的 5 幕清单 `shots_manifest.json`（及可选自定义 `timeline.edl.json`）；
+- 补齐平面图轴线表、角色锚点表、关键物件状态表、剧情屏幕状态表；
+- 当使用 VoxCPM2 配音时，每条 Flow Prompt 末尾写死纯拟音声明（仍须在 QC 阶段亲耳复验音频）。
 
+### Phase 2 · 定妆照与连续 3 镜 Look-Dev 压测（Gate 2）
+- 生成角色与场景参考图并注册至 Google Flow 原生 `角色` 与上传媒体（每镜绑定素材 `≤ 3` 项；三人同场优先拆“双人+场景”主镜与同轴反打，防止主场景被踢出）；
+- 先跑连续 3 镜（广角建立 → 反向近景 → 动作回接 + 换光）及 60 秒快节奏样板，实测有效可用秒数与节奏后再批产。
+
+### Phase 3 · VoxCPM2 内容寻址多角色配音
 ```bash
-# 首次建环境（放外置盘防占内置 SSD）
-uv venv --python 3.12 /Volumes/256/voxcpm-env
-uv pip install --python /Volumes/256/voxcpm-env/bin/python mlx-audio modelscope soundfile scipy numpy
-
-# 一键铸造全角色音色 + 合成全片台词 + 分角色 EQ + 试听审计带
 /Volumes/256/voxcpm-env/bin/python skills/google-flow-cinema-pipeline/scripts/generate_voices_voxcpm.py \
-  --root "<PROJECT>" \
-  --cache-dir "/Volumes/256/hf_cache"
+  --root "<PROJECT>" --cache-dir "/Volumes/256/hf_cache"
 ```
+- **内容寻址缓存**：任何台词改字、情绪或 EQ 调整都会触发精准重算，绝不复用旧 WAV；
+- **保留表演动态**：分离 48 kHz 单声道干声（`voices/dry/`）与分角色 EQ（`voices/proc/`），废弃每句强行归一 −16 LUFS（让耳语与呐喊保持真实落差）；
+- 每句强制校验非空、无 NaN、非静音（> −55 dBFS）、时长 ≥ 0.25s；生成全角色＋风险句试听带 `audit/voxcpm_cast_audit.mp3` 必须亲耳验收。
 
-### 两阶段不串音机制
-1. **Stage 1 · Voice Design（声线铸造）**：为每位角色用 `instruct=design_prompt` 生成一条固定基准锚点 `voices/cast_<SPEAKER>.wav`（固定随机种子）。
-2. **Stage 2 · Reference Cloning + Emotion Instruct**：合成全片每句台词时，传入 `ref_audio=cast_<SPEAKER>.wav` 锁死音色，同时传入每句专属 `instruct=line["style"]` 驱动喜怒哀乐起伏。
-3. **Stage 3 · 分角色声学 EQ + 听检**：按 `eq_filter` 赋予机器人/广播/全息/真人不同声学空间，并自动拼接 `audit/voxcpm_cast_audit.mp3`，**必须用 `read_file` 亲耳听完验收**。
+### Phase 4 · 防风控身份校验 Google Flow 批产与双项 QC（Gate 3）
+```bash
+# 先写入项目专属 /tmp/flow_video_<proj>.json，再执行：
+ego-browser nodejs skills/google-flow-cinema-pipeline/scripts/flow_video_batch.mjs --job /tmp/flow_video_<proj>.json
+```
+- 全量完成后检查 `clips/batch_report.json` 确认 `quarantined == 0 && failed == 0`，再做全片帧总览目检与原生拟音听检。
 
----
+### Phase 5 · Google Flow Music 5 幕纯器乐原声
+```bash
+ego-browser nodejs skills/google-flow-cinema-pipeline/scripts/flow_music_batch.mjs --job /tmp/flow_music_<proj>.json
+```
+- 提示词严禁出现作曲家或片名；检查 `scores/scores_verified.json` 并亲耳听检 5 幕试听带。
 
-## 4. Phase 4 · 防风控 + 防卡死 Google Flow 批产与双闸门 QC
-
-1. **Gate 2 先导试拍（强制先跑 2–3 镜）**：先跑 2 个跨幕英雄镜，抽 2×2 静态图与音频片段用 `read_file` 双检确认角色锁定、画风不飘、无乱语，再开全量批产。
-2. **防风控 + 防 Chromium 假死铁律**：使用本技能 `scripts/flow_video_batch.mjs`：
-   - **严格 2 并发**、组内间隔 **10 秒**、组间冷却 **18 秒**；
-   - **每镜前点击 `button[aria-label="清除提示"]`** 彻底清空上一镜残留素材与文案；
-   - **通过 `input[placeholder="搜索资源"]` 搜索素材名添加**，避免生成几十条视频后角色图被顶出可视区；
-   - **每 3 组（6 镜）自动开新标签页并关闭旧标签页**，根治 Chromium SPA 渲染器内存累积假死；
-   - **以新增 `img[alt="生成的视频缩略图"]` 数量 + 无 `%` 进度判完成**，打开详情页比对 Prompt 子串精准映射镜号，直接 `curl` 下载 `<video src>` 签名 CDN 原片（1 秒/条，100% 断点续跑）。
-3. **强制全片双项 QC**：
-   - 将全部 40–44 镜各抽 1 帧拼成 `audit/qc_grid_40.jpg`，用 `read_file` 逐镜核验；
-   - 将原生拟音分组拼成 `audit/foley_G1.mp3`、`foley_G2.mp3`，用 `read_file` 亲耳确认零乱语、零爆音。
-
----
-
-## 5. Phase 5 · Google Flow Music 5 幕纯器乐定制原声
-
-使用本技能升级版 `scripts/flow_music_batch.mjs`：
-- **防拦截 Prompt 铁律**：绝对禁止写作曲家名字或电影名；只用调性 + BPM + 配器 + 声场 + `pure instrumental, no vocals`；
-- **同名双版本下载修复**：Flow Music 每次会生成 2 个 take，脚本通过给首个匹配 `button[aria-label="More options for <Title>"]` 注入唯一 `data-dl-target="1"` 属性精准点击，配合 `waitForEvent("download")` + `~/Downloads` 双重兜底；
-- **强制听检**：拼出 5 幕高潮试听 `audit/scores_5acts_audit.mp3`，用 `read_file` 亲耳确认纯器乐、情绪转折契合各幕。
-
----
-
-## 6. Phase 6 · 1080p 神经超分（Apple M4 GPU ~4 秒/镜）
-
+### Phase 6 · 帧数无损 1080p 升频与色彩标定
 ```bash
 python3 skills/google-flow-cinema-pipeline/scripts/upscale_anime4k_1080p.py \
   --clips-dir "<PROJECT>/clips" \
   --out-dir "<PROJECT>/build/upscaled_1080p" \
-  --shader-dir "/Volumes/256/anime4k_shaders"
+  --profile lanczos   # 2D 清线/墨线改为 anime4k_full
 ```
-- 实测对 2D 动画与 Blow Studio 风格化 PBR 3D 均极锐利无伪影，40 条 12s 镜不到 3 分钟完成。
+- 自动验证每条输出分辨率 `1920×1080`、显式 BT.709 标签、且解码帧数与源片**逐帧相等（零掉帧）**。
+
+### Phase 7–8 · 帧级 PCM 混音、分轨导出与三态交付（Gate 4）
+```bash
+python3 skills/google-flow-cinema-pipeline/scripts/build_master_1080p.py \
+  --root "<PROJECT>" \
+  --export-no-score \
+  --burn-subs --sub-style clean
+```
+- **导出清单**：
+  - `MASTER_1080p_Clean.mp4`（无字幕干净母版，单次两遍 `loudnorm` + 单次 AAC）
+  - `NO_SCORE_RoughMix_1080p.mp4`（无配乐粗混，先验环境连续与拟音）
+  - `MASTER_1080p_Burned.mp4`（无大灰条细描边双语烧录版，帧级互斥零重合）
+  - `subtitles_en.srt` / `subtitles_cn.srt` / `subtitles_bilingual.srt`
+  - `stems/DX.wav`、`AMB_Foley.wav`、`MX.wav`、`ME.wav`、`MASTER_pre_loudnorm.wav`（全 48 kHz 立体声 PCM）
+- **硬闸门**：
+  - 台词超长需要 `atempo > 1.08×` 时直接报错中止（绝不悄悄截断）；
+  - 依赖指纹不匹配时 `--mix-only` 直接拒绝复用过期粗剪；
+  - 缺失 `lines_meta.json` 必须显式传 `--no-voices` 才放行。
 
 ---
 
-## 7. Phase 7–8 · 自适应双语字幕 + Python 余弦自动避让母带合成
+## 3. 自动化 10 项回归测试套件（改脚本必跑）
 
 ```bash
-# 方式 A：先合 1080p 画面 + VoxCPM2 对白 + 双语字幕（可与 Flow Music 并行）
-python3 skills/google-flow-cinema-pipeline/scripts/build_master_1080p.py \
-  --root "<PROJECT>" --picture-only
-
-# 方式 B：配乐就绪后 30 秒极速混音出终版母带
-python3 skills/google-flow-cinema-pipeline/scripts/build_master_1080p.py \
-  --root "<PROJECT>" --mix-only --output "<PROJECT>/FINAL_1080p_Bilingual_Master.mp4"
+python3 skills/google-flow-cinema-pipeline/scripts/test_pipeline_v3.py
 ```
-
-### v2.0 混音与排版硬核升级
-- **自适应双语字幕（`scripts/render_cards.swift`）**：单行超宽先智能微缩字号（中 35→27pt、英 24→19pt），仍超宽则居中折行，**确保全片最长的英文台词也绝不裁切溢出**；
-- **逐句精准对时 + `atempo` 防截词**：每镜多句对话自动错峰排布；若单镜台词总长逼近 12s，自动施加 `≤1.18×` 保音高微加速，零切词；
-- **Python 采样级余弦平滑自动避让**：直接对 5 幕交叉淡变后的 48kHz 立体声 WAV 施加余弦包络（对白窗口配乐平滑压至 28%），彻底绕开 FFmpeg 嵌套 `if()` 超过 50 层的深度限制；
-- **广电母带封装**：`noise=alls=2` 轻电影颗粒 + `loudnorm=I=-16:TP=-1.5:LRA=11` + `AAC 256kbps 48kHz Stereo` + `H.264 High ~11.5 Mbps 24fps` + `-movflags +faststart`。
-
-### 交付前 4 项强制终检（缺一不可）
-1. `ffprobe` 校验 `1920×1080`、`24fps`、`48kHz Stereo`、时长与码率；
-2. 抽取片头卡 + 3 处含双语字幕的关键 1080p 帧，用 `read_file` 目检零溢出、零错字；
-3. 从终版成片抽取多幕对白＋配乐避让试听段，用 `read_file` 亲耳听检清晰度与混音平衡；
-4. 归档成品路径与 5 幕原声清单。
+覆盖审片报告全部 10 类高危故障：进度正则（`24%` / `100%` / 全角 `％`）、跨镜 SHA-256 重片隔离、两条 8 秒台词挤入 12 秒硬溢出拦截、320ms 接话字幕帧级防重合、288 帧无损保留、48 kHz `prep_act_score` 采样率防 192 kHz 漂移、STFT 清晰度避让与 `no_score` 真实归零、VoxCPM2 改字缓存失效、过期 `--mix-only` 拒绝、以及 Swift 干净描边字幕渲染与超长 3 行溢出拦截。
 
 ---
 
-## 配套脚本清单（全量 v2.0 通用化）
-- [scripts/generate_voices_voxcpm.py](scripts/generate_voices_voxcpm.py) — VoxCPM2-4bit MLX 多角色声线铸造、可控克隆、分角色 EQ 与听检带
-- [scripts/flow_video_batch.mjs](scripts/flow_video_batch.mjs) — Google Flow 防风控 + 自动回收标签页 + 断点续跑批量生视频与 CDN 下载
-- [scripts/flow_music_batch.mjs](scripts/flow_music_batch.mjs) — Google Flow Music 5 幕纯器乐批产与同名双版精准下载
-- [scripts/upscale_anime4k_1080p.py](scripts/upscale_anime4k_1080p.py) — Apple Silicon GPU `mpv` + Anime4K CNN 批量 1080p 超分
-- [scripts/render_cards.swift](scripts/render_cards.swift) — 原生 `1920×1080` 自适应防溢出中英双语卡片与字幕渲染器
-- [scripts/build_master_1080p.py](scripts/build_master_1080p.py) — 1080p 双语合成、VoxCPM2 逐句对白叠加、Python 余弦自动避让与 `-16 LUFS` 母带管线
+## 配套脚本清单（全量 v3.0）
+- [scripts/generate_voices_voxcpm.py](scripts/generate_voices_voxcpm.py) — VoxCPM2-4bit MLX 内容寻址多角色配音、干湿分离与波形 QC
+- [scripts/flow_video_batch.mjs](scripts/flow_video_batch.mjs) — Google Flow 防风控、全 Prompt 严格归属与 SHA-256 防重片批产
+- [scripts/flow_music_batch.mjs](scripts/flow_music_batch.mjs) — Google Flow Music 独立 TaskSpace 纯下载事件校验批产
+- [scripts/upscale_anime4k_1080p.py](scripts/upscale_anime4k_1080p.py) — 多档位（`lanczos` / `anime4k_light` / `anime4k_full`）零掉帧 BT.709 1080p 升频
+- [scripts/render_cards.swift](scripts/render_cards.swift) — 干净电影描边 / 无障碍双模式 Swift 1080p 字幕与溢出拦截器
+- [scripts/build_master_1080p.py](scripts/build_master_1080p.py) — 24fps 整数帧 + 48kHz PCM 单次母带、STFT 清晰度避让、分轨与三态交付引擎
+- [scripts/test_pipeline_v3.py](scripts/test_pipeline_v3.py) — 10 项自动化回归测试套件

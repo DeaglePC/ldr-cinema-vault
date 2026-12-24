@@ -5,8 +5,8 @@
 一个开箱即用、可直接部署至 **GitHub Pages** 的电影级 AI 短片画风典藏库与 Agent Skill 仓库：
 - **14 套完全去场景化的纯美术画风公式（01–14）**：只锁定造型比例、笔触线条、材质着色器、光影物理与镜头光学质感，替换 `{SUBJECT}` 即可零串戏迁移到任意题材。
 - **14 条 8 秒双锁原声实拍样片 + 113 秒合集 Showreel**：所有视频均已做 `faststart` 封装优化，支持 GitHub Pages 毫秒级起播。
-- **Criterion × A24 电影放映厅单页三馆体验**：顶部导航在同一页面内无缝切换 **`01 · Screening Room`（14 大纯画风放映厅）**、**`02 · Director Playbook`（10 维导演制片方法论）** 与 **`03 · Cinema Pipeline`（v2.0 端到端制片管线 + 8 分钟短片《FIVE STARS / 五星好评》展映与五幕原声试听）**，支持 URL 哈希直达（`#screening`、`#playbook`、`#pipeline`、`#reel-01`–`#reel-14`）、内置三 Skill 暗房阅读器与影院快捷键（`← / →`、`Space`、`M`、`C`、`/`）。
-- **完整 3 套可插拔 Agent Skills**：`ldr-visual-styles`（01–14 纯画风）+ `ldr-director-playbook`（10 维导演制片方法论）+ `google-flow-cinema-pipeline v2.0`（VoxCPM2 MLX 4-bit 多角色配音 + Google Flow 防卡死批产 + Flow Music 5 幕原声 + Anime4K 1080p 超分 + Swift 自适应双语字幕 + Python 余弦避让母带）。
+- **Criterion × A24 电影放映厅单页三馆体验**：顶部导航在同一页面内无缝切换 **`01 · Screening Room`（14 大纯画风放映厅）**、**`02 · Director Playbook`（10 维导演制片方法论 v3.0）** 与 **`03 · Cinema Pipeline`（v3.0 帧级同步制片管线 + 8 分钟短片《FIVE STARS / 五星好评》展映与五幕原声试听）**，支持 URL 哈希直达（`#screening`、`#playbook`、`#pipeline`、`#reel-01`–`#reel-14`）、内置三 Skill 暗房阅读器与影院快捷键（`← / →`、`Space`、`M`、`C`、`/`）。
+- **完整 3 套可插拔 Agent Skills（全量 v3.0 · 经 6 集原片定量审片重构 + 10/10 回归测试通过）**：`ldr-visual-styles`（01–14 纯画风与光源解耦）+ `ldr-director-playbook`（6 集原片实测基准 + 4 张连续性台账 + 空白屏合成铁律 + 可独听四层混音）+ `google-flow-cinema-pipeline v3.0`（24fps 整数帧/48kHz PCM 单次母带 + `timeline.edl.json` + STFT 清晰度避让 + SHA-256 防重片 + VoxCPM2 内容寻址缓存 + 干净描边字幕/SRT 三态交付）。
 
 ---
 

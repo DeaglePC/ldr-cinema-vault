@@ -1,276 +1,353 @@
 /**
- * Google Flow v2.0 Gentle Anti-Throttle + Anti-Hang Batch Video Producer
+ * Google Flow v3.0 Gentle Anti-Throttle + Strict Identity-Verified Batch Video Producer
  *
- * Reads configuration from /tmp/flow_video_job.json:
+ * Reads configuration from --job <path> (or /tmp/flow_video_job.json):
  * {
  *   "root": "/Volumes/256/my-film",
  *   "projectUrl": "https://flow.google.com/u/2/project/<PROJECT_ID>",
- *   "taskSpaceName": "cinema-production",
+ *   "taskSpaceName": "flow-video-my-film",
  *   "ingredientMap": { "K04": "K04", "BobaShop": "loc_bobashop.jpg" }
  * }
  *
- * Run via:
- *   ego-browser nodejs < skills/google-flow-cinema-pipeline/scripts/flow_video_batch.mjs
- *
- * Battle-tested safeguards:
- *   - Strictly <= 2 concurrent, 10s intra-pair gap, 18s cooldown between pairs
- *   - Clicks "清除提示" before every shot to clear leftover chips & text
- *   - Searches ingredients via input[placeholder="搜索资源"] so assets stay reachable after 40+ clips
- *   - Recycles Chromium tab every 3 pairs to prevent SPA renderer memory hangs
- *   - Tracks completion via new img[alt="生成的视频缩略图"] thumbnails & zero "%" progress
- *   - Opens each new clip, verifies shot ID via prompt substring match, downloads signed CDN MP4 via curl
- *   - Fully resumable (skips any clips/SXX.mp4 > 1MB)
+ * v3.0 Forensic Hardening (eliminates S04==S15 duplicate clip & regex misses):
+ *   1. Fixed progress percentage regex: /(?:^|[^\d])(100|[1-9]?\d)\s*[%％](?!\d)/gu
+ *   2. Eliminates "1 remaining = guess" and 55-char prefix match -> requires full normalized prompt match.
+ *   3. Downloads to .mp4.part -> verifies HTTP status 200, full ffprobe video+audio decode, frame count > 0,
+ *      AND cross-shot SHA-256 deduplication against ALL existing clips/*.mp4 before atomic rename.
+ *   4. Any duplicate-hash or unmatched clip is quarantined to clips/_quarantine/ and triggers non-zero exit.
+ *   5. Isolated TaskSpace per project; only closes tabs created by this script.
  */
 const fs = await import("node:fs");
 const path = await import("node:path");
+const crypto = await import("node:crypto");
 const { execFileSync } = await import("node:child_process");
 
-const JOB_FILE = "/tmp/flow_video_job.json";
-if (!fs.existsSync(JOB_FILE)) {
-  throw new Error(`Missing ${JOB_FILE}. Write { root, projectUrl, taskSpaceName, ingredientMap } first.`);
+// Exportable pure helpers for automated regression testing
+export const PERCENT_REGEX = /(?:^|[^\d])(100|[1-9]?\d)\s*[%％](?!\d)/gu;
+export function extractActivePercents(text) {
+  const out = [];
+  for (const m of (text || "").matchAll(PERCENT_REGEX)) out.push(`${m[1]}%`);
+  return out;
 }
-const job = JSON.parse(fs.readFileSync(JOB_FILE, "utf8"));
-const ROOT = job.root;
-const PROJECT_URL = job.projectUrl;
-const TASK_SPACE_NAME = job.taskSpaceName || "cinema-production";
-const ING_MAP = job.ingredientMap || {};
-const CLIPS_DIR = path.join(ROOT, "clips");
-fs.mkdirSync(CLIPS_DIR, { recursive: true });
-
-const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "shots_manifest.json"), "utf8"));
-
-const pending = manifest.shots.filter((s) => {
-  const f = path.join(CLIPS_DIR, `${s.id}.mp4`);
-  return !(fs.existsSync(f) && fs.statSync(f).size > 1_000_000);
-});
-
-console.log(`=== FLOW BATCH: ${pending.length} shots pending (${manifest.shots.length - pending.length} already done) ===`);
-if (pending.length === 0) {
-  console.log("All shots already downloaded!");
-  process.exit(0);
+export function normalizePrompt(s) {
+  return String(s || "").replace(/\s+/g, " ").trim().toLowerCase();
+}
+export function sha256File(filePath) {
+  const hash = crypto.createHash("sha256");
+  hash.update(fs.readFileSync(filePath));
+  return hash.digest("hex");
 }
 
-const task = await taskSpace(TASK_SPACE_NAME);
-const existingPages = await task.pages();
-let page = existingPages.length > 0 ? existingPages[0] : await task.newPage();
-
-const curUrl = await page.url();
-if (!curUrl.startsWith(PROJECT_URL) || curUrl.includes("/edit/")) {
-  await page.goto(PROJECT_URL);
-  await page.waitForTimeout(3500);
+function resolveJobPath() {
+  const idx = process.argv.indexOf("--job");
+  if (idx >= 0 && process.argv[idx + 1]) return process.argv[idx + 1];
+  return "/tmp/flow_video_job.json";
 }
 
-async function recyclePage() {
-  console.log("  [MEM] Recycling browser tab to keep Chromium crisp...");
-  const oldPage = page;
-  page = await task.newPage();
-  await page.goto(PROJECT_URL);
-  await page.waitForTimeout(3500);
-  try { await oldPage.close(); } catch (_) {}
-}
+function verifyDownloadedMp4(partPath, existingHashes, targetId) {
+  if (!fs.existsSync(partPath)) return { ok: false, reason: "missing_file" };
+  const sz = fs.statSync(partPath).size;
+  if (sz < 500_000) return { ok: false, reason: `too_small_${sz}` };
 
-async function ensureGridReady() {
-  const u = await page.url();
-  if (u.includes("/edit/")) {
-    await page.click('css:button[aria-label="返回按钮，用于前往上一页"]', { label: "Return to grid" }).catch(async () => {
-      await page.goto(PROJECT_URL);
-    });
-    await page.waitForTimeout(2500);
+  let probe;
+  try {
+    const out = execFileSync("ffprobe", [
+      "-v", "error", "-show_entries", "stream=codec_type,nb_frames,width,height,sample_rate",
+      "-show_entries", "format=duration", "-of", "json", partPath
+    ], { encoding: "utf8" });
+    probe = JSON.parse(out);
+  } catch (e) {
+    return { ok: false, reason: `ffprobe_decode_failed: ${e.message}` };
   }
-}
-
-async function clearPromptIngredientsAndText() {
-  const hadClear = await page.evaluate(() => {
-    const b = document.querySelector('button[aria-label="清除提示"]');
-    if (b) { b.click(); return true; }
-    return false;
-  });
-  if (hadClear) await page.waitForTimeout(450);
-
-  await page.click('role:textbox[name="您希望创作什么？"]', { label: "Focus prompt box" });
-  await page.waitForTimeout(200);
-  await page.keyboard.press("Meta+a");
-  await page.keyboard.press("Backspace");
-  await page.waitForTimeout(200);
-}
-
-async function addIngredient(matchText) {
-  const hasList = await page.evaluate(() => !!document.querySelector('[role="listbox"]'));
-  if (!hasList) {
-    await page.click('css:button[aria-label="在提示框中添加素材"]', { label: "Open ingredients picker" });
-    await page.waitForTimeout(800);
+  const streams = probe.streams || [];
+  const v = streams.find((s) => s.codec_type === "video");
+  const a = streams.find((s) => s.codec_type === "audio");
+  const dur = parseFloat(probe.format?.duration || "0");
+  if (!v || !v.width || !v.height || dur < 3.0) {
+    return { ok: false, reason: `invalid_video_stream dur=${dur}` };
   }
-  await page.fill('css:input[placeholder="搜索资源"]', matchText);
-  await page.waitForTimeout(600);
-  const clicked = await page.evaluate((txt) => {
-    const opts = Array.from(document.querySelectorAll('[role="option"]'));
-    const target = opts.find((el) => el.innerText.includes(txt));
-    if (!target) return false;
-    target.click();
-    return true;
-  }, matchText);
-  await page.waitForTimeout(450);
-  if (clicked) {
-    const hasAddBtn = await page.evaluate(() => {
-      const b = Array.from(document.querySelectorAll("button")).find((x) => x.innerText.trim() === "添加到提示");
-      return !!b;
+  const digest = sha256File(partPath);
+  for (const [otherId, otherSha] of Object.entries(existingHashes)) {
+    if (otherId !== targetId && otherSha === digest) {
+      return { ok: false, reason: `duplicate_sha256_matches_${otherId}`, sha256: digest };
+    }
+  }
+  return { ok: true, sha256: digest, dur, w: v.width, h: v.height, hasAudio: !!a, size: sz };
+}
+
+async function run() {
+  const JOB_FILE = resolveJobPath();
+  if (!fs.existsSync(JOB_FILE)) {
+    throw new Error(`Missing job config: ${JOB_FILE}`);
+  }
+  const job = JSON.parse(fs.readFileSync(JOB_FILE, "utf8"));
+  const ROOT = job.root;
+  const PROJECT_URL = job.projectUrl;
+  const TASK_SPACE_NAME = job.taskSpaceName || `flow-video-${path.basename(ROOT)}`;
+  const ING_MAP = job.ingredientMap || {};
+  const CLIPS_DIR = path.join(ROOT, "clips");
+  const TMP_DIR = path.join(CLIPS_DIR, ".tmp");
+  const QUAR_DIR = path.join(CLIPS_DIR, "_quarantine");
+  for (const d of [CLIPS_DIR, TMP_DIR, QUAR_DIR]) fs.mkdirSync(d, { recursive: true });
+
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "shots_manifest.json"), "utf8"));
+
+  // Build existing hash registry so duplicate files can NEVER slip into clips/
+  const existingHashes = {};
+  for (const f of fs.readdirSync(CLIPS_DIR)) {
+    if (!f.endsWith(".mp4")) continue;
+    const sid = f.replace(/\.mp4$/, "");
+    const full = path.join(CLIPS_DIR, f);
+    if (fs.statSync(full).size > 500_000) {
+      existingHashes[sid] = sha256File(full);
+    }
+  }
+
+  const pending = manifest.shots.filter((s) => !existingHashes[s.id]);
+  console.log(`=== FLOW BATCH v3.0: ${pending.length} pending (${Object.keys(existingHashes).length} verified) ===`);
+  if (pending.length === 0) {
+    console.log("All shots already verified!");
+    return;
+  }
+
+  const task = await taskSpace(TASK_SPACE_NAME);
+  const ownedPages = [];
+  async function openFreshPage() {
+    const p = await task.newPage();
+    ownedPages.push(p);
+    await p.goto(PROJECT_URL);
+    await p.waitForTimeout(3500);
+    return p;
+  }
+  let page = await openFreshPage();
+
+  async function recyclePage() {
+    console.log("  [MEM] Recycling owned Chromium tab...");
+    const prev = page;
+    page = await openFreshPage();
+    try { await prev.close(); } catch (_) {}
+  }
+
+  async function ensureGridReady() {
+    const u = await page.url();
+    if (u.includes("/edit/")) {
+      await page.click('css:button[aria-label="返回按钮，用于前往上一页"]', { label: "Return to grid" }).catch(async () => {
+        await page.goto(PROJECT_URL);
+      });
+      await page.waitForTimeout(2500);
+    }
+  }
+
+  async function clearPromptIngredientsAndText() {
+    const hadClear = await page.evaluate(() => {
+      const b = document.querySelector('button[aria-label="清除提示"]');
+      if (b) { b.click(); return true; }
+      return false;
     });
+    if (hadClear) await page.waitForTimeout(450);
+    await page.click('role:textbox[name="您希望创作什么？"]', { label: "Focus prompt box" });
+    await page.waitForTimeout(200);
+    await page.keyboard.press("Meta+a");
+    await page.keyboard.press("Backspace");
+    await page.waitForTimeout(200);
+  }
+
+  async function addIngredientStrict(matchText) {
+    const hasList = await page.evaluate(() => !!document.querySelector('[role="listbox"]'));
+    if (!hasList) {
+      await page.click('css:button[aria-label="在提示框中添加素材"]', { label: "Open ingredients picker" });
+      await page.waitForTimeout(800);
+    }
+    await page.fill('css:input[placeholder="搜索资源"]', matchText);
+    await page.waitForTimeout(600);
+    const clicked = await page.evaluate((txt) => {
+      const opts = Array.from(document.querySelectorAll('[role="option"]'));
+      const target = opts.find((el) => el.innerText.includes(txt));
+      if (!target) return false;
+      target.click();
+      return true;
+    }, matchText);
+    if (!clicked) {
+      throw new Error(`Missing required ingredient in Flow project: "${matchText}"`);
+    }
+    await page.waitForTimeout(450);
+    const hasAddBtn = await page.evaluate(() =>
+      Array.from(document.querySelectorAll("button")).some((x) => x.innerText.trim() === "添加到提示")
+    );
     if (hasAddBtn) {
       await page.click('role:button[name="添加到提示"]', { label: "Add " + matchText });
       await page.waitForTimeout(650);
     }
-  } else {
-    console.warn("  [WARN] Could not find ingredient:", matchText);
-  }
-}
-
-async function submitShot(shot) {
-  await ensureGridReady();
-  await clearPromptIngredientsAndText();
-
-  for (const ing of (shot.ingredients || [])) {
-    const label = ING_MAP[ing] || ing;
-    await addIngredient(label);
-  }
-  if (await page.evaluate(() => !!document.querySelector('[role="listbox"]'))) {
-    await page.keyboard.press("Escape");
-    await page.waitForTimeout(350);
   }
 
-  const prefix = manifest.style_prefix ? `${manifest.style_prefix} ` : "";
-  const suffix = manifest.audio_suffix ? ` ${manifest.audio_suffix}` : "";
-  const fullPrompt = `${prefix}${shot.prompt}${suffix}`;
-  await page.click('role:textbox[name="您希望创作什么？"]', { label: "Focus prompt for " + shot.id });
-  await page.waitForTimeout(250);
-  await page.keyboard.insertText(fullPrompt);
-  await page.waitForTimeout(500);
-  await page.click('css:button[aria-label="开始生成"]', { label: "Generate " + shot.id });
-  console.log(`[SUBMIT] ${shot.id} (${shot.act}) ingredients=${JSON.stringify(shot.ingredients || [])}`);
-}
+  function buildFullPrompt(shot) {
+    const parts = [];
+    if (manifest.style_prefix) parts.push(manifest.style_prefix.trim());
+    parts.push(shot.prompt.trim());
+    if (shot.lighting_and_camera) parts.push(shot.lighting_and_camera.trim());
+    if (manifest.audio_suffix) parts.push(manifest.audio_suffix.trim());
+    return parts.join(" ");
+  }
 
-async function getVideoThumbSrcs() {
-  return await page.evaluate(() =>
-    Array.from(document.querySelectorAll('img[alt="生成的视频缩略图"]'))
-      .map((img) => img.getAttribute("src"))
-      .filter(Boolean)
-  );
-}
+  async function submitShot(shot) {
+    await ensureGridReady();
+    await clearPromptIngredientsAndText();
+    for (const ing of (shot.ingredients || [])) {
+      await addIngredientStrict(ING_MAP[ing] || ing);
+    }
+    if (await page.evaluate(() => !!document.querySelector('[role="listbox"]'))) {
+      await page.keyboard.press("Escape");
+      await page.waitForTimeout(350);
+    }
+    const fullPrompt = buildFullPrompt(shot);
+    await page.click('role:textbox[name="您希望创作什么？"]', { label: "Focus prompt for " + shot.id });
+    await page.waitForTimeout(250);
+    await page.keyboard.insertText(fullPrompt);
+    await page.waitForTimeout(500);
+    await page.click('css:button[aria-label="开始生成"]', { label: "Generate " + shot.id });
+    console.log(`[SUBMIT] ${shot.id} (${shot.act}) ingredients=${JSON.stringify(shot.ingredients || [])}`);
+  }
 
-async function getActivePercentages() {
-  return await page.evaluate(() => {
-    const txt = document.body.innerText || "";
-    const pcts = txt.match(/\b\d{1,2}%\b/g) || [];
-    const hasErr = /无法生成|生成失败|Something went wrong|异常活动|请稍后再试/i.test(txt);
+  async function getVideoThumbSrcs() {
+    return await page.evaluate(() =>
+      Array.from(document.querySelectorAll('img[alt="生成的视频缩略图"]'))
+        .map((img) => img.getAttribute("src"))
+        .filter(Boolean)
+    );
+  }
+
+  async function getActiveState() {
+    const raw = await page.evaluate(() => document.body.innerText || "");
+    const pcts = extractActivePercents(raw);
+    const hasErr = /无法生成|生成失败|Something went wrong|异常活动|请稍后再试/i.test(raw);
     return { pcts, hasErr };
-  });
-}
+  }
 
-async function downloadNewClips(newSrcs, pairShots) {
-  const remaining = new Set(pairShots.map((s) => s.id));
-  for (const src of newSrcs) {
-    await ensureGridReady();
-    await page.waitForTimeout(800);
-    try {
-      await page.click(`css:img[src="${src}"]`, { label: "Open completed clip" });
-    } catch (e) {
-      await page.evaluate((s) => {
-        const el = document.querySelector(`img[src="${s}"]`);
-        if (el) { el.scrollIntoView({ block: "center" }); el.click(); }
-      }, src);
-    }
-    await page.waitForTimeout(2800);
+  const report = { verified: [], quarantined: [], failed: [] };
 
-    let info = { videoSrc: null, body: "" };
-    for (let k = 0; k < 8; k++) {
-      info = await page.evaluate(() => {
-        const v = document.querySelector("video");
-        return {
-          videoSrc: v ? (v.src || v.currentSrc || null) : null,
-          body: document.body.innerText || "",
-        };
-      });
-      if (info.videoSrc && info.videoSrc.startsWith("http")) break;
-      await page.waitForTimeout(1000);
-    }
-
-    let matchedShot = null;
-    for (const s of pairShots) {
-      if (info.body.includes(s.prompt.slice(0, 55))) {
-        matchedShot = s;
-        break;
+  async function downloadAndVerifyNewClips(newSrcs, pairShots) {
+    const claimed = new Set();
+    for (const src of newSrcs) {
+      await ensureGridReady();
+      await page.waitForTimeout(700);
+      try {
+        await page.click(`css:img[src="${src}"]`, { label: "Open completed clip" });
+      } catch (_) {
+        await page.evaluate((s) => {
+          const el = document.querySelector(`img[src="${s}"]`);
+          if (el) { el.scrollIntoView({ block: "center" }); el.click(); }
+        }, src);
       }
-    }
-    if (!matchedShot && remaining.size === 1) {
-      const onlyId = Array.from(remaining)[0];
-      matchedShot = pairShots.find((s) => s.id === onlyId);
+      await page.waitForTimeout(2600);
+
+      let info = { videoSrc: null, body: "", editUrl: "" };
+      for (let k = 0; k < 8; k++) {
+        info = await page.evaluate(() => {
+          const v = document.querySelector("video");
+          return {
+            videoSrc: v ? (v.src || v.currentSrc || null) : null,
+            body: document.body.innerText || "",
+            editUrl: location.href,
+          };
+        });
+        if (info.videoSrc && info.videoSrc.startsWith("http")) break;
+        await page.waitForTimeout(1000);
+      }
+
+      // STRICT exact prompt match (NEVER guess on 1 remaining!)
+      const normBody = normalizePrompt(info.body);
+      const matches = pairShots.filter((s) => !claimed.has(s.id) && normBody.includes(normalizePrompt(s.prompt)));
+      if (matches.length !== 1 || !info.videoSrc) {
+        const qName = `unmatched_${Date.now()}.mp4`;
+        if (info.videoSrc) {
+          try { execFileSync("curl", ["-fsSL", "-o", path.join(QUAR_DIR, qName), info.videoSrc]); } catch (_) {}
+        }
+        console.error(`  [QUARANTINE] Ambiguous or unmatched clip (matches=${matches.map((m) => m.id).join(",")}, hasSrc=${!!info.videoSrc})`);
+        report.quarantined.push({ editUrl: info.editUrl, file: qName, reason: `match_count_${matches.length}` });
+      } else {
+        const shot = matches[0];
+        const partPath = path.join(TMP_DIR, `${shot.id}.mp4.part`);
+        const destPath = path.join(CLIPS_DIR, `${shot.id}.mp4`);
+        try {
+          execFileSync("curl", ["-fsSL", "--max-time", "90", "-o", partPath, info.videoSrc]);
+          const qc = verifyDownloadedMp4(partPath, existingHashes, shot.id);
+          if (!qc.ok) {
+            const qDest = path.join(QUAR_DIR, `${shot.id}_${qc.reason}_${Date.now()}.mp4`);
+            fs.renameSync(partPath, qDest);
+            console.error(`  [QUARANTINE] ${shot.id} failed QC: ${qc.reason} -> ${qDest}`);
+            report.quarantined.push({ shot: shot.id, editUrl: info.editUrl, reason: qc.reason, file: qDest });
+          } else {
+            fs.renameSync(partPath, destPath);
+            existingHashes[shot.id] = qc.sha256;
+            claimed.add(shot.id);
+            report.verified.push({ shot: shot.id, editUrl: info.editUrl, sha256: qc.sha256, dur: qc.dur, size: qc.size });
+            console.log(`  [VERIFIED] ${shot.id}.mp4 (${(qc.size / 1e6).toFixed(2)} MB, ${qc.dur.toFixed(2)}s, sha=${qc.sha256.slice(0, 10)})`);
+          }
+        } catch (dlErr) {
+          console.error(`  [FAIL] Download error for ${shot.id}: ${dlErr.message}`);
+          report.failed.push({ shot: shot.id, reason: dlErr.message });
+        }
+      }
+
+      await page.click('css:button[aria-label="返回按钮，用于前往上一页"]', { label: "Back to grid" }).catch(async () => {
+        await page.goto(PROJECT_URL);
+      });
+      await page.waitForTimeout(1800);
     }
 
-    if (matchedShot && info.videoSrc) {
-      const dest = path.join(CLIPS_DIR, `${matchedShot.id}.mp4`);
-      execFileSync("curl", ["-sL", "-o", dest, info.videoSrc]);
-      const sz = fs.existsSync(dest) ? fs.statSync(dest).size : 0;
-      console.log(`  [SAVED] ${matchedShot.id}.mp4 (${(sz / 1e6).toFixed(2)} MB)`);
-      if (sz > 1_000_000) remaining.delete(matchedShot.id);
-    } else {
-      console.warn(`  [WARN] Unmatched clip! matched=${matchedShot?.id} hasSrc=${!!info.videoSrc}`);
+    for (const s of pairShots) {
+      if (!existingHashes[s.id]) report.failed.push({ shot: s.id, reason: "not_verified_after_pair" });
     }
-
-    await page.click('css:button[aria-label="返回按钮，用于前往上一页"]', { label: "Back to grid" }).catch(async () => {
-      await page.goto(PROJECT_URL);
-    });
-    await page.waitForTimeout(2000);
   }
-  return Array.from(remaining);
+
+  for (let i = 0; i < pending.length; i += 2) {
+    const pairIdx = Math.floor(i / 2);
+    if (pairIdx > 0 && pairIdx % 3 === 0) await recyclePage();
+    const pair = pending.slice(i, i + 2);
+    console.log(`\n--- Pair ${pairIdx + 1}/${Math.ceil(pending.length / 2)}: ${pair.map((s) => s.id).join(" + ")} ---`);
+    try {
+      await ensureGridReady();
+      const beforeSet = new Set(await getVideoThumbSrcs());
+      await submitShot(pair[0]);
+      if (pair.length > 1) {
+        await page.waitForTimeout(10000);
+        await submitShot(pair[1]);
+      }
+
+      let newSrcs = [];
+      for (let w = 0; w < 24; w++) {
+        await page.waitForTimeout(10000);
+        const nowSrcs = await getVideoThumbSrcs();
+        newSrcs = nowSrcs.filter((s) => !beforeSet.has(s));
+        const st = await getActiveState();
+        console.log(`  Wait ${(w + 1) * 10}s: new=${newSrcs.length}/${pair.length} pcts=${JSON.stringify(st.pcts)} err=${st.hasErr}`);
+        if (newSrcs.length >= pair.length && st.pcts.length === 0) break;
+        if (st.hasErr && st.pcts.length === 0 && w >= 4) break;
+      }
+      await downloadAndVerifyNewClips(newSrcs, pair);
+    } catch (pairErr) {
+      console.error(`  [PAIR ERROR] ${pair.map((s) => s.id).join("+")}: ${pairErr.message}`);
+      for (const s of pair) {
+        if (!existingHashes[s.id]) report.failed.push({ shot: s.id, reason: pairErr.message });
+      }
+      try { await recyclePage(); } catch (_) {}
+    }
+
+    if (i + 2 < pending.length) {
+      console.log("  Cooldown 18s before next pair...");
+      await page.waitForTimeout(18000);
+    }
+  }
+
+  for (const p of ownedPages) { try { await p.close(); } catch (_) {} }
+  const reportPath = path.join(CLIPS_DIR, "batch_report.json");
+  fs.writeFileSync(reportPath, JSON.stringify(report, null, 2));
+  console.log(`\n=== BATCH COMPLETE === verified=${report.verified.length} quarantined=${report.quarantined.length} failed=${report.failed.length}`);
+  if (report.quarantined.length > 0 || report.failed.length > 0) {
+    process.exit(2);
+  }
 }
 
-const failedIds = [];
-for (let i = 0; i < pending.length; i += 2) {
-  const pairIdx = Math.floor(i / 2);
-  if (pairIdx > 0 && pairIdx % 3 === 0) {
-    await recyclePage();
-  }
-  const pair = pending.slice(i, i + 2);
-  console.log(`\n--- Pair ${pairIdx + 1}/${Math.ceil(pending.length / 2)}: ${pair.map((s) => s.id).join(" + ")} ---`);
-  try {
-    await ensureGridReady();
-    const beforeSet = new Set(await getVideoThumbSrcs());
-
-    await submitShot(pair[0]);
-    if (pair.length > 1) {
-      await page.waitForTimeout(10000);
-      await submitShot(pair[1]);
-    }
-
-    let newSrcs = [];
-    for (let w = 0; w < 24; w++) {
-      await page.waitForTimeout(10000);
-      const nowSrcs = await getVideoThumbSrcs();
-      newSrcs = nowSrcs.filter((s) => !beforeSet.has(s));
-      const st = await getActivePercentages();
-      console.log(`  Wait ${(w + 1) * 10}s: new=${newSrcs.length}/${pair.length} pcts=${JSON.stringify(st.pcts)} err=${st.hasErr}`);
-      if (newSrcs.length >= pair.length && st.pcts.length === 0) break;
-      if (st.hasErr && st.pcts.length === 0 && w >= 4) break;
-    }
-
-    if (newSrcs.length > 0) {
-      const missed = await downloadNewClips(newSrcs, pair);
-      for (const m of missed) failedIds.push(m);
-    } else {
-      for (const s of pair) failedIds.push(s.id);
-    }
-  } catch (pairErr) {
-    console.warn(`  [PAIR RECOVER] ${pair.map((s) => s.id).join("+")} error: ${pairErr.message}`);
-    for (const s of pair) {
-      const f = path.join(CLIPS_DIR, `${s.id}.mp4`);
-      if (!(fs.existsSync(f) && fs.statSync(f).size > 1_000_000)) failedIds.push(s.id);
-    }
-    try { await recyclePage(); } catch (_) {}
-  }
-
-  if (i + 2 < pending.length) {
-    console.log("  Cooldown 18s before next pair...");
-    await page.waitForTimeout(18000);
-  }
+if (typeof taskSpace === "function") {
+  await run();
 }
-
-console.log(`\n=== BATCH COMPLETE === Failed/missed shots: ${JSON.stringify(failedIds)}`);
