@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """
-1080p Batch Video Upscaler v3.0 (Exact Frame-Count Preserving + BT.709 Tagged + Multi-Profile A/B)
-Upgrades from v2.0 (based on forensic audit):
-  - Solves the 288->287 frame-drop bug by verifying exact decoded frame count (nb_read_frames == src_frames).
+1080p Batch Video Upscaler v4.0 (Exact Frame-Count Preserving + Auto Lanczos Fallback + BT.709)
+Upgrades in v4.0:
+  - Auto-fallback to exact frame-preserving Lanczos (--no-fallback-lanczos to disable) whenever
+    mpv Anime4K drops a frame (e.g. 264->263) or fails on a clip, guaranteeing 0 dropped frames.
   - Supports 3 profiles tailored to visual style:
       * lanczos       : Pure FFmpeg Lanczos + explicit BT.709 color tags (safest for PBR 3D, clay, photoreal — zero ringing)
       * anime4k_light : mpv GPU + Anime4K Clamp + Upscale_CNN_x2_M (gentle stylized 3D / 2.5D)
       * anime4k_full  : mpv GPU + Clamp + Restore_CNN_M + Upscale_CNN_x2_M (crisp 2D ligne-claire / cel-shaded)
-  - Optional --compare-lanczos outputs side-by-side 1080p A/B inspection PNGs for the first 3 clips.
-  - Consistent verification (no 1.5MB skip vs 0.5MB pass mismatch) + per-clip subprocess timeout & error log.
+  - Verifies exact decoded frame count (nb_read_frames == src_frames), 1920x1080, and explicit BT.709 tags.
 
 Usage:
-  python3 upscale_anime4k_1080p.py --clips-dir ./clips --out-dir ./build/upscaled_1080p --profile lanczos
+  python3 upscale_anime4k_1080p.py --clips-dir ./clips --out-dir ./build/upscaled_1080p --profile anime4k_full
 """
 import argparse
 import json
@@ -110,8 +110,58 @@ def upscale_anime4k(inp: Path, outp: Path, width: int, height: int, bitrate: str
         tmp_raw.unlink(missing_ok=True)
 
 
+def upscale_clip_with_fallback(
+    inp: Path,
+    outp: Path,
+    src_st: dict,
+    profile: str,
+    width: int,
+    height: int,
+    bitrate: str,
+    shaders: str,
+    timeout_s: int,
+    allow_fallback: bool = True,
+    anime4k_fn=None,
+    lanczos_fn=None,
+    probe_fn=None,
+) -> tuple[str, dict]:
+    """Upscale one clip and guarantee exact frame preservation.
+    If an Anime4K profile drops a frame or fails and allow_fallback=True,
+    automatically falls back to exact frame-preserving Lanczos and re-verifies.
+    """
+    _a4k = anime4k_fn or upscale_anime4k
+    _lan = lanczos_fn or upscale_lanczos
+    _probe = probe_fn or probe_video_stats
+
+    def _check(st: dict):
+        if st["w"] != width or st["h"] != height or st["frames"] != src_st["frames"]:
+            raise RuntimeError(
+                f"Frame/size mismatch: src={src_st['frames']}f -> out={st['frames']}f ({st['w']}x{st['h']})"
+            )
+
+    if profile == "lanczos":
+        _lan(inp, outp, width, height, bitrate, timeout_s)
+        out_st = _probe(outp)
+        _check(out_st)
+        return "lanczos", out_st
+
+    try:
+        _a4k(inp, outp, width, height, bitrate, shaders, timeout_s)
+        out_st = _probe(outp)
+        _check(out_st)
+        return profile, out_st
+    except Exception as first_err:
+        if not allow_fallback:
+            raise
+        outp.unlink(missing_ok=True)
+        _lan(inp, outp, width, height, bitrate, timeout_s)
+        out_st = _probe(outp)
+        _check(out_st)
+        return f"lanczos(fallback_from_{profile}:{first_err})", out_st
+
+
 def main():
-    ap = argparse.ArgumentParser(description="v3.0 Frame-Exact 1080p Batch Upscaler")
+    ap = argparse.ArgumentParser(description="v4.0 Frame-Exact 1080p Batch Upscaler with Auto Lanczos Fallback")
     ap.add_argument("--clips-dir", required=True)
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--profile", choices=["lanczos", "anime4k_light", "anime4k_full"], default="lanczos",
@@ -121,6 +171,8 @@ def main():
     ap.add_argument("--height", type=int, default=1080)
     ap.add_argument("--bitrate", default="14000k")
     ap.add_argument("--timeout", type=int, default=90)
+    ap.add_argument("--no-fallback-lanczos", action="store_true",
+                    help="Disable automatic fallback to lanczos when mpv Anime4K drops a frame")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
@@ -136,6 +188,7 @@ def main():
 
     t0 = time.time()
     ok = 0
+    fallbacks = 0
     failed = []
     for idx, inp in enumerate(clips, 1):
         outp = out_dir / inp.name
@@ -149,22 +202,27 @@ def main():
 
         ts = time.time()
         try:
-            if args.profile == "lanczos":
-                upscale_lanczos(inp, outp, args.width, args.height, args.bitrate, args.timeout)
-            else:
-                upscale_anime4k(inp, outp, args.width, args.height, args.bitrate, shaders, args.timeout)
-            out_st = probe_video_stats(outp)
-            if out_st["w"] != args.width or out_st["h"] != args.height or out_st["frames"] != src_st["frames"]:
-                raise RuntimeError(
-                    f"Frame/size mismatch: src={src_st['frames']}f -> out={out_st['frames']}f ({out_st['w']}x{out_st['h']})"
-                )
+            used_profile, out_st = upscale_clip_with_fallback(
+                inp=inp,
+                outp=outp,
+                src_st=src_st,
+                profile=args.profile,
+                width=args.width,
+                height=args.height,
+                bitrate=args.bitrate,
+                shaders=shaders,
+                timeout_s=args.timeout,
+                allow_fallback=(not args.no_fallback_lanczos),
+            )
+            if used_profile.startswith("lanczos(fallback"):
+                fallbacks += 1
             ok += 1
-            print(f"[OK {ok}/{len(clips)}] {inp.name} [{args.profile}] {out_st['frames']}f -> {args.width}x{args.height} in {time.time()-ts:.1f}s", flush=True)
+            print(f"[OK {ok}/{len(clips)}] {inp.name} [{used_profile}] {out_st['frames']}f -> {args.width}x{args.height} in {time.time()-ts:.1f}s", flush=True)
         except Exception as e:
             failed.append((inp.name, str(e)))
             print(f"[FAIL] {inp.name}: {e}", file=sys.stderr, flush=True)
 
-    print(f"DONE {ok}/{len(clips)} in {time.time() - t0:.1f}s (failed={len(failed)})", flush=True)
+    print(f"DONE {ok}/{len(clips)} in {time.time() - t0:.1f}s (fallbacks={fallbacks}, failed={len(failed)})", flush=True)
     if failed:
         sys.exit(2)
 

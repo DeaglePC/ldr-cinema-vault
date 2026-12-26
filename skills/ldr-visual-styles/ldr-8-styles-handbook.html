@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《爱、死亡和机器人》8 大进阶画风手册（07–14）· 纯画风解耦版</title>
+<style>
+  :root {
+    --bg: #0c0d10;
+    --surface: #15171d;
+    --surface-2: #1d2029;
+    --border: #2a2e3a;
+    --text: #f3f4f6;
+    --muted: #9ca3af;
+    --accent: #f43f5e;
+    --accent-2: #38bdf8;
+    --accent-3: #10b981;
+    --radius: 12px;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f7f8;
+      --surface: #ffffff;
+      --surface-2: #f1f2f5;
+      --border: #e2e4ea;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #e11d48;
+      --accent-2: #0284c7;
+      --accent-3: #059669;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", Roboto, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 32px 24px 64px;
+  }
+  .container { max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;
+    padding-bottom: 20px; border-bottom: 1px solid var(--border);
+  }
+  .eyebrow {
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 6px;
+  }
+  h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; }
+  .subtitle { color: var(--muted); font-size: 13.5px; margin-top: 6px; max-width: 820px; }
+
+  .toolbar {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill {
+    appearance: none; border: 1px solid var(--border); background: var(--surface);
+    color: var(--text); border-radius: 999px; padding: 6px 14px;
+    font-size: 12.5px; font-weight: 600; cursor: pointer; transition: all 0.15s;
+  }
+  .pill:hover { border-color: var(--accent-2); color: var(--accent-2); }
+  .pill.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  .lang-toggle { display: flex; gap: 6px; align-items: center; }
+  .lang-btn {
+    appearance: none; border: 1px solid var(--border); background: var(--surface);
+    color: var(--muted); border-radius: 8px; padding: 5px 11px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .lang-btn.active { background: var(--surface-2); color: var(--text); border-color: var(--accent-2); }
+
+  .grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px;
+  }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+    transition: transform 0.18s ease, border-color 0.18s ease;
+  }
+  .card:hover { border-color: var(--accent-2); transform: translateY(-2px); }
+  .card.hidden { display: none; }
+
+  .media { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+  .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .num-badge {
+    position: absolute; top: 12px; left: 12px;
+    background: rgba(0, 0, 0, 0.72); backdrop-filter: blur(6px);
+    color: #fff; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  .ep-badge {
+    position: absolute; top: 12px; right: 12px;
+    background: rgba(0, 0, 0, 0.72); backdrop-filter: blur(6px);
+    color: #e5e7eb; font-size: 11.5px; font-weight: 600; padding: 3px 9px; border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .card-title { font-size: 17px; font-weight: 700; line-height: 1.3; }
+  .card-meta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; }
+  .dna-box {
+    background: var(--surface-2); border-radius: 8px; padding: 10px 12px;
+    font-size: 12.8px; display: flex; flex-direction: column; gap: 4px;
+  }
+  .dna-row strong { color: var(--accent-2); }
+  .route-tag {
+    display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px;
+  }
+  .chip {
+    background: var(--surface-2); border: 1px solid var(--border);
+    padding: 2px 8px; border-radius: 6px; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px;
+  }
+
+  .prompt-wrap {
+    margin-top: auto;
+    border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--bg);
+  }
+  .prompt-head {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 7px 11px; background: var(--surface-2); border-bottom: 1px solid var(--border);
+    font-size: 11.5px; font-weight: 700; color: var(--muted);
+  }
+  .copy-btn {
+    appearance: none; border: 1px solid var(--border); background: var(--surface);
+    color: var(--text); border-radius: 6px; padding: 3px 10px; font-size: 11.5px; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .copy-btn:hover { border-color: var(--accent-2); color: var(--accent-2); }
+  .copy-btn.copied { background: var(--accent-3); border-color: var(--accent-3); color: #fff; }
+  .prompt-text {
+    padding: 11px 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px; line-height: 1.55; white-space: pre-wrap; word-break: break-word;
+    color: var(--text);
+  }
+
+  .sop-panel {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 20px 22px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .sop-panel h2 { font-size: 15.5px; font-weight: 700; }
+  .sop-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 780px) { .sop-grid { grid-template-columns: 1fr; } }
+  .sop-step {
+    background: var(--surface-2); border-radius: 8px; padding: 12px 14px; font-size: 12.8px;
+  }
+  .sop-step b { display: block; margin-bottom: 4px; color: var(--accent-2); }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding-top: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <div class="eyebrow">LIBTV-DIRECTOR · SKILL: LDR-VISUAL-STYLES</div>
+      <h1>《爱、死亡和机器人》8 大进阶画风手册（07–14）</h1>
+      <p class="subtitle">基于 NAS 原片（Season 02 &amp; Season 03 共 17 集 1080p）提炼的<strong>纯美术画风公式</strong>（已剥离具体剧集场景/道具绑定）· 替换 <code>{SUBJECT}</code> / <code>{主体与场景}</code> 即可迁移到任意题材</p>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="filters" id="filters">
+      <button class="pill active" data-cat="all">全部 8 种</button>
+      <button class="pill" data-cat="painterly">手绘 / 2.5D / 2D</button>
+      <button class="pill" data-cat="tactile">黏土 / 偶动画 / 潮玩 3D</button>
+      <button class="pill" data-cat="realism">暗黑写实 / 巴洛克 3D</button>
+    </div>
+    <div class="lang-toggle">
+      <span style="font-size:12px;color:var(--muted)">提示词语言：</span>
+      <button class="lang-btn active" data-lang="en">English（生图/视频首选）</button>
+      <button class="lang-btn" data-lang="zh">中文对照</button>
+    </div>
+  </div>
+
+  <div class="grid" id="cards"></div>
+
+  <section class="sop-panel">
+    <h2>实测验证过的零漂移制作流水线（适配你的现有硬件与订阅）</h2>
+    <div class="sop-grid">
+      <div class="sop-step">
+        <b>1. 前期定妆与首尾帧（0 LibTV 积分）</b>
+        用 Antigravity 先出 1 张三视图角色定妆卡（锁死 3–4 个视觉锚点），再垫定妆卡生成各分镜首帧；07 / 09 / 12 等强手绘笔触风建议再补 1 张同笔触尾帧。
+      </div>
+      <div class="sop-step">
+        <b>2. 批量生视频（Google Flow / 5080 本地）</b>
+        主力走 Google Flow Ultra（<code>/u/2/</code> · <code>Omni 1.2 Flash</code> · 720p 24fps 立体声仅 3 点/秒）；重度抽卡铺量可切 RTX 5080 ComfyUI 跑 <code>LTX-2.5</code> / <code>Wan 2.2</code>。
+      </div>
+      <div class="sop-step">
+        <b>3. 质检与高光补强</b>
+        每条成片用 <code>ffmpeg</code> 抽 2×2 动态帧核验防漂移；极少数多角色对手戏或复杂舞蹈镜头按需切 LibTV（<code>MAGI-2</code> / <code>Kling 3.0 动作迁移</code> / <code>HappyWan</code>）。
+      </div>
+    </div>
+  </section>
+
+  <footer>配套 Skill：skills/ldr-visual-styles/SKILL.md · 原片源：/Volumes/usb04T/TV/爱，死亡和机器人</footer>
+</div>
+
+<script>
+const STYLES = [
+  {
+    id: "07",
+    cat: ["painterly"],
+    name: "幽暗厚涂油画笔触 2.5D",
+    ep: "S02E05 · 高草丛",
+    studio: "Axis Studios",
+    genre: "暗黑悬疑 / 复古奇幻 / 克苏鲁惊悚",
+    img: "assets/07-tallgrass.jpg",
+    dna: "棱角风格化 3D 造型叠加厚重可见的油画刮刀笔触 + 深墨绿/纯黑低压影调 + 单点暖色微光勾边",
+    camera: "2.39:1 超宽银幕、大面积暗部负空间、克制微弱点光源切开暗夜雾气",
+    route: ["Antigravity 生图", "Flow 首尾帧双锁", "防漂实拍"],
+    en: "Painterly 2.5D stylized 3D animation film still in the art style of The Tall Grass (Axis Studios). {SUBJECT}. Angular stylized 3D character and object forms heavily wrapped in visible thick oil-painting and palette-knife brushstrokes, moody low-key emerald-teal and pitch-black shadow palette, subtle atmospheric haze, a single small warm amber or ember accent light carving crisp rim highlights out of deep darkness. 2.39:1 anamorphic widescreen framing, fine painterly canvas grain, strictly preserve visible hand-painted oil brushwork, do NOT turn clean photorealistic, no text, no watermark.",
+    zh: "《高草丛》（Axis Studios）美术风格的幽暗厚涂油画笔触 2.5D 动画剧照。{主体与场景}。瘦长棱角感的风格化 3D 造型表面叠加厚重清晰的油画刮刀手绘笔触，极低调深墨绿与纯黑暗部影调，柔和暗夜雾气层次，仅靠单一微弱暖橙点光在暗影中勾勒精致轮廓光。2.39:1 电影宽银幕构图，细腻画布笔触颗粒，严格保留可见油画厚涂肌理，严禁变为干净写实，无文字，无水印。"
+  },
+  {
+    id: "08",
+    cat: ["tactile"],
+    name: "暗黑手作黏土定格风",
+    ep: "S02E06 · 全屋寂静",
+    studio: "Blink Industries",
+    genre: "怪诞暗黑童话 / 恐怖黑色喜剧 / 微缩奇观",
+    img: "assets/08-house.jpg",
+    dna: "手工塑形油泥指纹 + 哑光微缩毛毡与湿润硅胶表皮肌理 + 暖钨丝点光撞冷冽午夜蓝阴影",
+    camera: "微距电影镜头极浅景深、手作微缩景别、略带定格抽帧节奏（stop-motion cadence）",
+    route: ["Antigravity 生图", "Flow 单首帧", "5080 Wan 2.2"],
+    en: "Dark tactile claymation stop-motion animation film still in the art style of All Through the House (Blink Industries). {SUBJECT}. Handcrafted sculpted plasticine clay surfaces, subtle sculptor fingerprints, matte miniature felt fabrics, and glistening wet silicone organic micro-textures. High-contrast dual lighting clashing warm practical tungsten glow against cold midnight-blue ambient shadows, macro cinema lens with ultra-shallow depth of field, uncanny tactile miniature realism, subtle stop-motion handmade charm, no text, no watermark.",
+    zh: "《全屋寂静》（Blink Industries）美术风格的暗黑手作黏土定格动画剧照。{主体与场景}。手工塑形油泥表面肌理、若隐若现的微缩指纹、哑光毛毡织物与局部湿润硅胶质感并存。温暖钨丝点光与冷冽午夜蓝暗部阴影形成强烈心理反差，微距电影镜头极浅景深，怪诞精致的手作微缩定格真实感，无文字，无水印。"
+  },
+  {
+    id: "09",
+    cat: ["painterly"],
+    name: "80s 硬核粗线美漫 2D",
+    ep: "S03E05 · 杀戮小队",
+    studio: "Titmouse",
+    genre: "硬核动作 / R 级黑色喜剧 / 复古漫画感",
+    img: "assets/09-killteam.jpg",
+    dna: "狂放粗黑变线硬墨线 + 锯齿状块面硬切排线阴影 + 夸张硬朗几何体块 + 低饱和复古赛璐璐硬光",
+    camera: "漫画分格高张力构图、夸张仰拍透视、80 年代赛璐璐复古胶片颗粒",
+    route: ["Antigravity 生图", "Flow 首尾帧双锁", "LibTV Vidu Q4"],
+    en: "Gritty 1980s R-rated American adult comic 2D animation film still in the art style of Kill Team Kill (Titmouse). {SUBJECT}. Heavy bold variable-weight black ink outlines, jagged angular cross-hatched black ink shadows, exaggerated rugged geometric character silhouettes, harsh flat cel-shaded colors in desaturated olive-drab, rust-orange, and warm amber highlights. Raw hand-drawn graphic energy, subtle vintage 1980s cel-animation film grain, strictly maintain flat 2D comic ink aesthetic, do NOT turn 3D photorealistic, no text, no watermark.",
+    zh: "《杀戮小队》（Titmouse）美术风格的 80 年代硬核粗线美漫 2D 动画剧照。{主体与场景}。狂放粗黑变线硬墨线勾边，锯齿状块面硬切黑色排线阴影，夸张硬朗的几何剪影与肌肉体块，低饱和军绿、铁锈橙与暖琥珀高反差赛璐璐硬光。浓烈手绘美漫笔力与复古 80 年代赛璐璐胶片颗粒，严格保持纯 2D 平面墨线风格，严禁转为 3D 写实，无文字，无水印。"
+  },
+  {
+    id: "10",
+    cat: ["realism"],
+    name: "幽暗生物荧光写实 CGI",
+    ep: "S03E06 · 虫群",
+    studio: "Blur Studio",
+    genre: "深空硬核科幻 / 深海异星生态 / 暗黑奇幻",
+    img: "assets/10-swarm.jpg",
+    dna: "超写实次表面散射（SSS）湿润半透明肌理 + 极低调深暗雾霭 + 幽蓝/冰青生物自发光与微光尘埃",
+    camera: "35mm 变形宽银幕浅景深、体积光衰减层次、漂浮微粒营造的深邃失重空间感",
+    route: ["Antigravity 生图", "Flow 单首帧极稳", "LibTV Seedance 2.5"],
+    en: "Dark bioluminescent photorealistic 3D CGI film still in the art style of Swarm (Blur Studio). {SUBJECT}. Ultra-realistic subsurface scattering, subtly wet translucent organic surface shaders, deep low-key murky darkness filled with dense atmospheric volumetric haze. Illuminated primarily by eerie glowing cyan and deep-blue bioluminescent light sources with delicate luminous micro-particles drifting in the air, 35mm anamorphic cinema lens shallow depth of field, soft specular falloff, cinematic dark sci-fi realism, no text, no watermark.",
+    zh: "《虫群》（Blur Studio）美术风格的幽暗生物荧光超写实 3D CGI 剧照。{主体与场景}。电影级次表面散射材质与微妙潮湿半透明表皮质感，沉浸在极低调深暗雾霭与体积光层次中；画面主要依靠幽蓝与冰青色生物荧光自发光照亮，空气中漂浮细密微光尘埃粒子。35mm 变形宽银幕浅景深，克制高级的暗调科幻写实光影，无文字，无水印。"
+  },
+  {
+    id: "11",
+    cat: ["tactile"],
+    name: "英式偶动画手作 PBR 3D",
+    ep: "S03E07 · 梅森的老鼠",
+    studio: "Axis Studios",
+    genre: "英伦荒诞寓言 / 乡村黑色幽默 / 风格化叙事",
+    img: "assets/11-mason.jpg",
+    dna: "偶动画瘦长夸张造型比例（大头/细长肢体/雕塑五官）+ 粗砺织物/风化自然纹理与冷硬金属并置的高触感 PBR",
+    camera: "柔和阴天自然漫反射日光、微缩质感景深、喜剧戏剧化中景调度",
+    route: ["Antigravity 生图", "Flow 单首帧极稳", "风格化 PBR 3D"],
+    en: "Stylized British handcrafted puppet-inspired 3D animation film still in the art style of Mason's Rats (Axis Studios). {SUBJECT}. Caricatured lanky puppet-like character proportions with elongated limbs and expressive sculpted facial features, ultra-tactile PBR surface shading juxtaposing rough woven wool fabrics, weathered natural textures, and cold brushed-metal accents. Soft overcast diffused natural daylight, rich miniature-like depth of field, witty tactile handcrafted 3D cinematography, no text, no watermark.",
+    zh: "《梅森的老鼠》（Axis Studios）美术风格的英式偶动画手作 PBR 3D 动画剧照。{主体与场景}。夸张瘦长的偶动画造型比例（细长肢体与极具雕塑感的夸张五官），高触感写实 PBR 材质将粗砺手工毛呢织物、风化自然纹理与冷硬拉丝金属巧妙并置。柔和阴天自然漫反射日光，富有微缩电影质感的细腻景深与英式黑色幽默构图，无文字，无水印。"
+  },
+  {
+    id: "12",
+    cat: ["painterly", "realism"],
+    name: "极繁巴洛克印象派写实 3D",
+    ep: "S03E09 · 吉巴罗",
+    studio: "Pinkman.tv (Alberto Mielgo)",
+    genre: "魔幻写实 / 史诗神话 / 高感官视觉短片",
+    img: "assets/12-jibaro.jpg",
+    dna: "前景微距极致写实触感（湿润皮肤、繁复敲打金属与珠饰光泽）强撞背景粗犷印象派油画笔触虚化",
+    camera: "高反差斑驳自然日光、失控纪录片式手持镜头能量与浅焦拉焦呼吸感",
+    route: ["Antigravity 生图", "Flow 首尾帧双锁", "Kling 3.0 动作迁移"],
+    en: "Ornate baroque magic-realism 3D animation film still in the art style of Jibaro (Alberto Mielgo / Pinkman.tv). {SUBJECT}. Hyper-tactile micro-detailed foreground rendering featuring glistening wet textures, intricate ornate metallic and jewel-like specular details, and raw realistic skin shading, violently contrasted against a loose, raw impressionistic oil-brushstroke background with creamy painterly bokeh. High-contrast dappled natural sunlight, raw handheld documentary camera energy with shallow racking focus, intense tactile richness, no text, no watermark.",
+    zh: "《吉巴罗》（Alberto Mielgo）美术风格的极繁巴洛克印象派写实 3D 动画剧照。{主体与场景}。前景主体具备微距级极致写实触感——湿润光泽、繁复精雕金属与珠饰高光、真实皮肤细节，与背景粗犷奔放的印象派油画笔触大光斑虚化形成激烈视觉碰撞。高反差自然斑驳散射光，纪录片式手持镜头能量与浅焦呼吸感，极强感官张力，无文字，无水印。"
+  },
+  {
+    id: "13",
+    cat: ["painterly"],
+    name: "强对比霓虹剪影欧漫 2D",
+    ep: "S02E02 · 冰",
+    studio: "Passion Animation (Robert Valley)",
+    genre: "强视觉冲击动作 / 赛博都市 / 群像史诗",
+    img: "assets/13-ice.jpg",
+    dna: "修长锐利棱角几何人物造型 + 大面积纯黑剪影块面 + 墨青炭黑暗底炸裂电光青/猩红双色霓虹撞色 + 干笔水粉笔触",
+    camera: "高张力大广角动态构图、平面化块面光影、极致冷暖色块对冲",
+    route: ["Antigravity 生图", "Flow 单首帧极稳", "纯 2D 剪影锁风格"],
+    en: "High-contrast neon graphic-novel 2D animation film still in the art style of Ice (Robert Valley / Passion Animation Studios). {SUBJECT}. Sharp elongated angular character geometry, bold solid-black silhouette planes, deep abyssal ink-teal and charcoal shadow base slashed dramatically by explosive high-saturation electric cyan and blazing crimson neon color accents. Expressive raw dry-brush gouache 2D brushwork, graphic flat-plane lighting, bold dynamic wide-angle framing, strictly 2D stylized graphic art, no text, no watermark.",
+    zh: "《冰》（Robert Valley / Passion Animation）美术风格的强对比霓虹剪影欧漫 2D 动画剧照。{主体与场景}。修长锐利的棱角几何人物造型与大面积纯黑剪影色块，深墨暗青与炭黑阴影基底上炸裂出高饱和电光青与炽烈猩红双色霓虹撞色。凌厉干笔水粉 2D 粗笔触与强平面化块面光影，极具张力的宽幅构图，严格保持 2D 平面欧漫美术，无文字，无水印。"
+  },
+  {
+    id: "14",
+    cat: ["tactile"],
+    name: "夸张软胶潮玩讽刺 3D",
+    ep: "S02E01 · 自动化客户服务",
+    studio: "Ataboy Studios",
+    genre: "现代社会讽刺 / 冷面荒诞喜剧 / 风格化广告短片",
+    img: "assets/14-acs.jpg",
+    dna: "极度夸张的卡通讽刺比例（细长四肢、大头拉长面部、雕塑感厚眼睑五官）+ 光滑软胶/哑光塑料干净 3D 表面 + 复古马卡龙配色",
+    camera: "通透明快日光打光、利落简洁几何布景语言、冷面喜剧平视构图",
+    route: ["Antigravity 生图", "Flow 单首帧", "5080 LTX-2.5"],
+    en: "Exaggerated caricatured vinyl-toy stylized 3D animation film still in the art style of Automated Customer Service (Ataboy Studios). {SUBJECT}. Extreme satirical cartoon character proportions with spindly thin limbs, elongated necks, oversized sculpted heads, and heavy-lidded expressive caricatured facial features; clean smooth satin-vinyl and matte-plastic stylized 3D surface shading paired with crisp simplified geometric props. Bright sunlit retro mid-century pastel color harmony (mint-teal, warm cream, burnt orange, walnut accents), crisp clean daylight lighting, deadpan satirical comedy aesthetic, no text, no watermark.",
+    zh: "《自动化客户服务》（Ataboy Studios）美术风格的夸张软胶潮玩讽刺 3D 动画剧照。{主体与场景}。极度夸张的卡通讽刺人物比例（细长纤细的四肢、拉长脖颈、大头雕塑感面部与戏谑传神的厚眼睑五官），干净利落的光滑软胶与哑光潮玩 3D 渲染着色，搭配简洁几何化的道具表面。明快通透的日光打光与复古中世纪现代主义柔和配色（薄荷青、奶油白、暖橘与胡桃木点缀），冷面讽刺喜剧质感，无文字，无水印。"
+  }
+];
+
+let currentCat = "all";
+let currentLang = "en";
+
+function render() {
+  const container = document.getElementById("cards");
+  container.innerHTML = "";
+  STYLES.forEach(s => {
+    const visible = currentCat === "all" || s.cat.includes(currentCat);
+    const promptVal = currentLang === "en" ? s.en : s.zh;
+    const card = document.createElement("article");
+    card.className = "card" + (visible ? "" : " hidden");
+    card.innerHTML = `
+      <div class="media">
+        <img src="${s.img}" alt="${s.id} ${s.name}" loading="lazy">
+        <span class="num-badge">STYLE ${s.id}</span>
+        <span class="ep-badge">${s.ep}</span>
+      </div>
+      <div class="body">
+        <div>
+          <h3 class="card-title">${s.id} · ${s.name}</h3>
+          <div class="card-meta"><span>工作室：${s.studio}</span><span>·</span><span>适配：${s.genre}</span></div>
+        </div>
+        <div class="dna-box">
+          <div class="dna-row"><strong>美术 DNA：</strong>${s.dna}</div>
+          <div class="dna-row"><strong>光影镜头：</strong>${s.camera}</div>
+        </div>
+        <div class="route-tag">
+          ${s.route.map(r => `<span class="chip">${r}</span>`).join("")}
+        </div>
+        <div class="prompt-wrap">
+          <div class="prompt-head">
+            <span>${currentLang === "en" ? "ENGLISH PROMPT TEMPLATE" : "中文对应提示词模板"}</span>
+            <button class="copy-btn" data-id="${s.id}">复制 Prompt</button>
+          </div>
+          <div class="prompt-text"></div>
+        </div>
+      </div>
+    `;
+    card.querySelector(".prompt-text").textContent = promptVal;
+    const copyBtn = card.querySelector(".copy-btn");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(promptVal);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = promptVal;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      copyBtn.textContent = "已复制 ✓";
+      copyBtn.classList.add("copied");
+      setTimeout(() => {
+        copyBtn.textContent = "复制 Prompt";
+        copyBtn.classList.remove("copied");
+      }, 1600);
+    });
+    container.appendChild(card);
+  });
+}
+
+document.querySelectorAll(".pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentCat = btn.dataset.cat;
+    render();
+  });
+});
+
+document.querySelectorAll(".lang-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".lang-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentLang = btn.dataset.lang;
+    render();
+  });
+});
+
+render();
+</script>
+</body>
+</html>

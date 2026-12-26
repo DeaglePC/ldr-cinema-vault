@@ -30,15 +30,17 @@ jobs:
         run: |
           test -f index.html
           test -f skills/ldr-visual-styles/SKILL.md
+          test -f skills/ldr-visual-styles/references/top5-video-models.md
           test -f skills/ldr-director-playbook/SKILL.md
           test -f skills/ldr-director-playbook/ldr-director-methodology.html
           test -f skills/google-flow-cinema-pipeline/SKILL.md
+          test -f skills/google-flow-cinema-pipeline/scripts/test_pipeline_v4.py
           test -f media/fivestars/FIVE_STARS_Trailer_720p.mp4
           for i in $(seq -w 1 14); do
             test -f "media/videos/style_${i}.mp4" || { echo "Missing style_${i}.mp4"; exit 1; }
             test -f "media/thumbs/style_${i}.jpg" || { echo "Missing style_${i}.jpg"; exit 1; }
           done
-          echo "All 14 styles, videos, thumbnails, pipeline v2.0 skill, and Five Stars showcase verified."
+          echo "All 14 styles, videos, thumbnails, Top 5 video model manual, and pipeline v4.0 skills verified."
 
       - name: Stage static site artifact
         run: |

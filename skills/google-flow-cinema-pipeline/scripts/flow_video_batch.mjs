@@ -1,21 +1,21 @@
 /**
- * Google Flow v3.0 Gentle Anti-Throttle + Strict Identity-Verified Batch Video Producer
+ * Google Flow v4.0 Gentle Anti-Throttle + Main-Grid Video Filter + Strict Identity-Verified Batch Producer
  *
  * Reads configuration from --job <path> (or /tmp/flow_video_job.json):
  * {
  *   "root": "/Volumes/256/my-film",
  *   "projectUrl": "https://flow.google.com/u/2/project/<PROJECT_ID>",
  *   "taskSpaceName": "flow-video-my-film",
- *   "ingredientMap": { "K04": "K04", "BobaShop": "loc_bobashop.jpg" }
+ *   "slashMode": "/video",
+ *   "ingredientMap": { "K04": "K04", "Panel01": "panel_01.png" }
  * }
  *
- * v3.0 Forensic Hardening (eliminates S04==S15 duplicate clip & regex misses):
- *   1. Fixed progress percentage regex: /(?:^|[^\d])(100|[1-9]?\d)\s*[%％](?!\d)/gu
- *   2. Eliminates "1 remaining = guess" and 55-char prefix match -> requires full normalized prompt match.
- *   3. Downloads to .mp4.part -> verifies HTTP status 200, full ffprobe video+audio decode, frame count > 0,
- *      AND cross-shot SHA-256 deduplication against ALL existing clips/*.mp4 before atomic rename.
- *   4. Any duplicate-hash or unmatched clip is quarantined to clips/_quarantine/ and triggers non-zero exit.
- *   5. Isolated TaskSpace per project; only closes tabs created by this script.
+ * v4.0 Production Hardening:
+ *   1. Main-grid video filter (`button[aria-label="视频"]`) + geometry guard (`x > 320 && width >= 120`)
+ *      to NEVER click left-sidebar chat thumbnails (which route to /chat/... and fail curl with 401).
+ *   2. Optional slashMode ("/video" or "/animate") for the updated Google Flow Agent Chat composer.
+ *   3. Retains all v3.0 guards: fixed progress regex, full normalized prompt match (zero guessing),
+ *      .part download + ffprobe verification + cross-shot SHA-256 deduplication + _quarantine isolation.
  */
 const fs = await import("node:fs");
 const path = await import("node:path");
@@ -36,6 +36,11 @@ export function sha256File(filePath) {
   const hash = crypto.createHash("sha256");
   hash.update(fs.readFileSync(filePath));
   return hash.digest("hex");
+}
+export function filterMainGridThumbs(items, minX = 320, minW = 120) {
+  return (items || [])
+    .filter((it) => it && it.src && Number(it.x) > minX && Number(it.width) >= minW)
+    .map((it) => it.src);
 }
 
 function resolveJobPath() {
@@ -104,7 +109,8 @@ async function run() {
   }
 
   const pending = manifest.shots.filter((s) => !existingHashes[s.id]);
-  console.log(`=== FLOW BATCH v3.0: ${pending.length} pending (${Object.keys(existingHashes).length} verified) ===`);
+  const SLASH_MODE = job.slashMode || "";
+  console.log(`=== FLOW BATCH v4.0: ${pending.length} pending (${Object.keys(existingHashes).length} verified, slashMode=${SLASH_MODE || "default"}) ===`);
   if (pending.length === 0) {
     console.log("All shots already verified!");
     return;
@@ -130,12 +136,17 @@ async function run() {
 
   async function ensureGridReady() {
     const u = await page.url();
-    if (u.includes("/edit/")) {
+    if (u.includes("/edit/") || u.includes("/chat/")) {
       await page.click('css:button[aria-label="返回按钮，用于前往上一页"]', { label: "Return to grid" }).catch(async () => {
         await page.goto(PROJECT_URL);
       });
       await page.waitForTimeout(2500);
     }
+    // Activate main-grid Video filter when present so video tiles stay isolated from images
+    await page.evaluate(() => {
+      const btn = document.querySelector('button[aria-label="视频"], button[aria-label="Videos"]');
+      if (btn && btn.getAttribute("aria-pressed") !== "true") btn.click();
+    }).catch(() => {});
   }
 
   async function clearPromptIngredientsAndText() {
@@ -202,6 +213,10 @@ async function run() {
     const fullPrompt = buildFullPrompt(shot);
     await page.click('role:textbox[name="您希望创作什么？"]', { label: "Focus prompt for " + shot.id });
     await page.waitForTimeout(250);
+    if (SLASH_MODE) {
+      await page.keyboard.insertText(`${SLASH_MODE} `);
+      await page.waitForTimeout(350);
+    }
     await page.keyboard.insertText(fullPrompt);
     await page.waitForTimeout(500);
     await page.click('css:button[aria-label="开始生成"]', { label: "Generate " + shot.id });
@@ -209,11 +224,14 @@ async function run() {
   }
 
   async function getVideoThumbSrcs() {
-    return await page.evaluate(() =>
-      Array.from(document.querySelectorAll('img[alt="生成的视频缩略图"]'))
-        .map((img) => img.getAttribute("src"))
-        .filter(Boolean)
+    const raw = await page.evaluate(() =>
+      Array.from(document.querySelectorAll('img[alt="生成的视频缩略图"], img[alt="Generated video thumbnail"]'))
+        .map((img) => {
+          const r = img.getBoundingClientRect();
+          return { src: img.getAttribute("src"), x: r.x, width: r.width };
+        })
     );
+    return filterMainGridThumbs(raw);
   }
 
   async function getActiveState() {
