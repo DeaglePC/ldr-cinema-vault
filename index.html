@@ -1953,7 +1953,7 @@
   .toast {
     position: fixed;
     bottom: 26px;
-    right: 26px;
+    inset-inline-end: 26px;
     z-index: 950;
     background: var(--parchment);
     color: var(--obsidian);
@@ -1971,6 +1971,135 @@
     transition: all 0.28s var(--ease-cinema);
   }
   .toast.show { opacity: 1; transform: translateY(0); }
+
+  /* Global Language Switcher & RTL Support */
+  .lang-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-color: var(--hairline-strong) !important;
+    color: var(--parchment) !important;
+    background: rgba(215, 168, 99, 0.08) !important;
+    padding: 6px 10px !important;
+  }
+  .lang-trigger:hover {
+    border-color: var(--kodak) !important;
+    color: var(--kodak) !important;
+    background: rgba(215, 168, 99, 0.14) !important;
+  }
+  .lang-globe { font-size: 12px; line-height: 1; }
+  .prompt-en-badge {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--kodak);
+    border: 1px solid rgba(215, 168, 99, 0.4);
+    background: rgba(215, 168, 99, 0.08);
+    padding: 2px 7px;
+  }
+  .lang-modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .lang-search {
+    width: 260px;
+    max-width: 100%;
+    background: var(--obsidian);
+    border: 1px solid var(--hairline-strong);
+    color: var(--parchment);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    padding: 8px 12px;
+    outline: none;
+  }
+  .lang-search:focus { border-color: var(--kodak); }
+  .lang-auto-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    text-align: start;
+    padding: 13px 16px;
+    background: rgba(215, 168, 99, 0.06);
+    border: 1px solid var(--hairline-strong);
+    color: var(--parchment);
+    cursor: pointer;
+    transition: all 0.2s var(--ease-cinema);
+  }
+  .lang-auto-card:hover, .lang-auto-card.active {
+    border-color: var(--kodak);
+    background: rgba(215, 168, 99, 0.16);
+  }
+  .lang-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+  @media (max-width: 900px) { .lang-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .lang-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .lang-card {
+    appearance: none;
+    text-align: start;
+    background: rgba(16, 16, 20, 0.9);
+    border: 1px solid var(--hairline);
+    color: var(--parchment);
+    padding: 10px 12px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    transition: all 0.2s var(--ease-cinema);
+  }
+  .lang-card:hover { border-color: rgba(215, 168, 99, 0.65); background: rgba(215, 168, 99, 0.08); }
+  .lang-card.active {
+    border-color: var(--kodak);
+    background: rgba(215, 168, 99, 0.18);
+    box-shadow: inset 0 0 0 1px rgba(215, 168, 99, 0.35);
+  }
+  .lang-card.hidden { display: none; }
+  .lang-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+  }
+  .lang-native { font-size: 14px; font-weight: 600; color: var(--parchment); }
+  .lang-code { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.1em; color: var(--kodak); text-transform: uppercase; }
+  .lang-en { font-size: 11px; color: var(--stone); }
+  .lang-rtl-tag {
+    font-family: var(--font-mono);
+    font-size: 8.5px;
+    padding: 1px 4px;
+    border: 1px solid rgba(215, 168, 99, 0.45);
+    color: var(--kodak);
+  }
+  .modal-prompts.single-en { grid-template-columns: 1fr !important; }
+  .prompt-mini-body, .p-panel-text, .copy-chip, .timecode, .transport, .filmstrip-wrap, code {
+    direction: ltr;
+  }
+  .prompt-mini-body, .p-panel-text { text-align: left; }
+  html[dir="rtl"] .dossier-story {
+    border-left: none;
+    border-right: 2px solid var(--crimson);
+    padding-left: 0;
+    padding-right: 12px;
+  }
+  html[dir="rtl"] .pb-callout {
+    border-left: none;
+    border-right: 3px solid var(--kodak);
+  }
+  html[dir="rtl"] .brand-sub {
+    border-left: none;
+    border-right: 1px solid var(--hairline);
+    padding-left: 0;
+    padding-right: 12px;
+  }
+  html[dir="rtl"] .pb-table th, html[dir="rtl"] .pb-table td { text-align: right; }
 </style>
 </head>
 <body>
@@ -1983,7 +2112,7 @@
     <a class="brand" href="#screening" id="brandHomeLink">
       <span class="tally-dot"></span>
       <span class="brand-name">LDR Cinema Vault</span>
-      <span class="brand-sub">14 VISUAL STYLES · DIRECTOR PLAYBOOK · PIPELINE V3</span>
+      <span class="brand-sub">14 VISUAL STYLES · DIRECTOR PLAYBOOK · PIPELINE V4</span>
     </a>
     <nav class="nav-actions" aria-label="Vault Primary Navigation">
       <button class="nav-link active-room" id="navScreeningBtn" type="button" data-page="screening">01 · Screening Room</button>
@@ -1991,6 +2120,7 @@
       <button class="nav-link" id="navPipelineBtn" type="button" data-page="pipeline">03 · Cinema Pipeline</button>
       <span class="nav-divider" aria-hidden="true"></span>
       <button class="nav-link" id="openSkillModalBtn" type="button">Skill Vault</button>
+      <button class="nav-link lang-trigger" id="openLangModalBtn" type="button" aria-haspopup="dialog" title="Switch Interface Language"><span class="lang-globe" aria-hidden="true">🌐</span><span id="navLangCode">AUTO</span></button>
       <button class="nav-btn primary" id="openShowreelBtn">▶ Showreel · 113s</button>
     </nav>
   </div>
@@ -2075,11 +2205,8 @@
       </div>
       <div class="prompt-mini">
         <div class="prompt-mini-bar">
-          <span style="font-family:var(--font-mono);font-size:9.5px;letter-spacing:0.15em;color:var(--stone)">PURE STYLE PROMPT</span>
-          <div class="lang-switch">
-            <button class="lang-tab active" data-lang="en">EN</button>
-            <button class="lang-tab" data-lang="zh">中文</button>
-          </div>
+          <span id="dosPromptLabel" style="font-family:var(--font-mono);font-size:9.5px;letter-spacing:0.15em;color:var(--stone)">PURE STYLE PROMPT</span>
+          <span class="prompt-en-badge" id="dosPromptBadge">ENGLISH ONLY</span>
         </div>
         <div class="prompt-mini-body" id="dosPrompt"></div>
       </div>
@@ -2747,6 +2874,7 @@
 
 <div class="toast" id="toast">PROMPT COPIED TO CLIPBOARD</div>
 
+<script src="locales/i18n.js"></script>
 <script>
 const STYLES = [
   {
@@ -3015,26 +3143,50 @@ function formatTimecode(sec) {
   return `${mm}:${ss}:${ff}`;
 }
 
+function getLocalizedStyle(idx) {
+  const base = STYLES[idx];
+  const loc = window.LDR_I18N && window.LDR_I18N.getStyleMeta(idx);
+  return {
+    ...base,
+    title: (loc && loc.title) || base.en,
+    story: (loc && loc.story) || base.story,
+    dna: (loc && loc.dna) || base.dna,
+    route: (loc && loc.route) || base.route,
+    tags: (loc && Array.isArray(loc.tags) && loc.tags.length) ? loc.tags : base.tags
+  };
+}
+
+function I18N_T(path, vars, fallback) {
+  if (!window.LDR_I18N) return fallback || path;
+  const val = window.LDR_I18N.t(path, vars);
+  return val === path && fallback !== undefined ? fallback : val;
+}
+
 function selectReel(idx, shouldUnmute = false) {
   activeIdx = (idx + STYLES.length) % STYLES.length;
-  const s = STYLES[activeIdx];
+  const s = getLocalizedStyle(activeIdx);
 
   document.documentElement.style.setProperty("--ambient-rgb", s.tint);
-  document.getElementById("hudReel").textContent = `REEL ${s.id} / 14`;
+  document.getElementById("hudReel").textContent = I18N_T("screening.hudReelTpl", { id: s.id }, `REEL ${s.id} / 14`);
   document.getElementById("dosNum").textContent = s.id;
   document.getElementById("dosProv").innerHTML = `${s.studio}<br>${s.ref}`;
-  document.getElementById("dosTitleCn").textContent = s.cn;
-  document.getElementById("dosTitleEn").textContent = s.en;
+  document.getElementById("dosTitleCn").textContent = s.title;
+  const enSub = document.getElementById("dosTitleEn");
+  enSub.textContent = s.en;
+  enSub.style.display = s.title.trim().toLowerCase() === s.en.trim().toLowerCase() ? "none" : "";
   document.getElementById("dosStory").textContent = s.story;
   document.getElementById("dosDna").textContent = s.dna;
   document.getElementById("dosRoute").textContent = s.route;
   renderDossierPrompt();
 
   const wasMuted = shouldUnmute ? false : heroVideo.muted;
-  heroVideo.poster = `media/thumbs/style_${s.id}.jpg`;
-  heroVideo.src = `media/videos/style_${s.id}.mp4`;
-  heroVideo.muted = wasMuted;
-  heroVideo.play().catch(() => {});
+  const targetSrc = `media/videos/style_${s.id}.mp4`;
+  if (!heroVideo.getAttribute("src") || !heroVideo.getAttribute("src").endsWith(targetSrc)) {
+    heroVideo.poster = `media/thumbs/style_${s.id}.jpg`;
+    heroVideo.src = targetSrc;
+    heroVideo.muted = wasMuted;
+    heroVideo.play().catch(() => {});
+  }
   syncTransportState();
 
   // Highlight filmstrip frame
@@ -3048,16 +3200,16 @@ function selectReel(idx, shouldUnmute = false) {
 
 function renderDossierPrompt() {
   const s = STYLES[activeIdx];
-  const txt = activeLang === "en" ? s.promptEn : s.promptZh;
-  document.getElementById("dosPrompt").innerHTML = highlightSubject(txt);
+  // Pure Style Prompts always stay in English for universal AI video model compatibility
+  document.getElementById("dosPrompt").innerHTML = highlightSubject(s.promptEn);
 }
 
 function syncTransportState() {
   const paused = heroVideo.paused;
   heroViewport.classList.toggle("paused", paused);
-  playPauseBtn.textContent = paused ? "PLAY" : "PAUSE";
-  playPillText.textContent = paused ? "PLAY · SPACE" : "PAUSE · SPACE";
-  muteBtn.textContent = heroVideo.muted ? "SOUND OFF" : "SOUND ON";
+  playPauseBtn.textContent = paused ? I18N_T("screening.play", null, "PLAY") : I18N_T("screening.pause", null, "PAUSE");
+  playPillText.textContent = paused ? I18N_T("screening.playPillPlay", null, "PLAY · SPACE") : I18N_T("screening.playPillPause", null, "PAUSE · SPACE");
+  muteBtn.textContent = heroVideo.muted ? I18N_T("screening.soundOff", null, "SOUND OFF") : I18N_T("screening.soundOn", null, "SOUND ON");
   muteBtn.classList.toggle("active", !heroVideo.muted);
 }
 
@@ -3099,19 +3251,9 @@ document.querySelectorAll(".scope-btn").forEach(btn => {
   });
 });
 
-document.querySelectorAll(".lang-tab").forEach(btn => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll(".lang-tab").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    activeLang = btn.dataset.lang;
-    renderDossierPrompt();
-  });
-});
-
 document.getElementById("dosCopyBtn").addEventListener("click", () => {
   const s = STYLES[activeIdx];
-  const txt = activeLang === "en" ? s.promptEn : s.promptZh;
-  copyText(txt, `COPIED STYLE ${s.id} (${activeLang.toUpperCase()}) PROMPT`);
+  copyText(s.promptEn, I18N_T("toasts.copiedPromptTpl", { id: s.id }, `COPIED STYLE ${s.id} ENGLISH PROMPT`));
 });
 document.getElementById("dosInspectBtn").addEventListener("click", () => openStyleModal(activeIdx));
 
@@ -3174,7 +3316,7 @@ function matchesFilter(s) {
   if (!catOk) return false;
   if (!searchQuery) return true;
   const q = searchQuery.toLowerCase();
-  return `${s.id} ${s.cn} ${s.en} ${s.studio} ${s.ref} ${s.dna} ${s.story} ${s.tags.join(" ")}`.toLowerCase().includes(q);
+  return `${s.id} ${s.title} ${s.cn} ${s.en} ${s.studio} ${s.ref} ${s.dna} ${s.story} ${s.tags.join(" ")}`.toLowerCase().includes(q);
 }
 
 function buildCatalog() {
@@ -3183,24 +3325,34 @@ function buildCatalog() {
   grid.innerHTML = "";
   ledger.innerHTML = "";
 
-  STYLES.forEach((s, i) => {
+  const hoverHint = I18N_T("screening.cardHoverHint", null, "LIVE PREVIEW · CLICK TO INSPECT");
+  const btnScreenTxt = I18N_T("screening.btnScreen", null, "Screen");
+  const btnCopyTxt = I18N_T("screening.btnCopy", null, "Copy");
+  const btnInspectTxt = I18N_T("screening.btnInspect", null, "Inspect");
+  const btnPromptTxt = I18N_T("screening.btnPrompt", null, "Prompt");
+  const btnScreenArr = I18N_T("screening.btnScreenArrow", null, "Screen ↗");
+
+  STYLES.forEach((_, i) => {
+    const s = getLocalizedStyle(i);
     const visible = matchesFilter(s);
+    const showEnSub = s.title.trim().toLowerCase() !== s.en.trim().toLowerCase();
+    const stampTxt = I18N_T("screening.cardStampTpl", { id: s.id }, `REEL ${s.id} · 8S`);
 
     // Gallery Card
     const card = document.createElement("article");
     card.className = "cinema-card" + (visible ? "" : " hidden");
     card.innerHTML = `
       <div class="card-frame">
-        <img src="media/thumbs/style_${s.id}.jpg" alt="${s.id} ${s.cn}" loading="lazy">
+        <img src="media/thumbs/style_${s.id}.jpg" alt="${s.id} ${s.title}" loading="lazy">
         <video muted loop playsinline preload="none" data-src="media/videos/style_${s.id}.mp4"></video>
-        <span class="card-stamp">REEL ${s.id} · 8S</span>
-        <span class="card-hover-hint">LIVE PREVIEW · CLICK TO INSPECT</span>
+        <span class="card-stamp">${stampTxt}</span>
+        <span class="card-hover-hint">${hoverHint}</span>
       </div>
       <div class="card-content">
         <div class="card-top">
           <div>
-            <div class="card-name">${s.cn}</div>
-            <div class="card-en">${s.en}</div>
+            <div class="card-name">${s.title}</div>
+            ${showEnSub ? `<div class="card-en">${s.en}</div>` : ""}
           </div>
           <div class="card-studio">${s.studio}<br><span style="color:var(--stone)">${s.ref}</span></div>
         </div>
@@ -3208,9 +3360,9 @@ function buildCatalog() {
         <div class="card-foot">
           <div class="card-tags">${s.tags.map(t => `<span class="tag-mini">${t}</span>`).join("")}</div>
           <div class="card-btns">
-            <button class="mini-btn" data-act="screen">Screen</button>
-            <button class="mini-btn" data-act="copy">Copy</button>
-            <button class="mini-btn solid" data-act="inspect">Inspect</button>
+            <button class="mini-btn" data-act="screen">${btnScreenTxt}</button>
+            <button class="mini-btn" data-act="copy">${btnCopyTxt}</button>
+            <button class="mini-btn solid" data-act="inspect">${btnInspectTxt}</button>
           </div>
         </div>
       </div>
@@ -3233,7 +3385,7 @@ function buildCatalog() {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
     card.querySelector('[data-act="copy"]').addEventListener("click", () => {
-      copyText(s.promptEn, `COPIED STYLE ${s.id} EN PROMPT`);
+      copyText(s.promptEn, I18N_T("toasts.copiedPromptTpl", { id: s.id }, `COPIED STYLE ${s.id} ENGLISH PROMPT`));
     });
     card.querySelector('[data-act="inspect"]').addEventListener("click", () => openStyleModal(i));
     grid.appendChild(card);
@@ -3243,12 +3395,12 @@ function buildCatalog() {
     row.className = "ledger-row" + (visible ? "" : " hidden");
     row.innerHTML = `
       <div class="ledger-num">${s.id}</div>
-      <div class="ledger-title"><b>${s.cn}</b><span>${s.en}</span></div>
+      <div class="ledger-title"><b>${s.title}</b>${showEnSub ? `<span>${s.en}</span>` : ""}</div>
       <div class="ledger-meta ledger-col-hide">${s.studio}<br>${s.ref}</div>
       <div class="ledger-meta ledger-col-hide">${s.tags.join(" · ")}</div>
       <div style="display:flex;gap:6px;justify-content:flex-end">
-        <button class="mini-btn" data-act="copy">Prompt</button>
-        <button class="mini-btn solid" data-act="inspect">Screen ↗</button>
+        <button class="mini-btn" data-act="copy">${btnPromptTxt}</button>
+        <button class="mini-btn solid" data-act="inspect">${btnScreenArr}</button>
       </div>
     `;
     row.addEventListener("mouseenter", () => {
@@ -3264,7 +3416,7 @@ function buildCatalog() {
     row.addEventListener("mouseleave", () => hoverProjector.classList.remove("show"));
     row.querySelector('[data-act="copy"]').addEventListener("click", (e) => {
       e.stopPropagation();
-      copyText(s.promptEn, `COPIED STYLE ${s.id} EN PROMPT`);
+      copyText(s.promptEn, I18N_T("toasts.copiedPromptTpl", { id: s.id }, `COPIED STYLE ${s.id} ENGLISH PROMPT`));
     });
     row.querySelector('[data-act="inspect"]').addEventListener("click", (e) => {
       e.stopPropagation();
@@ -3311,9 +3463,10 @@ const modalNextBtn = document.getElementById("modalNextBtn");
 function openStyleModal(idx) {
   modalMode = "style";
   modalIdx = (idx + STYLES.length) % STYLES.length;
-  const s = STYLES[modalIdx];
+  const s = getLocalizedStyle(modalIdx);
+  const showEnSub = s.title.trim().toLowerCase() !== s.en.trim().toLowerCase();
   heroVideo.pause();
-  modalTitle.textContent = `DARKROOM INSPECTOR · REEL ${s.id} / 14 · ${s.cn}`;
+  modalTitle.textContent = I18N_T("modals.darkroomTitleTpl", { id: s.id, title: s.title }, `DARKROOM INSPECTOR · REEL ${s.id} / 14 · ${s.title}`);
   modalPrevBtn.style.display = "";
   modalNextBtn.style.display = "";
   modalBody.innerHTML = `
@@ -3322,42 +3475,34 @@ function openStyleModal(idx) {
     </div>
     <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--hairline);padding-bottom:14px">
       <div>
-        <div class="dossier-title-cn">${s.id} · ${s.cn}</div>
-        <div class="dossier-title-en">${s.en}</div>
+        <div class="dossier-title-cn">${s.id} · ${s.title}</div>
+        ${showEnSub ? `<div class="dossier-title-en">${s.en}</div>` : ""}
       </div>
       <div class="dossier-prov">${s.studio}<br>${s.ref}</div>
     </div>
     <div class="dna-list">
-      <div class="dna-item"><b>8s Story</b>${s.story}</div>
-      <div class="dna-item"><b>Visual DNA</b>${s.dna}</div>
-      <div class="dna-item"><b>AI Route</b>${s.route}</div>
+      <div class="dna-item"><b>${I18N_T("modals.label8sStory", null, "8s Story")}</b>${s.story}</div>
+      <div class="dna-item"><b>${I18N_T("modals.labelVisualDna", null, "Visual DNA")}</b>${s.dna}</div>
+      <div class="dna-item"><b>${I18N_T("modals.labelAiRoute", null, "AI Route")}</b>${s.route}</div>
     </div>
-    <div class="modal-prompts">
+    <div class="modal-prompts single-en">
       <div class="p-panel">
         <div class="p-panel-head">
-          <span>ENGLISH PURE-STYLE TEMPLATE</span>
-          <button class="mini-btn solid" id="mCopyEn">Copy EN</button>
+          <span>${I18N_T("modals.enTemplateHead", null, "ENGLISH PURE-STYLE PROMPT (UNIVERSAL FOR ALL TOP 6 VIDEO ENGINES)")}</span>
+          <button class="mini-btn solid" id="mCopyEn">${I18N_T("modals.copyEnBtn", null, "Copy English Prompt")}</button>
         </div>
         <div class="p-panel-text">${highlightSubject(s.promptEn)}</div>
       </div>
-      <div class="p-panel">
-        <div class="p-panel-head">
-          <span>中文纯画风对应模板</span>
-          <button class="mini-btn" id="mCopyZh">复制中文</button>
-        </div>
-        <div class="p-panel-text">${highlightSubject(s.promptZh)}</div>
-      </div>
     </div>
   `;
-  document.getElementById("mCopyEn").addEventListener("click", () => copyText(s.promptEn, `COPIED STYLE ${s.id} EN PROMPT`));
-  document.getElementById("mCopyZh").addEventListener("click", () => copyText(s.promptZh, `已复制画风 ${s.id} 中文模板`));
+  document.getElementById("mCopyEn").addEventListener("click", () => copyText(s.promptEn, I18N_T("toasts.copiedPromptTpl", { id: s.id }, `COPIED STYLE ${s.id} ENGLISH PROMPT`)));
   modalBackdrop.classList.add("open");
 }
 
 function openShowreelModal() {
   modalMode = "showreel";
   heroVideo.pause();
-  modalTitle.textContent = "ANTHOLOGY THEATER · COMPLETE 14-STYLE SHOWREEL (113 SECONDS · 48KHZ STEREO)";
+  modalTitle.textContent = I18N_T("modals.showreelTitle", null, "ANTHOLOGY THEATER · COMPLETE 14-STYLE SHOWREEL (113 SECONDS · 48KHZ STEREO)");
   modalPrevBtn.style.display = "none";
   modalNextBtn.style.display = "none";
   modalBody.innerHTML = `
@@ -3365,11 +3510,77 @@ function openShowreelModal() {
       <video controls autoplay playsinline src="media/LDR_14_Styles_8s_Showreel.mp4" poster="media/thumbs/style_01.jpg"></video>
     </div>
     <div style="font-size:13px;color:var(--stone);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
-      <span>14 套纯画风 × 8 秒首尾双锁实拍连播（按编号 01 → 14 顺序呈现，已做 -16 LUFS 响度统一）。</span>
+      <span>${I18N_T("modals.showreelDesc", null, "All 14 pure visual styles × 8-second dual-locked showcase reels compiled in sequence (01 → 14), loudness-matched to -16 LUFS.")}</span>
       <span style="font-family:var(--font-mono);color:var(--kodak)">GOOGLE FLOW OMNI 1.2 FLASH · 720P 24FPS</span>
     </div>
   `;
   modalBackdrop.classList.add("open");
+}
+
+function openLangModal() {
+  if (!window.LDR_I18N) return;
+  modalMode = "lang";
+  heroVideo.pause();
+  const pref = window.LDR_I18N.getPref();
+  const active = window.LDR_I18N.getActiveCode();
+  const sysCode = window.LDR_I18N.detectSystemLocale();
+  const sysInfo = window.LDR_I18N.LOCALE_MAP[sysCode] || window.LDR_I18N.LOCALE_MAP.en;
+
+  modalTitle.textContent = I18N_T("nav.langModalTitle", null, "INTERFACE LANGUAGE · PROMPTS STAY ENGLISH");
+  modalPrevBtn.style.display = "none";
+  modalNextBtn.style.display = "none";
+
+  const cardsHtml = window.LDR_I18N.SUPPORTED_LOCALES.map(loc => {
+    const isAct = pref !== "auto" && active === loc.code;
+    return `
+      <button class="lang-card ${isAct ? "active" : ""}" type="button" data-pick-lang="${loc.code}" data-search="${(loc.nativeName + " " + loc.englishName + " " + loc.code).toLowerCase()}">
+        <div class="lang-card-top">
+          <span class="lang-native">${loc.nativeName}</span>
+          <span class="lang-code">${loc.code}</span>
+        </div>
+        <div class="lang-card-top">
+          <span class="lang-en">${loc.englishName}</span>
+          ${loc.dir === "rtl" ? `<span class="lang-rtl-tag">RTL</span>` : ""}
+        </div>
+      </button>
+    `;
+  }).join("");
+
+  modalBody.innerHTML = `
+    <div class="lang-modal-head">
+      <button class="lang-auto-card ${pref === "auto" ? "active" : ""}" type="button" id="pickAutoLangBtn" style="flex:1;min-width:260px">
+        <div>
+          <div class="lang-native">🌐 ${I18N_T("nav.langAuto", null, "Follow System")}</div>
+          <div class="lang-en">${I18N_T("nav.langAutoSub", null, "Auto-detect browser language")} · ${sysInfo.nativeName} (${sysInfo.code})</div>
+        </div>
+        <span class="lang-code">AUTO</span>
+      </button>
+      <input class="lang-search" id="langSearchInput" type="search" placeholder="${I18N_T("nav.langSearchPlaceholder", null, "Search language...")}">
+    </div>
+    <div class="lang-grid" id="langGrid">${cardsHtml}</div>
+  `;
+  modalBackdrop.classList.add("open");
+
+  const langSearchInput = document.getElementById("langSearchInput");
+  langSearchInput.addEventListener("input", () => {
+    const q = langSearchInput.value.trim().toLowerCase();
+    modalBody.querySelectorAll(".lang-card").forEach(c => {
+      c.classList.toggle("hidden", !!q && !c.dataset.search.includes(q));
+    });
+  });
+
+  async function pick(code) {
+    const applied = await window.LDR_I18N.setLanguage(code, { persist: true, silent: false });
+    const info = window.LDR_I18N.LOCALE_MAP[applied] || window.LDR_I18N.LOCALE_MAP.en;
+    const label = code === "auto" ? `${I18N_T("nav.langAuto", null, "Follow System")} (${info.nativeName})` : info.nativeName;
+    closeModal();
+    showToast(I18N_T("toasts.langSwitchedTpl", { name: label }, `LANGUAGE · ${label}`));
+  }
+
+  document.getElementById("pickAutoLangBtn").addEventListener("click", () => pick("auto"));
+  modalBody.querySelectorAll("[data-pick-lang]").forEach(btn => {
+    btn.addEventListener("click", () => pick(btn.dataset.pickLang));
+  });
 }
 
 function closeModal() {
@@ -3384,26 +3595,26 @@ async function openSkillModal(defaultSkill = "styles") {
   heroVideo.pause();
   const fsTrailer = document.getElementById("fiveStarsTrailer");
   if (fsTrailer) fsTrailer.pause();
-  modalTitle.textContent = "AGENT SKILL VAULT · V4.0 MULTI-MODEL SUITE";
+  modalTitle.textContent = I18N_T("modals.skillTitle", null, "AGENT SKILL VAULT · V4.0 MULTI-MODEL SUITE");
   modalPrevBtn.style.display = "none";
   modalNextBtn.style.display = "none";
   modalBody.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
       <div class="skill-switcher" role="tablist">
-        <button class="skill-sw-btn ${defaultSkill === "styles" ? "active" : ""}" data-sk="styles" type="button">01 · Visual Styles v4.0</button>
-        <button class="skill-sw-btn ${defaultSkill === "playbook" ? "active" : ""}" data-sk="playbook" type="button">02 · Director Playbook v4.0</button>
-        <button class="skill-sw-btn ${defaultSkill === "pipeline" ? "active" : ""}" data-sk="pipeline" type="button">03 · Cinema Pipeline v4.0</button>
-        <button class="skill-sw-btn ${defaultSkill === "models" ? "active" : ""}" data-sk="models" type="button">04 · Top 6 Video Models</button>
+        <button class="skill-sw-btn ${defaultSkill === "styles" ? "active" : ""}" data-sk="styles" type="button">${I18N_T("modals.skillTabs.styles", null, "01 · Visual Styles v4.0")}</button>
+        <button class="skill-sw-btn ${defaultSkill === "playbook" ? "active" : ""}" data-sk="playbook" type="button">${I18N_T("modals.skillTabs.playbook", null, "02 · Director Playbook v4.0")}</button>
+        <button class="skill-sw-btn ${defaultSkill === "pipeline" ? "active" : ""}" data-sk="pipeline" type="button">${I18N_T("modals.skillTabs.pipeline", null, "03 · Cinema Pipeline v4.0")}</button>
+        <button class="skill-sw-btn ${defaultSkill === "models" ? "active" : ""}" data-sk="models" type="button">${I18N_T("modals.skillTabs.models", null, "04 · Top 6 Video Models")}</button>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <a class="mini-btn" id="dlActiveSkillBtn" href="skills/ldr-visual-styles/SKILL.md" download="SKILL.md">Download Active</a>
-        <button class="mini-btn solid" id="copyFullSkillBtn" type="button">Copy Full Markdown</button>
+        <a class="mini-btn" id="dlActiveSkillBtn" href="skills/ldr-visual-styles/SKILL.md" download="SKILL.md">${I18N_T("modals.downloadActive", null, "Download Active")}</a>
+        <button class="mini-btn solid" id="copyFullSkillBtn" type="button">${I18N_T("modals.copyFullMd", null, "Copy Full Markdown")}</button>
       </div>
     </div>
-    <div style="font-size:12.5px;color:var(--stone)">可直接复制到 Claude Code / Codex / Antigravity / Orca 的 <code>skills/</code> 目录即插即用。</div>
+    <div style="font-size:12.5px;color:var(--stone)">${I18N_T("modals.skillHintHtml", null, "Drop directly into your <code>skills/</code> folder for Claude Code, Codex, Antigravity, or Orca.")}</div>
     <div class="p-panel">
       <div class="p-panel-head"><span id="skillPanelLabel">SKILLS/LDR-VISUAL-STYLES/SKILL.MD</span><span>MARKDOWN</span></div>
-      <div class="p-panel-text" id="skillPreviewPre" style="max-height:56vh;overflow-y:auto">Loading skill manifest...</div>
+      <div class="p-panel-text" id="skillPreviewPre" style="max-height:56vh;overflow-y:auto">${I18N_T("modals.loadingSkill", null, "Loading skill manifest...")}</div>
     </div>
   `;
   modalBackdrop.classList.add("open");
@@ -3413,30 +3624,30 @@ async function openSkillModal(defaultSkill = "styles") {
       path: "skills/ldr-visual-styles/SKILL.md",
       dl: "ldr-visual-styles-SKILL.md",
       label: "SKILLS/LDR-VISUAL-STYLES/SKILL.MD · V4.0 14 PURE VISUAL STYLES",
-      toast: "COPIED 14-STYLE V4.0 SKILL.MD",
-      fallback: () => "---\nname: ldr-visual-styles\ndescription: 《爱、死亡和机器人》全 14 大电影级纯画风解耦库 v4.0\n---\n\n" +
-        STYLES.map(s => `### ${s.id} · ${s.cn}（${s.ref}）\n- EN: ${s.promptEn}\n- ZH: ${s.promptZh}`).join("\n\n")
+      toast: I18N_T("toasts.copiedSkill", null, "COPIED SKILL MARKDOWN"),
+      fallback: () => "---\nname: ldr-visual-styles\ndescription: 14 Pure Visual Style Formulas v4.0\n---\n\n" +
+        STYLES.map(s => `### ${s.id} · ${s.en} (${s.ref})\n- EN: ${s.promptEn}`).join("\n\n")
     },
     playbook: {
       path: "skills/ldr-director-playbook/SKILL.md",
       dl: "ldr-director-playbook-SKILL.md",
       label: "SKILLS/LDR-DIRECTOR-PLAYBOOK/SKILL.MD · V4.0 DIRECTOR PLAYBOOK",
-      toast: "COPIED DIRECTOR PLAYBOOK V4.0 SKILL.MD",
-      fallback: () => "---\nname: ldr-director-playbook\ndescription: 《爱、死亡和机器人》电影导演 × 制片人方法论 v4.0\n---\n\n请通过 HTTP 服务或 GitHub Pages 浏览完整 Markdown，或直接打开本地 skills/ldr-director-playbook/SKILL.md。"
+      toast: I18N_T("toasts.copiedSkill", null, "COPIED SKILL MARKDOWN"),
+      fallback: () => "---\nname: ldr-director-playbook\ndescription: 10-Department Director & Producer Playbook v4.0\n---\n\nOpen via HTTP or GitHub Pages to read full Markdown."
     },
     pipeline: {
       path: "skills/google-flow-cinema-pipeline/SKILL.md",
       dl: "google-flow-cinema-pipeline-SKILL.md",
       label: "SKILLS/GOOGLE-FLOW-CINEMA-PIPELINE/SKILL.MD · V4.0 MULTI-MODEL PIPELINE",
-      toast: "COPIED CINEMA PIPELINE V4.0 SKILL.MD",
-      fallback: () => "---\nname: google-flow-cinema-pipeline\ndescription: AI 短片端到端制片管线 v4.0（0 点数有声 Animatic + 故事板首帧锚定 + Top 5 视频模型 + 12/12 回归测试）\n---\n\n请通过 HTTP 服务或 GitHub Pages 浏览完整 Markdown。"
+      toast: I18N_T("toasts.copiedSkill", null, "COPIED SKILL MARKDOWN"),
+      fallback: () => "---\nname: google-flow-cinema-pipeline\ndescription: End-to-End AI Featurette Pipeline v4.0\n---\n\nOpen via HTTP or GitHub Pages to read full Markdown."
     },
     models: {
       path: "skills/ldr-visual-styles/references/top5-video-models.md",
-      dl: "top5-video-models.md",
-      label: "SKILLS/LDR-VISUAL-STYLES/REFERENCES/TOP5-VIDEO-MODELS.MD · TOP 5 VIDEO ENGINES",
-      toast: "COPIED TOP 5 VIDEO MODELS GUIDE",
-      fallback: () => "# Top 5 主流 AI 视频模型提示词与多模型混编实战手册（v4.0）\n\n请通过 HTTP 服务或 GitHub Pages 浏览完整 Markdown。"
+      dl: "top6-video-models.md",
+      label: "SKILLS/LDR-VISUAL-STYLES/REFERENCES/TOP5-VIDEO-MODELS.MD · TOP 6 VIDEO ENGINES",
+      toast: I18N_T("toasts.copiedSkill", null, "COPIED SKILL MARKDOWN"),
+      fallback: () => "# Top 6 Flagship AI Video Models Prompting Guide (v4.0)\n\nOpen via HTTP or GitHub Pages to read full Markdown."
     }
   };
 
@@ -3502,15 +3713,15 @@ function switchPageView(page, { updateHash = true, scrollTop = true } = {}) {
   if (target === "playbook") {
     heroVideo.pause();
     document.documentElement.style.setProperty("--ambient-rgb", "215, 168, 99");
-    if (edgeRailEl) edgeRailEl.textContent = "LDR CINEMA VAULT · DIRECTOR & PRODUCER PLAYBOOK · TEN DEPARTMENTS";
+    if (edgeRailEl) edgeRailEl.textContent = I18N_T("edgeRail.playbook", null, "LDR CINEMA VAULT · DIRECTOR & PRODUCER PLAYBOOK · TEN DEPARTMENTS");
   } else if (target === "pipeline") {
     heroVideo.pause();
     document.documentElement.style.setProperty("--ambient-rgb", "72, 194, 174");
-    if (edgeRailEl) edgeRailEl.textContent = "LDR CINEMA VAULT · CINEMA PIPELINE V2.0 · FIVE STARS FEATURETTE";
+    if (edgeRailEl) edgeRailEl.textContent = I18N_T("edgeRail.pipeline", null, "LDR CINEMA VAULT · CINEMA PIPELINE V4.0 · TOP 6 VIDEO MODELS");
   } else {
     const s = STYLES[activeIdx];
     if (s) document.documentElement.style.setProperty("--ambient-rgb", s.tint);
-    if (edgeRailEl) edgeRailEl.textContent = "LDR CINEMA VAULT · ARCHIVE REELS 01—14 · 35MM DIGITAL MASTER";
+    if (edgeRailEl) edgeRailEl.textContent = I18N_T("edgeRail.screening", null, "LDR CINEMA VAULT · ARCHIVE REELS 01—14 · 35MM DIGITAL MASTER");
   }
 
   if (updateHash) {
@@ -3526,8 +3737,9 @@ function jumpToReel(idStr) {
   switchPageView("screening", { updateHash: false, scrollTop: true });
   history.replaceState(null, "", `#reel-${STYLES[idx].id}`);
   selectReel(idx);
+  const loc = getLocalizedStyle(idx);
   window.scrollTo({ top: 0, behavior: "instant" });
-  showToast(`LOADED REEL ${STYLES[idx].id} · ${STYLES[idx].cn}`);
+  showToast(I18N_T("toasts.loadedReelTpl", { id: loc.id, title: loc.title }, `LOADED REEL ${loc.id} · ${loc.title}`));
 }
 
 function applyHashRoute() {
@@ -3595,7 +3807,7 @@ document.querySelectorAll("[data-pipe-img]").forEach(card => {
   });
 });
 document.querySelectorAll("[data-copy]").forEach(btn => {
-  btn.addEventListener("click", () => copyText(btn.dataset.copy, "CAMERA ANCHOR COPIED"));
+  btn.addEventListener("click", () => copyText(btn.dataset.copy, I18N_T("toasts.copiedCamera", null, "CAMERA ANCHOR COPIED")));
 });
 window.addEventListener("hashchange", applyHashRoute);
 
@@ -3628,11 +3840,17 @@ const PB_CHECKS = [
 ];
 const PB_STORE_KEY = "ldr_vault_greenlight_checks_v1";
 
+let pbResetWired = false;
 function buildPlaybookChecklist() {
   const container = document.getElementById("pbChecklist");
   const progressText = document.getElementById("pbCheckProgress");
   const progressFill = document.getElementById("pbProgressFill");
   const heroStat = document.getElementById("pbHeroCheckStat");
+  const pack = window.LDR_I18N && window.LDR_I18N.getPack();
+  const activeChecks = (pack && pack.playbook && pack.playbook.s8 && Array.isArray(pack.playbook.s8.checks))
+    ? pack.playbook.s8.checks
+    : PB_CHECKS;
+
   let saved = [];
   try { saved = JSON.parse(localStorage.getItem(PB_STORE_KEY) || "[]"); } catch {}
 
@@ -3640,14 +3858,14 @@ function buildPlaybookChecklist() {
     const boxes = [...container.querySelectorAll("input[type=checkbox]")];
     const doneIndices = boxes.map((b, i) => b.checked ? i : -1).filter(i => i >= 0);
     const count = doneIndices.length;
-    progressText.textContent = `COMPLETED ${count} / ${PB_CHECKS.length}`;
-    heroStat.textContent = `${count}/${PB_CHECKS.length}`;
-    progressFill.style.width = `${(count / PB_CHECKS.length) * 100}%`;
+    progressText.textContent = I18N_T("playbook.s8.completedTpl", { done: count, total: activeChecks.length }, `COMPLETED ${count} / ${activeChecks.length}`);
+    heroStat.textContent = `${count}/${activeChecks.length}`;
+    progressFill.style.width = `${(count / activeChecks.length) * 100}%`;
     try { localStorage.setItem(PB_STORE_KEY, JSON.stringify(doneIndices)); } catch {}
   }
 
   container.innerHTML = "";
-  PB_CHECKS.forEach((txt, i) => {
+  activeChecks.forEach((txt, i) => {
     const label = document.createElement("label");
     label.className = "pb-check-item";
     const checked = saved.includes(i);
@@ -3661,17 +3879,21 @@ function buildPlaybookChecklist() {
   });
   syncProgress();
 
-  document.getElementById("pbResetChecksBtn").addEventListener("click", () => {
-    container.querySelectorAll("input[type=checkbox]").forEach(b => {
-      b.checked = false;
-      b.closest(".pb-check-item").classList.remove("done");
+  if (!pbResetWired) {
+    pbResetWired = true;
+    document.getElementById("pbResetChecksBtn").addEventListener("click", () => {
+      container.querySelectorAll("input[type=checkbox]").forEach(b => {
+        b.checked = false;
+        b.closest(".pb-check-item").classList.remove("done");
+      });
+      syncProgress();
+      showToast(I18N_T("toasts.checklistReset", null, "GREENLIGHT CHECKLIST RESET"));
     });
-    syncProgress();
-    showToast("GREENLIGHT CHECKLIST RESET");
-  });
+  }
 }
 
 document.getElementById("openSkillModalBtn").addEventListener("click", () => openSkillModal(activePageView === "playbook" ? "playbook" : (activePageView === "pipeline" ? "pipeline" : "styles")));
+document.getElementById("openLangModalBtn").addEventListener("click", openLangModal);
 document.getElementById("openShowreelBtn").addEventListener("click", openShowreelModal);
 document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
 modalPrevBtn.addEventListener("click", () => openStyleModal(modalIdx - 1));
@@ -3680,8 +3902,12 @@ modalBackdrop.addEventListener("click", (e) => { if (e.target === modalBackdrop)
 
 // Keyboard Cinema Shortcuts
 document.addEventListener("keydown", (e) => {
-  if (document.activeElement === searchInput) {
-    if (e.key === "Escape") searchInput.blur();
+  const activeTag = document.activeElement && document.activeElement.tagName;
+  if (activeTag === "INPUT" || activeTag === "TEXTAREA") {
+    if (e.key === "Escape") {
+      document.activeElement.blur();
+      if (modalBackdrop.classList.contains("open")) closeModal();
+    }
     return;
   }
   if (e.key === "Escape" && modalBackdrop.classList.contains("open")) {
@@ -3693,7 +3919,7 @@ document.addEventListener("keydown", (e) => {
     if (e.key === "ArrowRight") openStyleModal(modalIdx + 1);
     return;
   }
-  if (modalMode === "showreel" || modalMode === "skill") return;
+  if (modalMode === "showreel" || modalMode === "skill" || modalMode === "lang") return;
   if (activePageView !== "screening") return;
 
   if (e.key === "/") {
@@ -3707,16 +3933,27 @@ document.addEventListener("keydown", (e) => {
   else if (e.key.toLowerCase() === "m") toggleMute();
   else if (e.key.toLowerCase() === "c") {
     const s = STYLES[activeIdx];
-    copyText(activeLang === "en" ? s.promptEn : s.promptZh, `COPIED STYLE ${s.id} PROMPT`);
+    copyText(s.promptEn, I18N_T("toasts.copiedPromptTpl", { id: s.id }, `COPIED STYLE ${s.id} ENGLISH PROMPT`));
   }
 });
 
-// Initialize
+// Initialize (default follows OS/browser system language via LDR_I18N)
 buildFilmstrip();
 buildCatalog();
 buildPlaybookChecklist();
 selectReel(0);
 applyHashRoute();
+
+if (window.LDR_I18N) {
+  window.LDR_I18N.onChange(() => {
+    selectReel(activeIdx);
+    buildCatalog();
+    buildPlaybookChecklist();
+    syncTransportState();
+    switchPageView(activePageView, { updateHash: false, scrollTop: false });
+  });
+  window.LDR_I18N.setLanguage(window.LDR_I18N.getInitialPref(), { persist: false, silent: true });
+}
 </script>
 </body>
 </html>

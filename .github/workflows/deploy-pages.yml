@@ -29,6 +29,11 @@ jobs:
       - name: Verify vault assets and skills
         run: |
           test -f index.html
+          test -f locales/i18n.js
+          for lang in zh-CN zh-TW en ja ko es fr de pt it ru uk pl nl tr ar fa hi id th vi bn; do
+            test -f "locales/${lang}.json" || { echo "Missing locales/${lang}.json"; exit 1; }
+            test -f "locales/${lang}.js" || { echo "Missing locales/${lang}.js"; exit 1; }
+          done
           test -f skills/ldr-visual-styles/SKILL.md
           test -f skills/ldr-visual-styles/references/top5-video-models.md
           test -f skills/ldr-director-playbook/SKILL.md
@@ -40,7 +45,7 @@ jobs:
             test -f "media/videos/style_${i}.mp4" || { echo "Missing style_${i}.mp4"; exit 1; }
             test -f "media/thumbs/style_${i}.jpg" || { echo "Missing style_${i}.jpg"; exit 1; }
           done
-          echo "All 14 styles, videos, thumbnails, Top 5 video model manual, and pipeline v4.0 skills verified."
+          echo "All 14 styles, videos, thumbnails, global locales, Top 6 video model manual, and pipeline v4.0 skills verified."
 
       - name: Stage static site artifact
         run: |
@@ -48,7 +53,7 @@ jobs:
           mkdir -p _site
           cp index.html README.md LICENSE _site/
           touch _site/.nojekyll
-          cp -R skills media _site/
+          cp -R skills media locales _site/
           du -sh _site
 
       - name: Configure GitHub Pages

@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "code": "es",
+    "nativeName": "Español",
+    "englishName": "Spanish",
+    "dir": "ltr",
+    "htmlTitle": "LDR Cinema Vault — 14 estilos cinematográficos de archivo y pipeline multimodelo v4.0"
+  },
+  "nav": {
+    "brandSub": "14 ESTILOS VISUALES · MANUAL DE DIRECCIÓN · PIPELINE V4",
+    "screening": "01 · Sala de proyección",
+    "playbook": "02 · Manual de dirección",
+    "pipeline": "03 · Pipeline de cine",
+    "skillVault": "Bóveda de Skills",
+    "showreel": "▶ Showreel · 113s",
+    "langAuto": "Según el sistema",
+    "langAutoSub": "Detectar idioma del navegador",
+    "langSearchPlaceholder": "Buscar idioma...",
+    "langModalTitle": "IDIOMA DE INTERFAZ · LOS PROMPTS SE MANTIENEN EN INGLÉS",
+    "langBtnAutoPrefix": "AUTO"
+  },
+  "edgeRail": {
+    "screening": "LDR CINEMA VAULT · BOBINAS DE ARCHIVO 01—14 · MÁSTER DIGITAL 35MM",
+    "playbook": "LDR CINEMA VAULT · MANUAL DE DIRECCIÓN Y PRODUCCIÓN · DIEZ DEPARTAMENTOS",
+    "pipeline": "LDR CINEMA VAULT · PIPELINE DE CINE V4.0 · TOP 6 MODELOS DE VIDEO"
+  },
+  "screening": {
+    "eyebrow": "ARCHIVO DE ANTOLOGÍA CURADO · VOL. I–IV · FÓRMULAS INDEPENDIENTES DE ESCENA",
+    "h1Html": "Catorce formas de <em>ver</em> un cortometraje.",
+    "subtitle": "14 fórmulas de estilo visual puro cinematográfico inspiradas en Love, Death & Robots — oficio artístico completamente desacoplado de la escena, 14 bobinas de 8 segundos con doble bloqueo y foley nativo a 48kHz, y un manual integral de dirección y producción multimodelo.",
+    "statStyles": "Estilos puros",
+    "statReels": "Bobinas 8s doble bloqueo",
+    "statFoley": "Foley nativo",
+    "hudReelTpl": "BOBINA {id} / 14",
+    "hudTech": "OMNI 1.2 FLASH · DOBLE BLOQUEO · 24FPS",
+    "scope169": "16:9",
+    "scope239": "2.39:1 SCOPE",
+    "prev": "← ANT",
+    "play": "REPRODUCIR",
+    "pause": "PAUSA",
+    "next": "SIG →",
+    "playPillPlay": "REPRODUCIR · ESPACIO",
+    "playPillPause": "PAUSA · ESPACIO",
+    "soundOff": "SONIDO OFF",
+    "soundOn": "SONIDO ON",
+    "specEngineK": "MOTOR DE CAPTURA",
+    "specEngineV": "OMNI 1.2 FLASH",
+    "specContK": "CONTINUIDAD",
+    "specContV": "DOBLE BLOQUEO INICIO+FIN",
+    "specSoundK": "ESTUDIO SONORO",
+    "specSoundV": "FOLEY NATIVO 48KHZ",
+    "specShortK": "ATAJOS",
+    "microStoryLabel": "Microrrelato de demostración de 8 segundos",
+    "visualDnaLabel": "ADN visual",
+    "pipelineLabel": "Pipeline",
+    "promptLabel": "PROMPT DE ESTILO PURO",
+    "promptEnBadge": "SOLO INGLÉS",
+    "copyPromptBtn": "Copiar prompt · [C]",
+    "darkroomBtn": "Cuarto oscuro ↗",
+    "catalogEyebrow": "ÍNDICE COMPLETO · PASA EL CURSOR POR CUALQUIER BOBINA PARA REPRODUCCIÓN EN VIVO",
+    "catalogH2Html": "La <em>hoja de contactos</em> de archivo",
+    "searchPlaceholder": "Buscar estilo / estudio... [/]",
+    "filterAll": "Las 14 bobinas",
+    "filterBase": "Núcleo 01–06",
+    "filterAdv": "Archivo NAS 07–14",
+    "filter2d": "2D / 2.5D Pictórico",
+    "filter3d": "3D / Arcilla / Miniatura",
+    "viewGallery": "Galería",
+    "viewLedger": "Catálogo de lomos",
+    "cardStampTpl": "BOBINA {id} · 8S",
+    "cardHoverHint": "VISTA EN VIVO · CLIC PARA INSPECCIONAR",
+    "btnScreen": "Proyectar",
+    "btnCopy": "Copiar",
+    "btnInspect": "Inspeccionar",
+    "btnPrompt": "Prompt",
+    "btnScreenArrow": "Proyectar ↗"
+  },
+  "styles": [
+    {
+      "id": "01",
+      "title": "CGI 3D oscuro ultrarrealista",
+      "story": "Dentro de una campana de buceo abisal presurizada, un rescatista empapado en sudor barre la escotilla con su linterna mientras una colosal pupila bioluminiscente de leviatán se abre lentamente en el abismo exterior.",
+      "dna": "Piel con dispersión subsuperficial y tejidos de microfibra húmedos + 70% de pintura con oscuridad + una única luz clave práctica cálida + dispersión anamórfica de 35mm y grano fílmico",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3 · MAGI-2",
+      "tags": ["Pintar con oscuridad", "Luz práctica única", "Anamórfico 35mm"]
+    },
+    {
+      "id": "02",
+      "title": "2.5D impresionista pintado a mano",
+      "story": "En una noche ciberpunk de neón azotada por la lluvia, un joven mensajero con impermeable amarillo brillante corre por azoteas resbaladizas y salta sobre un abismo de neón hacia un letrero cian resplandeciente.",
+      "dna": "Perspectiva espacial 3D revestida de pinceladas 2D visibles y crudas de óleo/gouache + contraste neón explosivo magenta/cian/ámbar + cámara en mano inquieta en plano holandés",
+      "route": "Anclaje de primer fotograma (anti-deriva 3D) · Google Flow Omni 1.2 Flash · Seedance 2.6",
+      "tags": ["2.5D pictórico", "Contraste ciberpunk", "Holandés en mano"]
+    },
+    {
+      "id": "03",
+      "title": "Novela gráfica 2D geométrica minimalista",
+      "story": "Bajo un imponente arco blanco en un salar espejo gris pálido sin fin, una figura geométrica estilizada toca suavemente un cubo azul Zima flotante, enviando una sola onda azul nítida sobre el agua.",
+      "dna": "Contornos en tinta negra gruesa y afilada + proporciones angulares alargadas + planos serenos de papel mate liso + un único color focal de acento",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · Seedance 2.6 · MAGI-2 (bloqueo 2D sólido)",
+      "tags": ["2D minimalista", "Simetría arquitectónica", "Acento cromático único"]
+    },
+    {
+      "id": "04",
+      "title": "Línea clara psicodélica estilo Moebius",
+      "story": "Sobre dunas púrpuras cristalinas bajo lunas gemelas, un astronauta con traje retro naranja y blanco se detiene y alza la vista mientras la arena arrastrada por el viento se transforma en cintas luminosas de aurora en espiral hacia el cielo.",
+      "dna": "Delicadas líneas finas de tinta negra de línea clara europea + degradados cel pastel de amarillo azufre, lavanda y coral + asombro poético de ciencia ficción",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · Seedance 2.6 · Vidu Q4",
+      "tags": ["Línea clara", "Degradados pastel", "Ciencia ficción poética"]
+    },
+    {
+      "id": "05",
+      "title": "Diorama en miniatura Tilt-Shift",
+      "story": "Sobre un viaducto alpino de piedra cubierto de nieve, un tren de vapor cálidamente iluminado avanza antes de que un colosal tentáculo mecánico surja del valle y arranque un vagón como un juguete de plástico.",
+      "dna": "Plano picado fijo con teleobjetivo de 135mm + bokeh tilt-shift extremadamente somero + figuras diminutas a escala de hormiga (2%) + cadencia ágil de stop-motion en miniatura",
+      "route": "Doble fotograma con cámara fija · Google Flow Omni 1.2 Flash · Kling 4.5",
+      "tags": ["Tilt-Shift 135mm", "Diorama escala HO", "Absurdo impasible"]
+    },
+    {
+      "id": "06",
+      "title": "3D PBR satírico estilizado",
+      "story": "Dentro de una tienda de té boba posapocalíptica invadida por enredaderas, dos robots arqueólogos de pintura retro agitan un vaso fosilizado de té de burbujas y lo escanean con haces holográficos.",
+      "dna": "3D PBR estilizado y nítido + metal pintado mate con sutiles roces en los bordes + iluminación práctica dictada por la escena + ritmo cómico impasible",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · MiniMax H3 · RTX 5080 Wan 2.2",
+      "tags": ["PBR estilizado", "Acabado retro", "Comedia impasible"]
+    },
+    {
+      "id": "07",
+      "title": "2.5D de óleo impasto atmosférico",
+      "story": "En un antiguo muelle de madera envuelto en niebla verde esmeralda, un detective anguloso levanta lentamente un farol de aceite ámbar cálido mientras la proa silenciosa de un barco fantasma emerge de la bruma negra.",
+      "dna": "Formas 3D estilizadas y angulosas envueltas en gruesas pinceladas visibles de óleo con espátula + paleta clave baja esmeralda profunda + una sola luz de contra ámbar cálido",
+      "route": "Anclaje de primer fotograma (preserva pincelada) · Google Flow Omni 1.2 Flash · Seedance 2.6",
+      "tags": ["Óleo impasto", "Clave baja esmeralda", "Contraluz único"]
+    },
+    {
+      "id": "08",
+      "title": "Stop-motion artesanal oscuro en arcilla",
+      "story": "En una cocina abuhardillada a la luz de la luna iluminada por velas parpadeantes, una diminuta criatura de arcilla y fieltro cubierta de sutiles huellas dactilares levanta la tapa de una olla plateada y revela seis pares de ojos pálidos brillantes.",
+      "dna": "Huellas dactilares en plastilina esculpida a mano, fieltro de lana miniatura mate y silicona húmeda brillante + choque de vela cálida contra azul medianoche frío + stop-motion macro a 12fps",
+      "route": "Anclaje de primer fotograma · Google Flow · Kling 4.5 · RTX 5080 Wan 2.2",
+      "tags": ["Huellas en arcilla", "Luz cálida vs. fría", "Stop-motion 12fps"]
+    },
+    {
+      "id": "09",
+      "title": "Cómic 2D crudo de tinta gruesa años 80",
+      "story": "En un bar de mala muerte de los años 80 lleno de humo, un luchador con cicatrices echa un pulso contra un pesado brazo biónico oxidado, estrellándolo contra la mesa de hierro entre una lluvia de chispas y vapor.",
+      "dna": "Contornos pesados de tinta negra de grosor variable + sombras dentadas con achurado cruzado en tinta negra + grano de celuloide ochentero en verde oliva desaturado y óxido ámbar",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · Wan 3.0 · Vidu Q4",
+      "tags": ["Tinta gruesa", "Sombras achuradas", "Grano cel 80s"]
+    },
+    {
+      "id": "10",
+      "title": "CGI realista bioluminiscente oscuro",
+      "story": "Flotando ingrávido en una caverna abisal completamente negra, un buzo solitario observa a un leviatán translúcido que pulsa con bioluminiscencia cian eléctrica deslizarse en silencio frente a él.",
+      "dna": "Dispersión subsuperficial fotorrealista sobre superficies orgánicas húmedas y translúcidas + neblina volumétrica en capas + iluminación bioluminiscente pura cian/índigo y micropartículas a la deriva",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3",
+      "tags": ["SSS translúcido", "Bioluminiscencia", "Abismo volumétrico"]
+    },
+    {
+      "id": "11",
+      "title": "3D PBR de marioneta artesanal británica",
+      "story": "Dentro de un taller británico en un ático bajo la lluvia, un relojero larguirucho de aspecto de marioneta gira la llave final de un cuervo mecánico de acero cepillado que despliega sus alas de golpe y esparce los planos.",
+      "dna": "Proporciones caricaturescas de marioneta larguirucha y rasgos esculpidos + contraste PBR táctil de tweed de lana áspero, madera envejecida y acero cepillado + luz diurna nublada suave",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · MiniMax H3 Max",
+      "tags": ["Proporciones marioneta", "Tweed y acero cepillado", "Luz nublada"]
+    },
+    {
+      "id": "12",
+      "title": "3D impresionista barroco ornamentado",
+      "story": "Bajo una luz solar moteada, una bailarina con una reluciente máscara de oro martillado y pedrería de rubí fija la mirada en el objetivo antes de girar violentamente, lanzando gotas de agua sobre un bosque bokeh de óleo pictórico.",
+      "dna": "Primer plano microdetallado e hipertáctil (piel mojada, oro antiguo martillado, destellos de joyas) chocando contra un bokeh suelto y crudo de pincelada al óleo impresionista + enfoque inquieto en mano",
+      "route": "Anclaje de primer fotograma · MiniMax H3 Max · Kling 4.5 Motion Control · MAGI-2",
+      "tags": ["Oro microdetallado", "Fondo bokeh al óleo", "Cambio de foco en mano"]
+    },
+    {
+      "id": "13",
+      "title": "Silueta 2D de neón de alto contraste",
+      "story": "Sobre un puente de autopista colapsado en una noche tormentosa color carbón, un motorista en silueta negra afilada lanza una motocicleta con llamas cian sobre el abismo mientras detrás estalla un humo carmesí de pincel seco.",
+      "dna": "Geometría angular estilizada + siluetas de espacio negativo en negro sólido + base azul petróleo tinta rasgada por cian eléctrico y gouache 2D carmesí ardiente a pincel seco",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · Seedance 2.6 · Wan 3.0",
+      "tags": ["Siluetas negras", "Neón cian/carmesí", "2D pincel seco"]
+    },
+    {
+      "id": "14",
+      "title": "3D satírico caricaturesco de vinilo",
+      "story": "En una cocina retro pastel bañada por el sol, un oficinista inexpresivo de extremidades larguiruchas levanta una taza vacía justo cuando una elegante cafetera inteligente despliega tres brazos robóticos y dispara expreso contra el techo.",
+      "dna": "Proporciones extremas caricaturescas de juguete de diseñador (extremidades flacas, cabeza sobredimensionada, rostro inexpresivo de párpados caídos) + 3D de vinilo satinado liso y plástico mate + luz diurna pastel retro",
+      "route": "Anclaje de primer fotograma · Google Flow Omni 1.2 Flash · RTX 5080 LTX-2.5",
+      "tags": ["Proporciones vinilo", "3D vinilo satinado", "Sátira pastel"]
+    }
+  ],
+  "playbook": {
+    "eyebrow": "BIBLIA DE PRODUCCIÓN · DIEZ DEPARTAMENTOS · PROTOCOLO DE LUZ VERDE V4.0",
+    "h1Html": "El manual de dirección y <em>producción.</em>",
+    "subtitle": "Metodología de dirección y producción ejecutiva de cine con IA en 10 departamentos, calibrada frente a 6 episodios originales en 1080p de Love, Death & Robots y verificada en una producción dinámica completa de 8 minutos — desde ejes de motivación y animatics con voz de 0 créditos hasta el enrutamiento multimodelo Top 6.",
+    "statDepts": "Departamentos",
+    "statGates": "Puertas de luz verde",
+    "statReady": "Claqueta lista",
+    "tabs": [
+      "LOS 10",
+      "01 Historia y ritmo",
+      "02 Elenco y arte",
+      "03 Cámara y luz",
+      "04 Montaje y cortes",
+      "05 Sonido y música",
+      "06 Actuación y pulso",
+      "07 Presupuesto y puertas",
+      "08 Revisión de claqueta"
+    ],
+    "openSkillBtn": "Manual SKILL.md",
+    "s1": {
+      "h2Html": "Estructura de historia y guion <small>Eje de motivación y ritmo</small>",
+      "dept": "DESARROLLO · GUIONISMO",
+      "calloutHtml": "<strong>Primera ley del cortometraje (v4.0):</strong> Un gran corto no es un largometraje encogido — es <code>1 regla de alto concepto (¿Y si...?)</code> × <code>1 eje de motivación antagónica innegable</code> × <code>1 giro cognitivo final</code>. Mantén una exposición clara (55–80 palabras/min en sátira/ciencia ficción) para que el espectador entienda el 100% en el primer visionado.",
+      "beatLabel": "LÍNEA DE TIEMPO COMPRIMIDA · BARRA DE GOLPES SEGUNDO A SEGUNDO (CORTO IA 3–8 MIN)",
+      "beats": [
+        { "b": "0–10%", "span": "Gancho inmediato" },
+        { "b": "10–35%", "span": "Regla visual" },
+        { "b": "35–75%", "span": "Giros crecientes (45–90s)" },
+        { "b": "75–92%", "span": "Clímax moral / sensorial" },
+        { "b": "92–100%", "span": "Giro y regusto final" }
+      ],
+      "cards": [
+        { "title": "Colapso cognitivo", "desc": "Deja que el público confíe en la realidad percibida por el protagonista durante el 85% del filme y destroza la ilusión en el desenlace (Más allá de la grieta de Aquila, El enjambre)." },
+        { "title": "Bucle de Möbius", "desc": "Persecución y contrapersecución se entrelazan en un ciclo fatalista perfecto donde cazador y presa intercambian papeles (La testigo)." },
+        { "title": "Dilema moral claustrofóbico", "desc": "Contenedor sellado + amenaza exterior letal + votación de traición extraen la máxima tensión humana de un solo decorado reducido (Mal viaje)." },
+        { "title": "Sátira impasible con ojo de dios", "desc": "Encuadra la soberbia humana y el apocalipsis desde una perspectiva diminuta, distante o burocrática para lograr humor negro afiladísimo (La noche de los minimuertos, ACS)." },
+        { "title": "Fábula poética existencial", "desc": "Reduce el combate contra villanos en favor de un viaje evolutivo que cuestiona la identidad y la verdad (Zima Blue, El propio pulso de la máquina)." },
+        { "title": "Sensorial sin diálogo / Retazo bélico", "desc": "Impulsa el deseo puro solo con coreografía y sonido (Jíbaro), o lanza al público a una batalla feroz que sugiere un universo entero (Equipo mortal)." }
+      ]
+    },
+    "s2": {
+      "h2Html": "Anclas visuales de personaje × Dirección de arte y guion de color <small>Bloqueo de paleta</small>",
+      "dept": "DIRECCIÓN DE ARTE · DISEÑO DE PERSONAJES",
+      "cards": [
+        {
+          "title": "Silueta en 3 segundos y bloqueo de identidad IA",
+          "itemsHtml": [
+            "<strong>Prueba de silueta negra:</strong> Elimina toda textura hasta dejar solo una silueta negra — cada protagonista debe ser reconocible al instante por proporción, forma de cabeza y objeto icónico.",
+            "<strong>Fórmula de contraste:</strong> Enfrenta la carcasa visual contra la personalidad o situación (granjero curtido × mecha mata-ratas; robot tierno × gato naranja sarcástico).",
+            "<strong>Bloquea 3–4 anclas + paleta hex:</strong> Fija colores hex de vestuario, 1 objeto héroe, 1 detalle local y 1 microgesto distintivo en una hoja de vistas sobre fondo blanco antes de rodar."
+          ]
+        },
+        {
+          "title": "La forma sigue al tema + Guion de color 70/20/10",
+          "itemsHtml": [
+            "<strong>El estilo es narrativa:</strong> Empareja la técnica con el tema (sátira consumista → 3D vinilo; pavor ante lo desconocido → óleo impasto oscuro; codicia hueca → oro hiperreal sobre bokeh pictórico).",
+            "<strong>Ley de paleta 70 / 20 / 10:</strong> 70% base emocional principal + 20% puente ambiental + 10% acento narrativo de alta saturación reservado estrictamente para crisis, personaje o revelación.",
+            "<strong>Oficio puro desacoplado:</strong> Toma cualquiera de las 14 fórmulas puras de ADN visual de <code>ldr-visual-styles</code> v4.0 sin importar utilería ni escenarios de episodios originales."
+          ]
+        }
+      ]
+    },
+    "s3": {
+      "h2Html": "Cinco escuelas de cinematografía × Pintar con oscuridad <small>Cámara e iluminación</small>",
+      "dept": "DIRECCIÓN DE FOTOGRAFÍA · ELÉCTRICOS",
+      "th": ["Escuela de cámara / Bobina", "Movimiento clave de puesta en escena", "Función emocional y narrativa", "Ancla de cámara IA (Clic para copiar)"],
+      "rows": [
+        { "title": "1. Caos visceral en mano", "action": "Barridos rápidos, acercamientos erráticos, plano holandés, seguimiento de parkour pegado, respiración de foco", "mood": "Detona ansiedad, claustrofobia, pánico y sobrecarga sensorial" },
+        { "title": "2. Puesta en escena espacial quirúrgica", "action": "Dolly-in lento y controlado, estricto eje de 180°, marcas exactas de actor, primeros planos opresivos", "mood": "Fija la geografía interior para intensificar el ajedrez psicológico y un pavor ineludible" },
+        { "title": "3. Simetría zen geométrica", "action": "Simetría centrada, líneas arquitectónicas limpias, paneo lateral lento, ritmo desacelerado", "mood": "Destino, soledad, reflexión existencial y escala monumental serena" },
+        { "title": "4. Ojo de dios Tilt-Shift", "action": "Picado cenital bloqueado, bokeh macro extremo, alejamiento infinito final hacia el cosmos", "mood": "Humor negro absurdo que se burla de la insignificancia humana desde las alturas" },
+        { "title": "5. Espectáculo de acción cinética", "action": "Seguimiento ceñido sobre el hombro, contrapicado de escala colosal, cortes de impacto con rampas de velocidad", "mood": "Fuerza cinética visceral contundente y presión de escala monstruosa" }
+      ],
+      "cards": [
+        {
+          "title": "Pintar con oscuridad",
+          "itemsHtml": [
+            "<strong>Protege el 60% de sombra:</strong> Esculpe la luz estrictamente sobre el foco narrativo (ojos, manos, objetos clave); prohíbe la iluminación plana de plató.",
+            "<strong>Fuentes prácticas motivadas:</strong> Cada haz debe proceder de una fuente en cuadro (farol, monitor, faros, bioluminiscencia, rendija lunar).",
+            "<strong>Choque cálido/frío + separación de contra:</strong> Enfrenta luces prácticas cálidas a sombras frías y recorta las siluetas con una luz de borde nítida."
+          ]
+        },
+        {
+          "title": "6 soluciones para eliminar el «plástico IA / CG»",
+          "itemsHtml": [
+            "Inyecta óptica física: <strong>destellos anamórficos</strong>, sutil aberración cromática en bordes, respiración de foco, polvo/neblina atmosférica y desenfoque de movimiento natural a 180°.",
+            "Unifica cada corte en una sola película aplicando un sutil <strong>grano fílmico unificado de 35mm o textura de papel mate</strong> sobre el máster final."
+          ]
+        }
+      ]
+    },
+    "s4": {
+      "h2Html": "Ritmo de montaje y 3 técnicas de cine para eliminar el efecto «presentación IA» <small>Montaje y ritmo</small>",
+      "dept": "POSPRODUCCIÓN · MONTAJE",
+      "cards": [
+        { "title": "Puentes sonoros J-Cut / L-Cut", "descHtml": "Adelanta el ambiente, pasos o diálogo del siguiente plano entre <strong>8 y 24 fotogramas</strong> antes del corte de imagen (J-Cut), o extiende la voz saliente sobre la reacción de quien escucha (L-Cut) — borrando al instante las costuras entre clips IA." },
+        { "title": "Rescate con plano inserto de 1 segundo", "descHtml": "Siempre que dos planos IA muestren un ligero salto de pose, intercala un <strong>inserto cerrado de 1–1,5s</strong> (puño apretado, indicador parpadeante, microtic ocular); el cerebro del espectador sutura la continuidad sin esfuerzo." },
+        { "title": "Onda respiratoria de duración variable", "descHtml": "¡Nunca fijes todos los cortes a 8s o 12s! Construye una <strong>capa base de diálogo de 2–5s</strong> (50–70% de planos), cortes rápidos de crisis de 0,8–2s y <strong>silencios impasibles deliberados de 10–24 fotogramas</strong> justo antes del remate o impacto." }
+      ]
+    },
+    "s5": {
+      "h2Html": "Diseño sonoro, foley y música contenida (50% del cine) <small>Mezcla en cuatro capas</small>",
+      "dept": "DISEÑO SONORO · COMPOSICIÓN",
+      "tracks": [
+        { "name": "Ambiente continuo de espacio", "desc": "Lluvia, crujido del casco de madera, zumbido grave de climatización, retumbo abisal — define la escala y el aire de la sala.", "ruleHtml": "<strong>Ley de hierro:</strong> Debe fluir de forma continua a través de los cortes; nunca caer ni reiniciarse en las uniones de plano." },
+        { "name": "Foley cercano hipertáctil", "desc": "Roce de tela, rasguños metálicos, pasos sobre grava, respiraciones, zumbidos de servo — da peso físico a los píxeles.", "ruleHtml": "<strong>Ley de hierro:</strong> Cuanto más estilizada sea la imagen, más físicamente terrenal debe ser el foley." },
+        { "name": "Sonido psicológico subjetivo", "desc": "Tinnitus agudo, latidos graves, filtro subacuático apagado, <strong>corte súbito total de pistas</strong>.", "ruleHtml": "<strong>Arma secreta:</strong> El sonido subjetivo estilo Jíbaro golpea los nervios primarios más rápido que cualquier diálogo." },
+        { "name": "Música contenida + 30–45% de silencio", "desc": "Ventanas explícitas <code>no_score</code> que dejan 30–45% del metraje en silencio absoluto de muestra cero + atenuación STFT de claridad vocal 1.8–4.5kHz.", "ruleHtml": "<strong>Ley de hierro:</strong> Prohíbe música de fondo generada por IA dentro de los clips de video; aprueba siempre primero una mezcla sin música (No-Score)." }
+      ]
+    },
+    "s6": {
+      "h2Html": "Dirección actoral y presupuesto de acción por plano <small>Actuación y cadencia</small>",
+      "dept": "DIRECCIÓN · ANIMACIÓN",
+      "cards": [
+        { "title": "Las microexpresiones vencen a los gritos", "descHtml": "Mirada esquiva, cadencia de parpadeo, aliento contenido, hombros rígidos — la microactuación contenida se renderiza con alta fidelidad y peso cinematográfico, mientras los rostros gritando rompen la geometría con facilidad." },
+        { "title": "Pausas y cadencia escalonada para comedia", "descHtml": "Usa una <strong>pausa impasible de 0,5s (Comedic Beat)</strong> y cadencia de animación escalonada (<code>12fps stepped</code> / <code>stop-motion</code>) para duplicar la pegada cómica satírica." },
+        { "title": "1 acción principal + 1 microgiro", "descHtml": "Asigna a cada plano IA de 5–10s como máximo <strong>1 acción física clara + 1 giro de mirada o expresión</strong>. Nunca embutas 3 grandes acciones en un solo clip — resuelve escenas complejas con montaje inteligente." }
+      ]
+    },
+    "s7": {
+      "h2Html": "Producción ejecutiva: enrutamiento multimodelo Top 6 S/A/B y 4 puertas de luz verde <small>Pipeline v4.0</small>",
+      "dept": "PRODUCCIÓN · ENRUTAMIENTO DE PIPELINE",
+      "th": ["Nivel de plano", "Cuota", "Tipos de plano", "Enrutamiento óptimo entre los Top 6 motores de video IA"],
+      "rows": [
+        { "tier": "Nivel S · Héroe", "share": "15–20%", "shots": "Gancho inicial, primeros planos héroe, diálogo sincronizado, clímax multicorte de 15–30s, física compleja", "routeHtml": "Anclaje de primer fotograma + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>" },
+        { "tier": "Nivel A · Narrativo", "share": "50–55%", "shots": "Diálogo principal de personajes, planos medios de dos, golpes narrativos motivados", "routeHtml": "Anclaje de primer fotograma de storyboard 16:9 aprobado + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, 5.56%–6.90% de reintentos) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>" },
+        { "tier": "Nivel B · Insertos", "share": "25–30%", "shots": "Planos de situación, insertos de manos/objetos, puentes atmosféricos", "routeHtml": "<strong>Wan 3.0 / 2.7</strong> en nube o <strong>RTX 5080 ComfyUI local</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> a coste marginal cero de créditos)" }
+      ],
+      "gates": [
+        { "title": "Animatic con voz de 0 créditos", "descHtml": "Genera 16–20 storyboards 4K + voces completas en inglés con VoxCPM2 + subtítulos bilingües limpios con <strong>0 créditos de video</strong>. ¡Demuestra 100% de comprensión argumental antes de gastar un solo crédito de video!" },
+        { "title": "Prueba Look-Dev de 3 planos con anclaje", "descHtml": "Ancla 3 storyboards consecutivos (incluyendo un cambio de luz) en tu motor de video elegido para verificar cero deriva 3D, foley limpio y baja tasa de reintentos." },
+        { "title": "Control de calidad SHA-256 y visual/audio", "descHtml": "Aplica antidup SHA-256 entre planos, conteo exacto de fotogramas, inspección visual en hoja de contactos de 40 planos y auditoría de audio de foley puro." },
+        { "title": "Mezcla No-Score → Máster en 4 estados", "descHtml": "Aprueba primero la mezcla sin música (No-Score Rough Mix) y luego codifica en una sola pasada el máster 24fps/48kHz PCM en versiones Clean, Bilingüe, No-Score y Preview <code>&lt;50MB</code> + SRTs + Stems." }
+      ]
+    },
+    "s8": {
+      "h2Html": "Lista de luz verde prerrodaje de 10 puntos <small>Claqueta interactiva de producción</small>",
+      "completedTpl": "COMPLETADOS {done} / {total}",
+      "resetBtn": "Reiniciar",
+      "checks": [
+        "Logline en una frase (≤30 palabras) + eje de motivación antagónica innegable (por qué + qué gana)",
+        "Gancho en los primeros 15s: cero apertura de relleno — una anomalía o espectáculo visual golpea en el Plano 1",
+        "El estilo sirve al tema: ADN de estilo puro desacoplado sin utilería residual de series de referencia",
+        "3–4 anclas visuales de personaje + paleta hex de marca bloqueada verificada en vistas sobre fondo blanco",
+        "Guion de color 70/20/10 y estados de luz práctica motivada mapeados por escena",
+        "Eje espacial de 180° y 4 registros de continuidad (planta, anclas, utilería, tabla de pantallas en blanco)",
+        "Control de carga por plano: ningún clip de 5–10s saturado con >2 acciones grandes; ritmo de diálogo claro de 55–80 ppm",
+        "Arquitectura sonora planificada: ambiente continuo, anclas de foley, ventanas no_score de 30–45% con muestra cero",
+        "Puerta 1 Animatic con voz aprobada: storyboard de 0 créditos + voz completa + subtítulos bilingües entendidos al 100%",
+        "Enrutamiento de presupuesto Top 6 S/A/B bloqueado: motores héroe asignados y cuota de nivel B/local planificada"
+      ]
+    }
+  },
+  "pipeline": {
+    "eyebrow": "ESTUDIO INTEGRAL DE MEDIOMETRAJE IA · PIPELINE V4.0 · TOP 6 MODELOS DE VIDEO · PUERTA ANIMATIC CON VOZ",
+    "h1Html": "Del guion al <em>máster 1080p</em>.",
+    "subtitleHtml": "<code>google-flow-cinema-pipeline v4.0</code> Edición Multimodelo con Anclaje de Primer Fotograma — construida sobre calibración forense de 6 episodios originales 1080p (masterización 24fps/48kHz PCM en una sola codificación, atenuación de claridad STFT, 30–45% de silencio <code>no_score</code> en muestra cero) más avances de nuestro filme de 8 minutos <em>The Quiet Handshake</em> v5.0: <strong>Puerta Animatic con voz de 0 créditos</strong>, <strong>Anclaje de primer fotograma desde storyboard (5.56%–6.90% de reintentos)</strong>, <strong>Adaptadores para los Top 6 modelos insignia de video</strong> (Veo/Flow · Seedance 2.6 · MiniMax H3 · MAGI-2 · Kling 4.5 · Wan 3.0), reescalado con respaldo automático sin pérdida de fotogramas y 12/12 pruebas automáticas de regresión.",
+    "openSkillBtn": "Leer Pipeline v4.0 SKILL.md",
+    "inspectStyle06Btn": "Inspeccionar bobina Estilo 06 →",
+    "videoBarLeft": "BOBINA DESTACADA DEL CORTO · 73s · 720P FASTSTART",
+    "videoBarRight": "DOBLAJE INGLÉS VOXCPM2 + SUBS BILINGÜES + BANDA SONORA 5 ACTOS",
+    "caseEyebrow": "CASO DE ESTUDIO DE CORTO · ESTILO 06 PBR 3D",
+    "caseSubTitle": "Five Stars",
+    "caseSynopsis": "300 años después de la extinción humana, dos robots arqueólogos vintage escanean un vaso fosilizado de té de burbujas pedido 17 segundos antes del apocalipsis — activando un cierre de seguridad solar que se niega a abrir sin una reseña de cinco estrellas, invocando a un repartidor de una sola pierna y revelando la verdad final más tierna y absurda de la humanidad.",
+    "specs": [
+      { "k": "Máster completo", "v": "5m 41s (Corte v3) · 1080p24" },
+      { "k": "Motor de voz", "v": "VoxCPM2-4bit MLX (6 voces)" },
+      { "k": "Motores de video", "v": "Flow Omni + Top 6 adaptadores" },
+      { "k": "Música y mezcla", "v": "Flow Music 5 actos · -16 LUFS" }
+    ],
+    "whyZeroDriftHtml": "<strong style=\"color:var(--parchment)\">Por qué cero deriva:</strong> La generación de video queda bloqueada a foley diegético puro (cero voz / cero música), todo el diálogo en inglés corre en VoxCPM2 MLX local direccionado por contenido con EQ por personaje, mezclado en 48kHz PCM con atenuación de claridad STFT, 36% explícito de silencio musical en muestra cero y subtítulos Swift de contorno limpio.",
+    "phasesH2Html": "Flujo de producción multimodelo <em>v4.0</em>",
+    "phasesSpan": "ANIMATIC CON VOZ DE 0 CRÉDITOS · TOP 6 MODELOS INSIGNIA · 12/12 PRUEBAS DE REGRESIÓN VERIFICADAS",
+    "phases": [
+      { "num": "FASE 01 · EJE Y ANIMATIC", "title": "Eje de motivación + Puerta Animatic con voz de 0 créditos", "descHtml": "Bloquea el eje de motivación del antagonista y una densidad clara de diálogo (55–80 ppm); luego renderiza 16–20 storyboards 4K + voz completa VoxCPM2 + subtítulos bilingües con 0 créditos de video para asegurar 100% de claridad antes de rodar." },
+      { "num": "FASE 02 · ANCLAJE PRIMER FOTOGRAMA", "title": "Bloqueo de paleta de marca y prueba Look-Dev de 3 planos", "descHtml": "Introduce storyboards 16:9 aprobados directamente como anclajes de primer fotograma, reduciendo la tasa de reintentos creativos del 11.1% a <code>5.56%–6.90%</code>; bloquea paletas hex y supera una prueba de estrés con cambio de iluminación en 3 planos." },
+      { "num": "FASE 03 · VOXCPM2 MLX", "title": "Doblaje multielenco direccionado por contenido", "descHtml": "La separación seco/húmedo de <code>VoxCPM2-4bit</code> MLX conserva la dinámica natural del susurro al grito a velocidad exacta de <code>1.0000×</code>, con claves caché SHA-256 que se invalidan automáticamente ante cualquier cambio de texto o EQ." },
+      { "num": "FASE 04 · TOP 6 MOTORES DE VIDEO", "title": "Adaptadores Top 6 insignia + lotes antidup", "descHtml": "Soporte nativo para Veo/Flow (<code>/video</code> + filtro de cuadrícula principal), Seedance 2.6 (golpes temporales <code>@Image1</code>), MiniMax H3/H3 Max (2K 12-ref), MAGI-2 (480B · 4–30s 20-ref + ajuste 25→24fps), Kling 4.5/O3 y Wan 3.0 (más RTX 5080 local) con deduplicación SHA-256 entre planos." },
+      { "num": "FASE 05 · MÚSICA EN 5 ACTOS", "title": "Captura estricta por evento de descarga en Flow Music", "descHtml": "TaskSpace aislado, interruptor <code>Instrumental</code> verificado, guardado puro por evento de descarga del navegador (sin adivinar la carpeta Descargas), bloqueado en preprocesamiento estéreo exacto a 48kHz." },
+      { "num": "FASE 06 · REESCALADO SIN PÉRDIDAS", "title": "Reescalado 1080p multiperfil + respaldo automático", "descHtml": "Admite <code>lanczos</code>, <code>anime4k_light</code> y <code>anime4k_full</code>; si <code>mpv</code> pierde siquiera 1 fotograma (p. ej. 264→263), recurre automáticamente a <code>lanczos</code> con conservación exacta de fotogramas y etiquetas BT.709." },
+      { "num": "FASE 07 · ENTREGA EN 4 ESTADOS", "title": "Subtítulos bilingües de trazo limpio y entrega en 4 estados", "descHtml": "Paquete estándar de 4 estados: Máster Clean 1080p + Máster quemado de trazo limpio (<code>min_gap ≥ 2f</code>) + Mezcla No-Score + Preview 720p de alto SSIM <code>&lt;50MB</code>, más 3 archivos SRT externos." },
+      { "num": "FASE 08 · MÁSTER PCM", "title": "Máster de codificación única y atenuación STFT", "descHtml": "48kHz PCM exporta 6 stems, atenuación STFT 1.8–4.5kHz para claridad vocal, 30–45% de silencio <code>no_score</code> en muestra cero, codificación AAC única con <code>loudnorm</code> en dos pasadas, protegido por 12/12 pruebas automatizadas." }
+    ],
+    "scoresH2": "Avance de banda sonora original en 5 actos",
+    "scoresSpan": "GOOGLE FLOW MUSIC · INSTRUMENTAL PURO",
+    "scores": [
+      { "num": "ACTO I · PEDIDO #0404", "title": "Jazz pizzicato de suspenso", "desc": "Do mayor · 104 BPM · Cuerdas pizzicato, xilófono, clarinete" },
+      { "num": "ACTO II · SATISFACCIÓN", "title": "Bossa nova satírica", "desc": "Fa mayor · 118 BPM · Jazz de ascensor × trompeta con sordina" },
+      { "num": "ACTO III · CUATRO ESTRELLAS", "title": "Persecución frenética Big-Band", "desc": "Re menor · 146 BPM · Xilófono veloz × metales sincopados" },
+      { "num": "ACTO IV · ÚLTIMOS 17s", "title": "Piano con fieltro solo y violonchelo", "desc": "La menor · 68 BPM · Piano con fieltro íntimo × chelo lírico" },
+      { "num": "ACTO V · CINCO ESTRELLAS", "title": "Cuerdas cálidas a final juguetón", "desc": "Sol mayor · 92 BPM · Guitarra acústica y cuerdas × metales pícaros" }
+    ],
+    "platesH2": "Hojas de bloqueo de personaje, fotogramas 1080p y cuadrícula QC de 40 planos",
+    "platesSpan": "HAZ CLIC EN CUALQUIER LÁMINA PARA INSPECCIONAR EN CUARTO OSCURO",
+    "thumbs": [
+      { "cap": "PERS · K-04 Curador", "modalCap": "BLOQUEO PERS · K-04 (Curador arqueológico británico verde menta)" },
+      { "cap": "PERS · B-99 Gruñón", "modalCap": "BLOQUEO PERS · B-99 (Compañero microondas crema-naranja)" },
+      { "cap": "PERS · R-07 Repartidor", "modalCap": "BLOQUEO PERS · R-07 (Repartidor amarillo brillante de una sola pierna)" },
+      { "cap": "SET · Tienda Boba en ruinas", "modalCap": "BLOQUEO SET · Tienda de té boba posapocalíptica cubierta de enredaderas (Set principal)" },
+      { "cap": "SET · Calle pastel en ruinas", "modalCap": "BLOQUEO SET · Calle comercial pastel posapocalíptica (Revelación final)" },
+      { "cap": "FOTOGRAMA 1080P · Escaneo Acto I", "modalCap": "MÁSTER 1080P · ACTO I S02 (Escaneo láser de boba fosilizado + subtítulos bilingües limpios)" },
+      { "cap": "FOTOGRAMA 1080P · Acto IV 17s", "modalCap": "MÁSTER 1080P · ACTO IV S29 (Holograma de nota de pedido de los últimos 17 segundos)" },
+      { "cap": "FOTOGRAMA 1080P · Giro Acto V", "modalCap": "MÁSTER 1080P · ACTO V S39 (Giro final de autorrenovación de 47 tiendas asociadas)" }
+    ],
+    "qcCaption": "HOJA DE CONTACTOS QC VISUAL DE 40 PLANOS (AUDITORÍA COMPLETA S01–S40 · CERO DERIVA DE PERSONAJE)",
+    "qcModalCap": "HOJA DE CONTACTOS QC VISUAL COMPLETA DE 40 PLANOS · S01—S40 CERO DERIVA DE PERSONAJE/ESTILO",
+    "clickToEnlarge": "CLIC PARA AMPLIAR"
+  },
+  "modals": {
+    "prev": "← ANT",
+    "next": "SIG →",
+    "close": "ESC · CERRAR",
+    "darkroomTitleTpl": "INSPECTOR DE CUARTO OSCURO · BOBINA {id} / 14 · {title}",
+    "label8sStory": "Historia 8s",
+    "labelVisualDna": "ADN visual",
+    "labelAiRoute": "Ruta IA",
+    "enTemplateHead": "PROMPT DE ESTILO PURO EN INGLÉS (UNIVERSAL PARA LOS TOP 6 MOTORES DE VIDEO)",
+    "copyEnBtn": "Copiar prompt en inglés",
+    "showreelTitle": "SALA DE ANTOLOGÍA · SHOWREEL COMPLETO DE 14 ESTILOS (113 SEGUNDOS · 48KHZ ESTÉREO)",
+    "showreelDesc": "Los 14 estilos visuales puros × bobinas de demostración de 8 segundos con doble bloqueo compiladas en secuencia (01 → 14), igualadas a -16 LUFS.",
+    "skillTitle": "BÓVEDA DE AGENT SKILLS · SUITE MULTIMODELO V4.0",
+    "skillTabs": {
+      "styles": "01 · Estilos visuales v4.0",
+      "playbook": "02 · Manual de dirección v4.0",
+      "pipeline": "03 · Pipeline de cine v4.0",
+      "models": "04 · Top 6 modelos de video"
+    },
+    "downloadActive": "Descargar activo",
+    "copyFullMd": "Copiar Markdown completo",
+    "skillHintHtml": "Colócalo directamente en tu carpeta <code>skills/</code> para Claude Code, Codex, Antigravity u Orca.",
+    "loadingSkill": "Cargando manifiesto de skill...",
+    "plateDefaultTitle": "INSPECTOR DE LÁMINAS DE CUARTO OSCURO"
+  },
+  "footer": {
+    "aboutH4": "Acerca de esta bóveda",
+    "aboutHtml": "Un archivo curado de estilos de cine con IA, metodología de dirección y pipeline de producción integral. Los 14 prompts logran un <strong>desacoplamiento en 4 capas (técnica / escena / iluminación / modelo)</strong>, con soporte nativo para los <strong>Top 6 modelos insignia de video</strong> (Google Veo/Flow · Seedance 2.6 · MiniMax H3 · Sand.ai MAGI-2 · Kling 4.5 · Wan 3.0) junto a <code>google-flow-cinema-pipeline v4.0</code> (12/12 pruebas de regresión verificadas).",
+    "linksH4": "Skills y manuales incluidos",
+    "links": [
+      "01 · Sala de proyección (14 estilos visuales puros)",
+      "02 · Manual de dirección (Biblia de 10 departamentos v4.0)",
+      "03 · Pipeline de cine v4.0 y caso Five Stars",
+      "skills/ldr-visual-styles/SKILL.md (Skill 14 estilos v4.0)",
+      "skills/ldr-visual-styles/references/top5-video-models.md (Guía Top 6 modelos)",
+      "skills/ldr-director-playbook/SKILL.md (Manual de dirección v4.0)",
+      "skills/google-flow-cinema-pipeline/SKILL.md (Skill Pipeline v4.0)"
+    ],
+    "shortcutsH4": "Atajos de la sala de proyección",
+    "shortcuts": [
+      "Cambiar bobina (Estilo anterior / siguiente)",
+      "Reproducir / Pausar proyección",
+      "Activar / Silenciar sonido (Foley nativo)",
+      "Copiar prompt en inglés",
+      "Buscar en el archivo"
+    ]
+  },
+  "toasts": {
+    "copiedPromptTpl": "PROMPT EN INGLÉS DEL ESTILO {id} COPIADO",
+    "copiedCamera": "ANCLA DE CÁMARA COPIADA",
+    "copiedSkill": "MARKDOWN DEL SKILL COPIADO",
+    "loadedReelTpl": "BOBINA {id} CARGADA · {title}",
+    "checklistReset": "LISTA DE LUZ VERDE REINICIADA",
+    "langSwitchedTpl": "IDIOMA · {name}"
+  }
+}
