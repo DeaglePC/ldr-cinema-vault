@@ -1,6 +1,6 @@
 ---
 name: google-flow-cinema-pipeline
-description: End-to-end v4.0 multi-model AI featurette production pipeline (upgraded from 6 original LDR episodes + 8-minute The Quiet Handshake v5.0 full-dynamic production): mandatory 0-credit Voiced Animatic gate before spending video credits, storyboard first-frame anchoring (5.56%–6.90% retry rate), Top 5 video model adapters (Google Flow/Veo, Seedance 2.5/2.6, Kling 2.5/3.0, Runway Gen-4/4.5, Wan 2.2/2.6), updated Flow /video & main-grid download guards, auto-fallback zero-drop 1080p upscaling, unified 24fps/48kHz PCM single-encode mastering, STFT speech-clarity ducking + 30%–45% zero-sample no_score silence, 4-state delivery (including <=45MB preview MP4), and a 12-case automated regression suite.
+description: End-to-end v4.0 multi-model AI featurette production pipeline (upgraded from 6 original LDR episodes + 8-minute The Quiet Handshake v5.0 full-dynamic production): mandatory 0-credit Voiced Animatic gate before spending video credits, storyboard first-frame anchoring (5.56%–6.90% retry rate), Top 5 video model adapters (Google Flow/Veo, Seedance 2.6/2.5, MiniMax H3/H3 Max, Kling 4.5/4.0/O3, Wan 3.0/2.7/2.6), updated Flow /video & main-grid download guards, auto-fallback zero-drop 1080p upscaling, unified 24fps/48kHz PCM single-encode mastering, STFT speech-clarity ducking + 30%–45% zero-sample no_score silence, 4-state delivery (including <=45MB preview MP4), and a 12-case automated regression suite.
 ---
 
 # AI Cinema Production Pipeline v4.0（多模型首帧锚定 · 0 点数 Animatic 先行 · 帧级同步工业版）
@@ -17,7 +17,7 @@ description: End-to-end v4.0 multi-model AI featurette production pipeline (upgr
 2. **故事板直做首帧视觉锚（First-Frame Anchoring）**：
    - 将批准后的 16:9 故事板面板直接作为视频引擎首帧锚点，实战证明可将创意返工率从 `11.11%` 压降至 **`5.56%–6.90%`**，且构图、角色比例与品牌色盘几乎零漂移。
 3. **Top 5 主流视频模型统一接入层（模型无关后期管线）**：
-   - 无论视频素材由 **Google Flow / Veo 3.1（Omni 1.2 Flash）**、**ByteDance Seedance 2.5/2.6**、**Kling 可灵 2.5/3.0+**、**Runway Gen-4/4.5** 还是 **Wan 万相 2.2/2.6（云端或本机 RTX 5080 本地开源）** 产出，只要按 `ldr-visual-styles/references/top5-video-models.md` 抑制自带 BGM 并落盘至 `clips/<SHOT_ID>.mp4`，Phase 6–8 的升频、EDL 剪辑、STFT 混音、双语字幕与母带验收全流程 **100% 原样复用**！
+   - 无论视频素材由 **Google Flow / Veo 3.1（Omni 1.2 Flash）**、**ByteDance Seedance 2.6/2.5**、**MiniMax H3 / H3 Max（海螺 3）**、**Kling 可灵 4.5/4.0/O3** 还是 **Wan 万相 3.0/2.7/2.6（云端或本机 RTX 5080 本地开源）** 产出，只要按 `ldr-visual-styles/references/top5-video-models.md` 抑制自带 BGM 并落盘至 `clips/<SHOT_ID>.mp4`，Phase 6–8 的升频、EDL 剪辑、STFT 混音、双语字幕与母带验收全流程 **100% 原样复用**！
 4. **新版 Google Flow UI 铁律 + 升频掉帧自动回退**：
    - 新版 Flow 默认进入 Agent Chat，批产直出需输入 `/` 选 `/video` 或 `/animate`；下载必须点主画廊 **`视频` 筛选**（`button[aria-label="视频"]`）且只点击主区域大缩略图（`x > 320 && w >= 120`）进 `/edit/<id>` 拉取 `https://flow-content.google/video/...`，严禁点左侧聊天栏小图（防 `/chat/` `/asb/` 401）；
    - `upscale_anime4k_1080p.py v4.0` 默认开启 **`--fallback-lanczos`**：当 `mpv` `anime4k_full` / `anime4k_light` 偶发掉 1 帧（如 `264→263`）时，自动无缝回退至精确帧保留的 `lanczos` BT.709 升频并复核 `nb_read_frames == src_frames`（零掉帧）。
@@ -34,7 +34,7 @@ description: End-to-end v4.0 multi-model AI featurette production pipeline (upgr
 | **外置盘缓存** | 16 GB / 256 GB Mac 务必将项目、`HF_HOME`、`MODELSCOPE_CACHE` 与 `voxcpm-env` 放在外置 SSD（如 `/Volumes/256`） |
 | **0 积分生图双通道** | **默认首选** Antigravity 内置 `image-generator`（单并发，防 503）；若连续触发 HTTP 503，自动切换本地 **Codex CLI**（`baoyu-image-gen --provider codex-cli --ar 16:9`，多槽位独立 `BAOYU_CODEX_IMAGEGEN_CACHE_DIR=/tmp/codex-slotN` 并发）。绝不使用 LibTV 积分生常规概念图，绝不用含烧录字幕的参考帧作锚点 |
 | **VoxCPM2 多角色配音** | Apple Silicon 必须用 `mlx-audio` + ModelScope `mlx-community/VoxCPM2-4bit`（~2.3 GB 内存，原速 `1.0000×`），严禁 16 GB 机器跑 PyTorch MPS `float32` |
-| **Top 5 视频生成层** | 按 `ldr-visual-styles/references/top5-video-models.md` 选型与翻译 Prompt；Google Flow Ultra 走 `/u/2/`（2 并发 / 10s 间隔 / 18s 冷却 / `await task.newPage()` 避开 `p1` 限制）；Seedance 2.6 / Kling / Hailuo 可经 LibTV MCP 或对应平台生成；Wan 2.2 / LTX-2.5 可走本机 RTX 5080 本地零积分铺量 |
+| **Top 5 视频生成层** | 按 `ldr-visual-styles/references/top5-video-models.md` 选型与翻译 Prompt；Google Flow Ultra 走 `/u/2/`（2 并发 / 10s 间隔 / 18s 冷却 / `await task.newPage()` 避开 `p1` 限制）；Seedance 2.6 / MiniMax H3 / Kling 4.5 / Wan 3.0 可经 LibTV MCP 或对应平台生成；Wan 2.2 / LTX-2.5 可走本机 RTX 5080 本地零积分铺量 |
 | **Google Flow Music** | 独立 `--job` 与 TaskSpace；开启并回读验证 `Instrumental`；提示词严禁作曲家或片名；强制 `waitForEvent("download").saveAs(.part)` + `ffprobe` 原子落盘 |
 | **1080p 超分路由（v4.0）** | `lanczos`（PBR 3D/黏土/写实）、`anime4k_light`（2.5D）、`anime4k_full`（2D 清线/墨线）——v4.0 默认开启掉帧自动回退 `lanczos`，强制 `nb_read_frames == src_frames` + 显式 BT.709 标签 |
 
@@ -53,7 +53,7 @@ description: End-to-end v4.0 multi-model AI featurette production pipeline (upgr
 - **未获用户明确批准“剧情完全看懂且过关”，严禁启动 Phase 4 付费视频生成！**
 
 ### Phase 2 · 故事板首帧锚定 3 镜 Look-Dev 压测（Gate 2）
-- 选定目标视频引擎（Google Flow / Seedance 2.6 / Kling 3.0 / Runway Gen-4.5 / Wan 2.6），将批准后的 3 张连续故事板直接作首帧锚点跑压测（含换光与人物交互），核验风格无 3D 退化、音频无自带 BGM、返工率可控后再批产。
+- 选定目标视频引擎（Google Flow / Seedance 2.6 / MiniMax H3 / Kling 4.5 / Wan 3.0），将批准后的 3 张连续故事板直接作首帧锚点跑压测（含换光与人物交互），核验风格无 3D 退化、音频无自带 BGM、返工率可控后再批产。
 
 ### Phase 3 · VoxCPM2 内容寻址多角色配音
 ```bash
@@ -68,8 +68,8 @@ description: End-to-end v4.0 multi-model AI featurette production pipeline (upgr
   # 先写入项目专属 /tmp/flow_video_<proj>.json（支持 mode: "first_frame" | "ingredients"），再执行：
   ego-browser nodejs skills/google-flow-cinema-pipeline/scripts/flow_video_batch.mjs --job /tmp/flow_video_<proj>.json
   ```
-- **路线 2 · Seedance 2.6 / Kling 3.0 / Runway Gen-4.5 / Wan 2.6（或混合路由）**：
-  - 按 `ldr-visual-styles/references/top5-video-models.md` 将每镜故事板锚点与 Prompt 翻译为对应模型语法（如 LibTV MCP `generate_video` / 即梦 / Kling API / ComfyUI 本地），下载并统一命名保存至 `<PROJECT>/clips/<SHOT_ID>.mp4`；
+- **路线 2 · Seedance 2.6 / MiniMax H3 / Kling 4.5 / Wan 3.0（或混合路由）**：
+  - 按 `ldr-visual-styles/references/top5-video-models.md` 将每镜故事板锚点与 Prompt 翻译为对应模型语法（如 LibTV MCP `generate_video` / 即梦 / MiniMax / Kling / ComfyUI 本地），下载并统一命名保存至 `<PROJECT>/clips/<SHOT_ID>.mp4`；
   - 统一执行 `ffprobe` 解码完整性 + 跨镜 SHA-256 去重检查 + 全镜接触表目检 + 原生音轨听检（若模型自带残留 BGM 必须剥离或返工）。
 
 ### Phase 5 · Google Flow Music 5 幕纯器乐原声
