@@ -1,6 +1,6 @@
 ---
 name: ldr-visual-styles
-description: 《爱、死亡和机器人》全 14 大电影级纯画风解耦库 v4.0（01–14 纯画风双解耦 + 品牌/隐喻色盘锁定 + 故事板首帧锚定铁律 + 主流 Top 5 视频模型 Google Veo/Flow、Seedance 2.6/2.5、MiniMax H3/H3 Max、Kling 4.5/4.0/O3、Wan 3.0/2.7/2.6 统一 Prompt 适配与同镜对照）。当用户调用这 14 种画风生成概念图、角色三视图、故事板或使用任意主流视频模型拍短片时使用本技能。
+description: 《爱、死亡和机器人》全 14 大电影级纯画风解耦库 v4.0（01–14 纯画风双解耦 + 品牌/隐喻色盘锁定 + 故事板首帧锚定铁律 + 主流 Top 6 旗舰视频模型 Google Veo/Flow、Seedance 2.6/2.5、MiniMax H3/H3 Max、Sand.ai MAGI-2、Kling 4.5/4.0/O3、Wan 3.0/2.7/2.6 统一 Prompt 适配与同镜对照）。当用户调用这 14 种画风生成概念图、角色三视图、故事板或使用任意主流视频模型拍短片时使用本技能。
 ---
 
 # 《爱、死亡和机器人》14 大电影级画风全库（v4.0 · 多模型首帧锚定版）
@@ -8,7 +8,7 @@ description: 《爱、死亡和机器人》全 14 大电影级纯画风解耦库
 > **核心原则（三层彻底解耦）**：
 > 1. **画风与原片场景解耦**：本库沉淀的是可迁移的美术语言，**不绑定任何原剧集的具体地点或道具**。
 > 2. **固定画风 DNA 与分场光影/运镜解耦**：Prompt 模板只锁定**造型比例、笔触/线条、材质着色器、光学颗粒基调**；**曝光明暗、实用光源色温、焦段与机位必须由当前场次的色彩脚本与剧本决定**。严禁把“始终明亮日光”或“70% 暗部”硬锁死在全片前缀里。
-> 3. **画风与视频模型解耦（v4.0 核心升级）**：同一套 01–14 纯画风 DNA + 批准后的 **16:9 故事板首帧锚点**，可直接无缝适配 **Top 5 主流视频模型**（Google Veo/Flow、Seedance 2.6/2.5、MiniMax H3/H3 Max、Kling 4.5/4.0/O3、Wan 3.0/2.7/2.6，附 Runway Gen-4.5 / Sora 2 / Vidu Q4）。详细语法与同镜五模型对照见 [references/top5-video-models.md](references/top5-video-models.md)。
+> 3. **画风与视频模型解耦（v4.0 核心升级）**：同一套 01–14 纯画风 DNA + 批准后的 **16:9 故事板首帧锚点**，可直接无缝适配 **Top 6 主流旗舰视频模型**（Google Veo/Flow、Seedance 2.6/2.5、MiniMax H3/H3 Max、Sand.ai MAGI-2、Kling 4.5/4.0/O3、Wan 3.0/2.7/2.6，附 Runway Gen-4.5 / Sora 2 / Vidu Q4）。详细语法与同镜六模型对照见 [references/top5-video-models.md](references/top5-video-models.md)。
 >
 > 配套线上三馆放映厅：`https://deaglepc.github.io/ldr-cinema-vault/`
 
@@ -40,17 +40,18 @@ description: 《爱、死亡和机器人》全 14 大电影级纯画风解耦库
 
 ---
 
-## 二、主流 Top 5 视频模型统一适配速查（v4.0 新增）
+## 二、主流 Top 6 旗舰视频模型统一适配速查（v4.0 新增）
 
-> 完整公式、LibTV 实时模型键、负面词表、Bonus（Runway Gen-4.5 / Sora 2 / Vidu Q4）与同镜五模型实战范例，见 **[references/top5-video-models.md](references/top5-video-models.md)**。
+> 完整公式、LibTV 实时模型键、负面词表、Bonus（Runway Gen-4.5 / Sora 2 / Vidu Q4）与同镜六模型实战范例，见 **[references/top5-video-models.md](references/top5-video-models.md)**。
 
-| 视频模型 | 参考绑定方式 | 提示词写作核心差异 | 音频约束铁律 |
+| 视频模型 | 参考绑定方式 | 提示词写作核心差异 | 音频与时基约束铁律 |
 | :--- | :--- | :--- | :--- |
 | **1. Google Veo 3.1 / Flow (`Omni 1.2 Flash`)** | `/video` 或 `/animate` 故事板首帧锚定，或 `Characters` + `Ingredients ≤ 3` | 结构化英文电影镜头清单；明写风格 DNA + 动作顺序 + 光影运镜 | `[Audio: ...]` 仅列环境/拟音，末尾写死 `no speech, no voiceover, no background music` |
 | **2. ByteDance Seedance 2.6 / 2.5**（`star-video2.6`） | `@图1` / `@Image1` / `@Audio1`（LibTV 为 `{{Node <id>}}`），声明每图分工且禁带入白底 | **中英文导演分镜稿均极强**；推荐 **`0–2s / 2–5s / 5–8s` 分时节拍**；I2V 不复述首帧静态背景 | 默认音画同出！路线 A（后期配音）写死**严禁人声与 BGM**；路线 B（原生口型）写明原话且**仍禁 BGM** |
 | **3. MiniMax H3 / H3 Max**（`MiniMax-Hailuo-H3` / `H3-Max`） | 最多 **12 路参考**（9 图 + 3 视频 + 3 音频：`@Image1` / `@Video1` / `@Audio1`），支持 T2VA / I2VA / FL2VA 首尾帧 | 原生 **2K · 24fps · 5–15s**；内联括号运镜 `[tracking]` `[push-in]` `[pan]`（每镜 1 个主运镜）；**严禁堆砌 10 个风格热词**，单镜 1–2 个核心主体最稳 | 原生立体声同出！走后期配音写死 `Clean room tone and foley only; no speech, no background music`；走原生口型用引号写明原话且仍禁 BGM |
-| **4. Kling 可灵 4.5 / 4.0 / O3**（`kling-v4-5` / `kling-v3-omni`） | I2V 首帧 / 首尾双帧 / Omni 多图参考 / 动作迁移 | 拆分主体物理动词与明确运镜；I2V 只写**动态变化**；**必填独立 Negative Prompt** | 禁用自带音乐，仅保留物理拟音或静音入轨 |
-| **5. Wan 万相 3.0 / 2.7 / 2.6**（`wanx3.0-prime` + RTX 5080 本地） | 首帧 I2V + 画风标签前置（本地走 ComfyUI NVFP4/FP8 Wan 2.2） | **短句直给**（长嵌套从句易令画面停滞）；画风标签置顶 + 必填 Negative Prompt | 无声或纯画面入轨，B 级铺量零积分极省预算 |
+| **4. Sand.ai MAGI-2**（`magi-2` · 480B 参数） | 最多 **20 路参考**（10 图 + 5 视频 + 5 音频），LibTV `generate` / `reference`（`{{Node <id>}}`） | 原生 **1080p · 25fps · 4–30s**、支持 **15,000 字导演笔记**与 `0:00–0:05 / Cut to 0:05–0:15` 单次多切；无低分草稿档，新概念先跑 4–6s 试稿 | **Audio 行绝不留空**（否则自编 BGM），走后期混音必写 `no music, no speech`；**入 24fps 母带前必须先转制 25→24fps CFR！** |
+| **5. Kling 可灵 4.5 / 4.0 / O3**（`kling-v4-5` / `kling-v3-omni`） | I2V 首帧 / 首尾双帧 / Omni 多图参考 / 动作迁移 | 拆分主体物理动词与明确运镜；I2V 只写**动态变化**；**必填独立 Negative Prompt** | 禁用自带音乐，仅保留物理拟音或静音入轨 |
+| **6. Wan 万相 3.0 / 2.7 / 2.6**（`wanx3.0-prime` + RTX 5080 本地） | 首帧 I2V + 画风标签前置（本地走 ComfyUI NVFP4/FP8 Wan 2.2） | **短句直给**（长嵌套从句易令画面停滞）；画风标签置顶 + 必填 Negative Prompt | 无声或纯画面入轨，B 级铺量零积分极省预算 |
 
 ---
 
