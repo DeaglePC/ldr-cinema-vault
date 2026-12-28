@@ -4,19 +4,19 @@
     "nativeName": "Türkçe",
     "englishName": "Turkish",
     "dir": "ltr",
-    "htmlTitle": "LDR Cinema Vault — 14 Arşivlik Sinema Stili ve Çok Modelli Hat v4.0"
+    "htmlTitle": "LDR Cinema Vault · Gösterim salonu"
   },
   "nav": {
     "brandSub": "14 GÖRSEL STİL · YÖNETMEN EL KİTABI · HAT V4",
-    "screening": "01 · Gösterim Salonu",
-    "playbook": "02 · Yönetmen El Kitabı",
-    "pipeline": "03 · Sinema Hattı",
-    "skillVault": "Yetenek Kasası",
+    "screening": "Gösterim salonu",
+    "playbook": "Yönetmen el kitabı",
+    "pipeline": "Yapım kılavuzu",
+    "skillVault": "Beceri kitaplığı",
     "showreel": "▶ Showreel · 113sn",
     "langAuto": "Sistemi İzle",
     "langAutoSub": "Tarayıcı dilini otomatik algıla",
     "langSearchPlaceholder": "Dil ara...",
-    "langModalTitle": "ARAYÜZ DİLİ · İSTEMLER İNGİLİZCE KALIR",
+    "langModalTitle": "Dil",
     "langBtnAutoPrefix": "OTO"
   },
   "edgeRail": {
@@ -35,10 +35,10 @@
     "hudTech": "OMNI 1.2 FLASH · DUAL-LOCK · 24FPS",
     "scope169": "16:9",
     "scope239": "2.39:1 SCOPE",
-    "prev": "← ÖNCEKİ",
+    "prev": "ÖNCEKİ",
     "play": "OYNAT",
     "pause": "DURAKLAT",
-    "next": "SONRAKİ →",
+    "next": "SONRAKİ",
     "playPillPlay": "OYNAT · SPACE",
     "playPillPause": "DURAKLAT · SPACE",
     "soundOff": "SES KAPALI",
@@ -59,7 +59,7 @@
     "darkroomBtn": "Karanlık Oda ↗",
     "catalogEyebrow": "TAM DİZİN · CANLI ÖNİZLEME İÇİN HERHANGİ BİR MAKARANIN ÜZERİNE GELİN",
     "catalogH2Html": "Arşivlik <em>Kontak Baskı</em>",
-    "searchPlaceholder": "Stil / stüdyo ara... [/]",
+    "searchPlaceholder": "Stil / stüdyo ara…",
     "filterAll": "Tüm 14 Makara",
     "filterBase": "Temel 01–06",
     "filterAdv": "NAS Arşivi 07–14",
@@ -82,7 +82,11 @@
       "story": "Basınçlı bir derin deniz dalış çanının içinde ter içinde kalmış bir kurtarma dalgıcı fenerini lombozda gezdirirken, dışarıdaki zifiri uçurumda dev bir biyolüminesan leviathan göz bebeği ağır ağır açılır.",
       "dna": "Yüzey altı saçılımlı cilt ve nemli mikrofiber kumaşlar + %70 karanlıkla boyama + tek pratik sıcak anahtar ışık + 35mm anamorfik dağılım ve film greni",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3 · MAGI-2",
-      "tags": ["Karanlıkla Boyama", "Tek Pratik Işık", "35mm Anamorfik"]
+      "tags": [
+        "Karanlıkla Boyama",
+        "Tek Pratik Işık",
+        "35mm Anamorfik"
+      ]
     },
     {
       "id": "02",
@@ -90,7 +94,11 @@
       "story": "Yağmurun dövdüğü siberpunk neon gecesinde parlak sarı yağmurluklu genç bir kurye kaygan çatılarda depar atar ve parlayan camgöbeği tabelaya doğru neon uçurumun üzerinden atlar.",
       "dna": "Ham görünür 2D yağlıboya/guaj fırça darbeleriyle sarılı 3D mekânsal perspektif + patlayıcı macenta/camgöbeği/kehribar neon kontrastı + huzursuz el kamerası Dutch açısı",
       "route": "İlk Kare Çapası (3D kaymasına karşı) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Boyalı 2.5D", "Siberpunk Kontrastı", "El Kamerası Dutch"]
+      "tags": [
+        "Boyalı 2.5D",
+        "Siberpunk Kontrastı",
+        "El Kamerası Dutch"
+      ]
     },
     {
       "id": "03",
@@ -98,7 +106,11 @@
       "story": "Sonsuz uçuk gri ayna tuz düzlüğünde yükselen beyaz kemerin altında uzun geometrik bir figür havada süzülen Zima mavisi küpe nazikçe dokunur ve suda tek bir keskin mavi dalga halkası yayar.",
       "dna": "Jilet keskinliğinde kalın siyah çini konturlar + uzatılmış köşeli oranlar + dingin düz mat kâğıt yüzeyler + tek odaklı vurgu rengi",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · Seedance 2.6 · MAGI-2 (kaya gibi sağlam 2D kilidi)",
-      "tags": ["Minimalist 2D", "Mimari Simetri", "Tek Vurgu Rengi"]
+      "tags": [
+        "Minimalist 2D",
+        "Mimari Simetri",
+        "Tek Vurgu Rengi"
+      ]
     },
     {
       "id": "04",
@@ -106,7 +118,11 @@
       "story": "İkiz ayların altındaki kristalimsi mor kumullarda turuncu-beyaz retro giysili bir astronot duraksayıp göğe bakar; rüzgârla savrulan kum gökyüzüne sarmal hâlinde yükselen ışıklı aurora kurdelelerine dönüşür.",
       "dna": "Zarif Avrupa ligne-claire ince siyah çini çizgileri + kükürt sarısı, lavanta ve mercan pastel cel geçişleri + şiirsel bilimkurgu hayreti",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · Seedance 2.6 · Vidu Q4",
-      "tags": ["Ligne-Claire", "Pastel Geçişler", "Şiirsel Bilimkurgu"]
+      "tags": [
+        "Ligne-Claire",
+        "Pastel Geçişler",
+        "Şiirsel Bilimkurgu"
+      ]
     },
     {
       "id": "05",
@@ -114,7 +130,11 @@
       "story": "Kar serpilmiş bir Alp taş viyadüğünde sıcak ışıklı bir buharlı tren ilerlerken vadiden dev bir mekanik dokunaç yükselir ve bir vagonu plastik oyuncak gibi koparıp alır.",
       "dna": "Kilitli 135mm telefoto yüksek açı + aşırı sığ tilt-shift bokeh + %2 karınca ölçeğinde minik figürler + keskin minyatür stop-motion ritmi",
       "route": "Kilitli Kamera Çift Kare · Google Flow Omni 1.2 Flash · Kling 4.5",
-      "tags": ["135mm Tilt-Shift", "HO Ölçek Diorama", "Duygusuz Absürtlük"]
+      "tags": [
+        "135mm Tilt-Shift",
+        "HO Ölçek Diorama",
+        "Duygusuz Absürtlük"
+      ]
     },
     {
       "id": "06",
@@ -122,7 +142,11 @@
       "story": "Sarmaşıkların bürüdüğü kıyamet sonrası bir boba çay dükkânında retro boyalı iki arkeoloji robotu fosilleşmiş bir bubble tea bardağını çalkalayıp holografik tarayıcılarla tarar.",
       "dna": "Keskin stilize PBR 3D + kenarları hafif aşınmış mat boyalı metal + sahne kaynaklı pratik aydınlatma + ifadesiz komedi zamanlaması",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · MiniMax H3 · RTX 5080 Wan 2.2",
-      "tags": ["Stilize PBR", "Retro Boya", "İfadesiz Hiciv"]
+      "tags": [
+        "Stilize PBR",
+        "Retro Boya",
+        "İfadesiz Hiciv"
+      ]
     },
     {
       "id": "07",
@@ -130,7 +154,11 @@
       "story": "Zümrüt-petrol sisle örtülü eski bir ahşap iskelede köşeli bir dedektif sıcak kehribar gaz lambasını ağır ağır kaldırırken zifiri sisten sessiz bir hayalet geminin pruvası belirir.",
       "dna": "Kalın görünür spatula yağlıboya darbeleriyle kaplı köşeli stilize 3D formlar + derin zümrüt low-key palet + tek sıcak kehribar kontur ışığı",
       "route": "İlk Kare Çapası (fırça dokusunu korur) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Impasto Yağlıboya", "Derin Zümrüt Low-Key", "Tek Kontur Işığı"]
+      "tags": [
+        "Impasto Yağlıboya",
+        "Derin Zümrüt Low-Key",
+        "Tek Kontur Işığı"
+      ]
     },
     {
       "id": "08",
@@ -138,7 +166,11 @@
       "story": "Titreyen mum ışığıyla aydınlanan ay ışıklı bir çatı katı mutfağında üzerinde hafif parmak izleri taşıyan minik kil ve keçe yaratık gümüş tencere kapağını kaldırır; içeride altı çift soluk parlayan göz belirir.",
       "dna": "El yontması plastik kil parmak izleri, mat minyatür yün keçe ve parlayan ıslak silikon + sıcak mum ile soğuk gece yarısı mavisi çatışması + makro 12fps stop-motion",
       "route": "İlk Kare Çapası · Google Flow · Kling 4.5 · RTX 5080 Wan 2.2",
-      "tags": ["Kil Parmak İzleri", "Sıcak/Soğuk Işık", "12fps Stop-Motion"]
+      "tags": [
+        "Kil Parmak İzleri",
+        "Sıcak/Soğuk Işık",
+        "12fps Stop-Motion"
+      ]
     },
     {
       "id": "09",
@@ -146,7 +178,11 @@
       "story": "Duman altı bir 1980’ler barında yara izli bir dövüşçü paslı ağır bir biyonik kolla bilek güreşi yapar ve onu kıvılcım ile buhar sağanağı içinde demir masadan geçirerek çakar.",
       "dna": "Değişken kalınlıkta ağır siyah çini konturlar + pürüzlü çapraz tarama gölgeler + soluk zeytin yeşili ve pas-kehribar 80’ler selüloid greni",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · Wan 3.0 · Vidu Q4",
-      "tags": ["Kalın Mürekkep", "Çapraz Tarama Gölge", "80’ler Cel Greni"]
+      "tags": [
+        "Kalın Mürekkep",
+        "Çapraz Tarama Gölge",
+        "80’ler Cel Greni"
+      ]
     },
     {
       "id": "10",
@@ -154,7 +190,11 @@
       "story": "Zifiri karanlık bir derin deniz mağarasında ağırlıksız süzülen yalnız bir dalgıç, elektrik camgöbeği biyolüminesansla nabız gibi atan yarı saydam bir leviathanın sessizce süzülüşünü izler.",
       "dna": "Islak yarı saydam organik yüzeylerde fotogerçekçi yüzey altı saçılımı + katmanlı hacimsel sis + saf camgöbeği/çivit biyolüminesan ışık ve süzülen mikro parçacıklar",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3",
-      "tags": ["Yarı Saydam SSS", "Biyolüminesans", "Hacimsel Uçurum"]
+      "tags": [
+        "Yarı Saydam SSS",
+        "Biyolüminesans",
+        "Hacimsel Uçurum"
+      ]
     },
     {
       "id": "11",
@@ -162,7 +202,11 @@
       "story": "Yağmurlu bir İngiliz çatı katı atölyesinde sıska, kukla yapılı bir saatçi fırçalanmış çelikten kurmalı kuzgunun son anahtarını çevirir; kuzgun aniden kanatlarını açarak çizimleri etrafa saçar.",
       "dna": "Karikatürize sıska kukla oranları ve yontulmuş yüz hatları + kaba yün tüvit, eskimiş ahşap ve fırçalanmış çeliğin dokunsal PBR kontrastı + yumuşak kapalı gün ışığı",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · MiniMax H3 Max",
-      "tags": ["Kukla Oranları", "Tüvit ve Çelik", "Kapalı Gün Işığı"]
+      "tags": [
+        "Kukla Oranları",
+        "Tüvit ve Çelik",
+        "Kapalı Gün Işığı"
+      ]
     },
     {
       "id": "12",
@@ -170,7 +214,11 @@
       "story": "Benekli güneş ışığı altında parlak dövme altın maskeli ve yakut boncuklu bir dansçı merceğe kilitlenir, ardından şiddetle dönerek resimsel yağlıboya bokeh ormanına karşı su damlalarını savurur.",
       "dna": "Mikro detaylı aşırı dokunsal ön plan (ıslak ten, dövme antika altın, mücevher parıltıları) ile serbest empresyonist yağlıboya bokeh çarpışması + huzursuz el kamerası netlik kaydırması",
       "route": "İlk Kare Çapası · MiniMax H3 Max · Kling 4.5 Motion Control · MAGI-2",
-      "tags": ["Mikro Detay Altın", "Yağlıboya Bokeh", "El Kamerası Rack Focus"]
+      "tags": [
+        "Mikro Detay Altın",
+        "Yağlıboya Bokeh",
+        "El Kamerası Rack Focus"
+      ]
     },
     {
       "id": "13",
@@ -178,7 +226,11 @@
       "story": "Kömür karası bir fırtına gecesinde çökmüş otoyol köprüsünde jilet keskinliğinde siyah silüetli bir sürücü camgöbeği alevli motosikleti uçurumdan fırlatırken arkasında kızıl kuru fırça dumanı patlar.",
       "dna": "Uzatılmış köşeli geometri + masif siyah negatif alan silüetleri + elektrik camgöbeği ve alev kızılı kuru fırça guaj 2D ile yarılan koyu mürekkep-petrol zemin",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · Seedance 2.6 · Wan 3.0",
-      "tags": ["Siyah Silüetler", "Camgöbeği/Kızıl Neon", "Kuru Fırça 2D"]
+      "tags": [
+        "Siyah Silüetler",
+        "Camgöbeği/Kızıl Neon",
+        "Kuru Fırça 2D"
+      ]
     },
     {
       "id": "14",
@@ -186,18 +238,22 @@
       "story": "Güneşli retro-pastel bir mutfakta ince uzun uzuvlu, tepkisiz bir ofis çalışanı boş kupasını kaldırdığı anda şık akıllı kahve makinesi üç robotik kol çıkarıp tavana espresso püskürtür.",
       "dna": "Aşırı karikatürize tasarım oyuncak oranları (ince uzuvlar, büyük kafa, ağır göz kapaklı ifadesiz yüz) + pürüzsüz saten vinil ve mat plastik 3D + retro pastel gün ışığı",
       "route": "İlk Kare Çapası · Google Flow Omni 1.2 Flash · RTX 5080 LTX-2.5",
-      "tags": ["Vinil Oyuncak Oranları", "Saten Vinil 3D", "Pastel Hiciv"]
+      "tags": [
+        "Vinil Oyuncak Oranları",
+        "Saten Vinil 3D",
+        "Pastel Hiciv"
+      ]
     }
   ],
   "playbook": {
     "eyebrow": "YAPIM KİTABI · ON DEPARTMAN · YEŞİL IŞIK PROTOKOLÜ V4.0",
     "h1Html": "Yönetmen ve Yapımcı <em>El Kitabı</em>.",
-    "subtitle": "6 orijinal 1080p Love, Death & Robots bölümüyle kalibre edilmiş ve 8 dakikalık tam dinamik bir yapımda doğrulanmış 10 departmanlık yapay zekâ film yönetmenliği ve yürütücü yapımcılık metodolojisi — motivasyon omurgası ile 0 kredilik sesli animatikten En İyi 6 çok modelli yönlendirmeye kadar.",
+    "subtitle": "İlk replikten son mikse sekiz bölüm boyunca örnek planları izleyebilirsiniz.",
     "statDepts": "Departman",
     "statGates": "Yeşil Işık Kapısı",
     "statReady": "Çekime Hazır",
     "tabs": [
-      "TÜMÜ 10",
+      "Tüm bölümler",
       "01 Öykü ve Vuruş",
       "02 Oyuncu ve Sanat",
       "03 Kamera ve Işık",
@@ -214,19 +270,52 @@
       "calloutHtml": "<strong>Kısa Sinemanın Birinci Yasası (v4.0):</strong> Büyük bir kısa film küçültülmüş bir uzun metraj değildir — <code>1 yüksek konseptli kural (Ya şöyle olsaydı)</code> × <code>1 inkâr edilemez karşıt karakter motivasyon omurgası</code> × <code>1 final bilişsel kırılma</code> demektir. Serimi berrak tutun (hiciv/bilimkurgu için 55–80 İngilizce kelime/dk) ki ilk kez izleyen seyirci ilk seferde %100 anlasın.",
       "beatLabel": "SIKIŞTIRILMIŞ ZAMAN ÇİZELGESİ · SANİYE SANİYE VURUŞ ÇUBUĞU (3–8 DK YZ KISA FİLM)",
       "beats": [
-        { "b": "0–10%", "span": "Anında Kanca" },
-        { "b": "10–35%", "span": "Görsel Kural Kurulumu" },
-        { "b": "35–75%", "span": "Tırmanan Dönemeçler (45–90sn)" },
-        { "b": "75–92%", "span": "Ahlaki / Duyusal Doruk" },
-        { "b": "92–100%", "span": "Ters Köşe ve İzlenim" }
+        {
+          "b": "0–10%",
+          "span": "Anında Kanca"
+        },
+        {
+          "b": "10–35%",
+          "span": "Görsel Kural Kurulumu"
+        },
+        {
+          "b": "35–75%",
+          "span": "Tırmanan Dönemeçler (45–90sn)"
+        },
+        {
+          "b": "75–92%",
+          "span": "Ahlaki / Duyusal Doruk"
+        },
+        {
+          "b": "92–100%",
+          "span": "Ters Köşe ve İzlenim"
+        }
       ],
       "cards": [
-        { "title": "Bilişsel Çöküş", "desc": "Seyircinin filmin %85’i boyunca kahramanın algıladığı gerçekliğe güvenmesini sağlayın, ardından finalde yanılsamayı paramparça edin (Beyond the Aquila Rift, Swarm)." },
-        { "title": "Möbius Döngüsü", "desc": "Kovalamaca ve karşı kovalamaca, avcı ile avın yer değiştirdiği kesintisiz kaderci bir döngüye kilitlenir (The Witness)." },
-        { "title": "Klostrofobik Ahlaki İkilem", "desc": "Mühürlü bir alan + ölümcül dış tehdit + ihanet oylaması, tek bir dar mekândan en yüksek insani gerilimi çıkarır (Bad Travelling)." },
-        { "title": "Tanrı Gözü İfadesiz Hiciv", "desc": "İnsan kibrini ve kıyameti minik, mesafeli ya da bürokratik bir bakışla çerçeveleyerek jilet gibi kara komedi üretin (Night of the Mini Dead, ACS)." },
-        { "title": "Varoluşsal Şiirsel Fabl", "desc": "Kötü adam dövüşlerini geri plana atıp kimliği ve hakikati sorgulayan evrimsel bir yolculuğa odaklanın (Zima Blue, The Very Pulse of the Machine)." },
-        { "title": "Diyalogsuz Duyusal / Savaş Kesiti", "desc": "Ham arzuyu yalnızca koreografi ve sesle sürükleyin (Jibaro) ya da izleyiciyi bütün bir evreni sezdiren tek bir vahşi çarpışmanın içine bırakın (Kill Team Kill)." }
+        {
+          "title": "Bilişsel Çöküş",
+          "desc": "Seyircinin filmin %85’i boyunca kahramanın algıladığı gerçekliğe güvenmesini sağlayın, ardından finalde yanılsamayı paramparça edin (Beyond the Aquila Rift, Swarm)."
+        },
+        {
+          "title": "Möbius Döngüsü",
+          "desc": "Kovalamaca ve karşı kovalamaca, avcı ile avın yer değiştirdiği kesintisiz kaderci bir döngüye kilitlenir (The Witness)."
+        },
+        {
+          "title": "Klostrofobik Ahlaki İkilem",
+          "desc": "Mühürlü bir alan + ölümcül dış tehdit + ihanet oylaması, tek bir dar mekândan en yüksek insani gerilimi çıkarır (Bad Travelling)."
+        },
+        {
+          "title": "Tanrı Gözü İfadesiz Hiciv",
+          "desc": "İnsan kibrini ve kıyameti minik, mesafeli ya da bürokratik bir bakışla çerçeveleyerek jilet gibi kara komedi üretin (Night of the Mini Dead, ACS)."
+        },
+        {
+          "title": "Varoluşsal Şiirsel Fabl",
+          "desc": "Kötü adam dövüşlerini geri plana atıp kimliği ve hakikati sorgulayan evrimsel bir yolculuğa odaklanın (Zima Blue, The Very Pulse of the Machine)."
+        },
+        {
+          "title": "Diyalogsuz Duyusal / Savaş Kesiti",
+          "desc": "Ham arzuyu yalnızca koreografi ve sesle sürükleyin (Jibaro) ya da izleyiciyi bütün bir evreni sezdiren tek bir vahşi çarpışmanın içine bırakın (Kill Team Kill)."
+        }
       ]
     },
     "s2": {
@@ -254,13 +343,38 @@
     "s3": {
       "h2Html": "Beş Sinematografi Ekolü × Karanlıkla Boyama <small>Kamera ve Işık</small>",
       "dept": "GÖRÜNTÜ YÖNETMENİ · IŞIK ŞEFİ",
-      "th": ["Kamera Ekolü / Referans", "Temel Mizanpaj Hareketi", "Duygusal ve Anlatısal İşlev", "YZ Kamera Çapası (Kopyalamak için tıklayın)"],
+      "th": [
+        "Kamera Ekolü / Referans",
+        "Temel Mizanpaj Hareketi",
+        "Duygusal ve Anlatısal İşlev",
+        "YZ Kamera Çapası (Kopyalamak için tıklayın)"
+      ],
       "rows": [
-        { "title": "1. İçgüdüsel El Kamerası Kaosu", "action": "Kamçı panlar, düzensiz yaklaşmalar, Dutch eğimi, yakın parkur takibi, odak nefes alması", "mood": "Kaygı, klostrofobi, panik ve duyusal aşırı yüklenme tetikler" },
-        { "title": "2. Cerrahi Mekân Mizanpajı", "action": "Kontrollü yavaş şaryo yaklaşması, sıkı 180° aksı, kesin oyuncu noktaları, boğucu yakın planlar", "mood": "Psikolojik satrancı ve kaçınılmaz dehşeti artırmak için iç mekân coğrafyasını kilitler" },
-        { "title": "3. Geometrik Zen Simetrisi", "action": "Merkezi simetri, temiz mimari çizgiler, yavaş yatay pan, yavaşlayan ritim", "mood": "Kader, yalnızlık, varoluşsal tefekkür ve sessiz anıtsal ölçek" },
-        { "title": "4. Tilt-Shift Tanrı Gözü", "action": "Kilitli yüksek tepe açısı, aşırı makro bokeh, evrene doğru sonsuz final geri çekilişi", "mood": "İnsan önemsizliğiyle yukarıdan alay eden absürt kara mizah" },
-        { "title": "5. Kinetik Aksiyon Gösterisi", "action": "Sıkı omuz üstü takip, dev ölçek için alt açı, darbe anlarında hız rampalı kesmeler", "mood": "Sert fiziksel kinetik güç ve devasa ölçek baskısı" }
+        {
+          "title": "1. İçgüdüsel El Kamerası Kaosu",
+          "action": "Kamçı panlar, düzensiz yaklaşmalar, Dutch eğimi, yakın parkur takibi, odak nefes alması",
+          "mood": "Kaygı, klostrofobi, panik ve duyusal aşırı yüklenme tetikler"
+        },
+        {
+          "title": "2. Cerrahi Mekân Mizanpajı",
+          "action": "Kontrollü yavaş şaryo yaklaşması, sıkı 180° aksı, kesin oyuncu noktaları, boğucu yakın planlar",
+          "mood": "Psikolojik satrancı ve kaçınılmaz dehşeti artırmak için iç mekân coğrafyasını kilitler"
+        },
+        {
+          "title": "3. Geometrik Zen Simetrisi",
+          "action": "Merkezi simetri, temiz mimari çizgiler, yavaş yatay pan, yavaşlayan ritim",
+          "mood": "Kader, yalnızlık, varoluşsal tefekkür ve sessiz anıtsal ölçek"
+        },
+        {
+          "title": "4. Tilt-Shift Tanrı Gözü",
+          "action": "Kilitli yüksek tepe açısı, aşırı makro bokeh, evrene doğru sonsuz final geri çekilişi",
+          "mood": "İnsan önemsizliğiyle yukarıdan alay eden absürt kara mizah"
+        },
+        {
+          "title": "5. Kinetik Aksiyon Gösterisi",
+          "action": "Sıkı omuz üstü takip, dev ölçek için alt açı, darbe anlarında hız rampalı kesmeler",
+          "mood": "Sert fiziksel kinetik güç ve devasa ölçek baskısı"
+        }
       ],
       "cards": [
         {
@@ -284,44 +398,110 @@
       "h2Html": "Kurgu Ritmi ve ‘YZ Slayt Gösterisi’ Hissini Öldüren 3 Sinema Tekniği <small>Kurgu ve Ritim</small>",
       "dept": "POST PRODÜKSİYON · KURGU",
       "cards": [
-        { "title": "J-Cut / L-Cut Ses Köprüleri", "descHtml": "Sonraki planın atmosferini, ayak seslerini veya repliğini görüntü kesmesinden <strong>8–24 kare</strong> önce başlatın (J-Cut) ya da konuşma kuyruğunu dinleyici tepkisine taşıyın (L-Cut) — parçalı YZ klip dikişlerini anında siler." },
-        { "title": "1 Saniyelik Detay Plan Kurtarması", "descHtml": "İki YZ planı arasında hafif bir poz sıçraması olduğunda araya <strong>1–1,5 saniyelik yakın plan detay</strong> (sıkılmış yumruk, yanıp sönen gösterge, göz seğirmesi) kesin; izleyicinin beyni devamlılığı kusursuzca tamamlar." },
-        { "title": "Değişken Uzunluklu Nefes Alan Dalga", "descHtml": "Her kesmeyi asla 8sn veya 12sn’ye kilitlemeyin! <strong>2–5sn temel diyalog katmanı</strong> (planların %50–70’i), 0,8–2sn hızlı kriz kesmeleri ve espri ya da darbeden hemen önce kasıtlı <strong>10–24 kare ifadesiz sessizlikler</strong> kurun." }
+        {
+          "title": "J-Cut / L-Cut Ses Köprüleri",
+          "descHtml": "Sonraki planın atmosferini, ayak seslerini veya repliğini görüntü kesmesinden <strong>8–24 kare</strong> önce başlatın (J-Cut) ya da konuşma kuyruğunu dinleyici tepkisine taşıyın (L-Cut) — parçalı YZ klip dikişlerini anında siler."
+        },
+        {
+          "title": "1 Saniyelik Detay Plan Kurtarması",
+          "descHtml": "İki YZ planı arasında hafif bir poz sıçraması olduğunda araya <strong>1–1,5 saniyelik yakın plan detay</strong> (sıkılmış yumruk, yanıp sönen gösterge, göz seğirmesi) kesin; izleyicinin beyni devamlılığı kusursuzca tamamlar."
+        },
+        {
+          "title": "Değişken Uzunluklu Nefes Alan Dalga",
+          "descHtml": "Her kesmeyi asla 8sn veya 12sn’ye kilitlemeyin! <strong>2–5sn temel diyalog katmanı</strong> (planların %50–70’i), 0,8–2sn hızlı kriz kesmeleri ve espri ya da darbeden hemen önce kasıtlı <strong>10–24 kare ifadesiz sessizlikler</strong> kurun."
+        }
       ]
     },
     "s5": {
       "h2Html": "Ses Tasarımı, Foley ve Ölçülü Müzik (Sinemanın %50’si) <small>Dört Katmanlı Ses Miksi</small>",
       "dept": "SES TASARIMI · BESTECİ",
       "tracks": [
-        { "name": "Kesintisiz Mekân Atmosferi", "desc": "Yağmur, gıcırdayan gemi gövdesi, düşük klima uğultusu, derin uzay alt titreşimi — mekân ölçeğini ve havasını tanımlar.", "ruleHtml": "<strong>Demir Yasa:</strong> kesmeler boyunca kesintisiz akmalıdır; plan sınırlarında asla düşmez veya sıfırlanmaz." },
-        { "name": "Aşırı Dokunsal Yakın Foley", "desc": "Kumaş hışırtısı, metal sürtünmesi, çakıl adımları, nefesler, servo vızıltıları — piksellere fiziksel ağırlık kazandırır.", "ruleHtml": "<strong>Demir Yasa:</strong> görseller ne kadar stilizeyse foley o kadar fiziksel olarak gerçekçi olmalıdır." },
-        { "name": "Öznel Psikolojik Ses", "desc": "Tiz kulak çınlaması, boğuk kalp atışı, su altı boğuk filtresi, <strong>ani tam kanal ses kesintisi</strong>.", "ruleHtml": "<strong>Gizli Silah:</strong> Jibaro tarzı öznel ses ilkel sinirlere her diyalogdan daha hızlı vurur." },
-        { "name": "Ölçülü Müzik + %30–45 Sessizlik", "desc": "Sürenin %30–45’ini tam sıfır-örnek sessizlikte bırakan açık <code>no_score</code> pencereleri + STFT 1,8–4,5kHz konuşma netliği bastırması.", "ruleHtml": "<strong>Demir Yasa:</strong> video klipler içinde YZ arka plan müziğini yasaklayın; önce daima Müziksiz Kaba Miksi onaylayın." }
+        {
+          "name": "Kesintisiz Mekân Atmosferi",
+          "desc": "Yağmur, gıcırdayan gemi gövdesi, düşük klima uğultusu, derin uzay alt titreşimi — mekân ölçeğini ve havasını tanımlar.",
+          "ruleHtml": "<strong>Demir Yasa:</strong> kesmeler boyunca kesintisiz akmalıdır; plan sınırlarında asla düşmez veya sıfırlanmaz."
+        },
+        {
+          "name": "Aşırı Dokunsal Yakın Foley",
+          "desc": "Kumaş hışırtısı, metal sürtünmesi, çakıl adımları, nefesler, servo vızıltıları — piksellere fiziksel ağırlık kazandırır.",
+          "ruleHtml": "<strong>Demir Yasa:</strong> görseller ne kadar stilizeyse foley o kadar fiziksel olarak gerçekçi olmalıdır."
+        },
+        {
+          "name": "Öznel Psikolojik Ses",
+          "desc": "Tiz kulak çınlaması, boğuk kalp atışı, su altı boğuk filtresi, <strong>ani tam kanal ses kesintisi</strong>.",
+          "ruleHtml": "<strong>Gizli Silah:</strong> Jibaro tarzı öznel ses ilkel sinirlere her diyalogdan daha hızlı vurur."
+        },
+        {
+          "name": "Ölçülü Müzik + %30–45 Sessizlik",
+          "desc": "Sürenin %30–45’ini tam sıfır-örnek sessizlikte bırakan açık <code>no_score</code> pencereleri + STFT 1,8–4,5kHz konuşma netliği bastırması.",
+          "ruleHtml": "<strong>Demir Yasa:</strong> video klipler içinde YZ arka plan müziğini yasaklayın; önce daima Müziksiz Kaba Miksi onaylayın."
+        }
       ]
     },
     "s6": {
       "h2Html": "Oyunculuk Yönetimi ve Tek Plan Eylem Bütçesi <small>Performans ve Kadans</small>",
       "dept": "YÖNETMENLİK · ANİMASYON",
       "cards": [
-        { "title": "Mikro İfadeler Bağırmayı Yener", "descHtml": "Kaçırılan bakışlar, göz kırpma zamanlaması, yutkunulan nefes, gerilen omuzlar — ölçülü mikro oyunculuk yüksek sadakat ve sinematik ağırlıkla üretilirken bağıran yüzler geometriyi kolayca bozar." },
-        { "title": "Komedi İçin Duraklama ve Basamaklı Kadans", "descHtml": "Hicivli komedi etkisini ikiye katlamak için <strong>0,5sn ifadesiz bekleyiş (Comedic Beat)</strong> ve basamaklı animasyon kadansı (<code>12fps stepped</code> / <code>stop-motion</code>) kullanın." },
-        { "title": "1 Ana Eylem + 1 Mikro Dönüş", "descHtml": "Her 5–10sn YZ planına en fazla <strong>1 net fiziksel eylem + 1 bakış/ifade dönüşü</strong> verin. Tek klibe asla 3 büyük eylem sıkıştırmayın — karmaşık sahneleri akıllı kurguyla çözün." }
+        {
+          "title": "Mikro İfadeler Bağırmayı Yener",
+          "descHtml": "Kaçırılan bakışlar, göz kırpma zamanlaması, yutkunulan nefes, gerilen omuzlar — ölçülü mikro oyunculuk yüksek sadakat ve sinematik ağırlıkla üretilirken bağıran yüzler geometriyi kolayca bozar."
+        },
+        {
+          "title": "Komedi İçin Duraklama ve Basamaklı Kadans",
+          "descHtml": "Hicivli komedi etkisini ikiye katlamak için <strong>0,5sn ifadesiz bekleyiş (Comedic Beat)</strong> ve basamaklı animasyon kadansı (<code>12fps stepped</code> / <code>stop-motion</code>) kullanın."
+        },
+        {
+          "title": "1 Ana Eylem + 1 Mikro Dönüş",
+          "descHtml": "Her 5–10sn YZ planına en fazla <strong>1 net fiziksel eylem + 1 bakış/ifade dönüşü</strong> verin. Tek klibe asla 3 büyük eylem sıkıştırmayın — karmaşık sahneleri akıllı kurguyla çözün."
+        }
       ]
     },
     "s7": {
       "h2Html": "Yürütücü Yapımcı: En İyi 6 Çok Modelli S/A/B Yönlendirme ve 4 Yeşil Işık Kapısı <small>Hat v4.0</small>",
       "dept": "YAPIMCILIK · HAT YÖNLENDİRMESİ",
-      "th": ["Plan Katmanı", "Pay", "Plan Türleri", "En İyi 6 YZ Video Motoru Yönlendirmesi"],
+      "th": [
+        "Plan Katmanı",
+        "Pay",
+        "Plan Türleri",
+        "En İyi 6 YZ Video Motoru Yönlendirmesi"
+      ],
       "rows": [
-        { "tier": "S-Tier Hero", "share": "15–20%", "shots": "Açılış kancası, ana yakın planlar, dudak senkronlu diyalog, 15–30sn çok kesmeli doruk, karmaşık fizik", "routeHtml": "İlk Kare Çapası + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30sn) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>" },
-        { "tier": "A-Tier Narrative", "share": "50–55%", "shots": "Temel karakter diyalogları, orta ikili planlar, gerekçeli öykü vuruşları", "routeHtml": "Onaylı 16:9 Storyboard İlk Kare Çapası + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, %5.56–%6.90 tekrar) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>" },
-        { "tier": "B-Tier Inserts", "share": "25–30%", "shots": "Kurucu planlar, el/nesne detayları, atmosfer köprüleri", "routeHtml": "<strong>Wan 3.0 / 2.7</strong> Bulut veya <strong>RTX 5080 Yerel ComfyUI</strong> (sıfır marjinal kredi maliyetiyle <code>Wan 2.2</code> / <code>LTX-2.5</code>)" }
+        {
+          "tier": "S-Tier Hero",
+          "share": "15–20%",
+          "shots": "Açılış kancası, ana yakın planlar, dudak senkronlu diyalog, 15–30sn çok kesmeli doruk, karmaşık fizik",
+          "routeHtml": "İlk Kare Çapası + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30sn) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>"
+        },
+        {
+          "tier": "A-Tier Narrative",
+          "share": "50–55%",
+          "shots": "Temel karakter diyalogları, orta ikili planlar, gerekçeli öykü vuruşları",
+          "routeHtml": "Onaylı 16:9 Storyboard İlk Kare Çapası + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, %5.56–%6.90 tekrar) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>"
+        },
+        {
+          "tier": "B-Tier Inserts",
+          "share": "25–30%",
+          "shots": "Kurucu planlar, el/nesne detayları, atmosfer köprüleri",
+          "routeHtml": "<strong>Wan 3.0 / 2.7</strong> Bulut veya <strong>RTX 5080 Yerel ComfyUI</strong> (sıfır marjinal kredi maliyetiyle <code>Wan 2.2</code> / <code>LTX-2.5</code>)"
+        }
       ],
       "gates": [
-        { "title": "0 Kredilik Sesli Animatik", "descHtml": "<strong>0 video kredisi</strong> ile 16–20 adet 4K storyboard + tam VoxCPM2 İngilizce sesler + temiz çift dilli altyazılar üretin. Tek bir video kredisi harcamadan öykünün %100 anlaşıldığını kanıtlayın!" },
-        { "title": "İlk Kare 3 Planlık Look-Dev", "descHtml": "Sıfır 3D kayma, temiz foley ve düşük tekrar oranını doğrulamak için seçtiğiniz video motorunda 3 ardışık storyboard’u (bir ışık değişimi dâhil) çapalayın." },
-        { "title": "SHA-256 ve Görsel/Ses QC", "descHtml": "Planlar arası SHA-256 kopya korumasını, tam kare sayılarını, 40 planlık kontak baskı görsel denetimini ve saf foley ses kontrollerini zorunlu kılın." },
-        { "title": "Müziksiz Miks → 4 Durumlu Master", "descHtml": "Önce Müziksiz Kaba Miksi onaylayın, ardından tek kodlamayla 24fps/48kHz PCM master’ı Clean, Bilingual, No-Score ve <code>&lt;50MB</code> Preview + SRT’ler + Stem’ler hâlinde çıkarın." }
+        {
+          "title": "0 Kredilik Sesli Animatik",
+          "descHtml": "<strong>0 video kredisi</strong> ile 16–20 adet 4K storyboard + tam VoxCPM2 İngilizce sesler + temiz çift dilli altyazılar üretin. Tek bir video kredisi harcamadan öykünün %100 anlaşıldığını kanıtlayın!"
+        },
+        {
+          "title": "İlk Kare 3 Planlık Look-Dev",
+          "descHtml": "Sıfır 3D kayma, temiz foley ve düşük tekrar oranını doğrulamak için seçtiğiniz video motorunda 3 ardışık storyboard’u (bir ışık değişimi dâhil) çapalayın."
+        },
+        {
+          "title": "SHA-256 ve Görsel/Ses QC",
+          "descHtml": "Planlar arası SHA-256 kopya korumasını, tam kare sayılarını, 40 planlık kontak baskı görsel denetimini ve saf foley ses kontrollerini zorunlu kılın."
+        },
+        {
+          "title": "Müziksiz Miks → 4 Durumlu Master",
+          "descHtml": "Önce Müziksiz Kaba Miksi onaylayın, ardından tek kodlamayla 24fps/48kHz PCM master’ı Clean, Bilingual, No-Score ve <code>&lt;50MB</code> Preview + SRT’ler + Stem’ler hâlinde çıkarın."
+        }
       ]
     },
     "s8": {
@@ -345,53 +525,141 @@
   "pipeline": {
     "eyebrow": "UÇTAN UCA YZ KISA FİLM STÜDYOSU · HAT V4.0 · EN İYİ 6 VİDEO MODELİ · SESLİ ANİMATİK KAPISI",
     "h1Html": "Senaryodan <em>1080p Master</em>’a.",
-    "subtitleHtml": "<code>google-flow-cinema-pipeline v4.0</code> Çok Modelli İlk Kare Çapası Sürümü — 6 orijinal 1080p bölümle adli kalibrasyon (24fps/48kHz PCM tek kodlamalı mastering, STFT netlik bastırması, %30–45 sıfır-örnek <code>no_score</code> sessizlik) ve 8 dakikalık <em>The Quiet Handshake</em> v5.0 filmimizdeki atılımlar üzerine kurulu: <strong>0 kredilik Sesli Animatik Kapısı</strong>, <strong>Storyboard İlk Kare Çapalama (%5.56–%6.90 tekrar)</strong>, <strong>En İyi 6 Amiral Gemisi Video Modeli Adaptörü</strong> (Veo/Flow · Seedance 2.6 · MiniMax H3 · MAGI-2 · Kling 4.5 · Wan 3.0), kare kayıpsız otomatik geri dönüşlü büyütme ve 12/12 otomatik regresyon testi.",
+    "subtitleHtml": "Beş Yıldız’ı öykü panosundan perdeye kadar izleyin. Kurguyu görün, beş perdelik müziği dinleyin ve karakterlerle dekoru inceleyin.",
     "openSkillBtn": "Hat v4.0 SKILL.md’yi Oku",
-    "inspectStyle06Btn": "Stil 06 Makarasını İncele →",
+    "inspectStyle06Btn": "Stil 06 Makarasını İncele",
     "videoBarLeft": "KISA FİLM ÖZET MAKARASI · 73SN · 720P FASTSTART",
     "videoBarRight": "VOXCPM2 İNGİLİZCE DUBLAJ + ÇİFT DİLLİ ALTYAZI + 5 PERDELİK MÜZİK",
     "caseEyebrow": "KISA FİLM VAKA ÇALIŞMASI · STİL 06 PBR 3D",
     "caseSubTitle": "Five Stars",
     "caseSynopsis": "İnsanlığın yok oluşundan 300 yıl sonra iki vintage arkeoloji robotu kıyametten 17 saniye önce sipariş edilmiş fosilleşmiş bir bubble tea bardağını tarar — beş yıldızlı bir yorum olmadan açılmayı reddeden güneş enerjili dükkân kilidini tetikler, tek bacaklı bir kuryeyi çağırır ve insanlığın en şefkatli, en absürt son gerçeğini açığa çıkarır.",
     "specs": [
-      { "k": "Tam Master", "v": "5dk 41sn (v3 Cut) · 1080p24" },
-      { "k": "Ses Motoru", "v": "VoxCPM2-4bit MLX (6 Rol)" },
-      { "k": "Video Motorları", "v": "Flow Omni + En İyi 6 Adaptör" },
-      { "k": "Müzik ve Miks", "v": "Flow Music 5 Perde · -16 LUFS" }
+      {
+        "k": "Tam Master",
+        "v": "5dk 41sn (v3 Cut) · 1080p24"
+      },
+      {
+        "k": "Ses Motoru",
+        "v": "VoxCPM2-4bit MLX (6 Rol)"
+      },
+      {
+        "k": "Video Motorları",
+        "v": "Flow Omni + En İyi 6 Adaptör"
+      },
+      {
+        "k": "Müzik ve Miks",
+        "v": "Flow Music 5 Perde · -16 LUFS"
+      }
     ],
-    "whyZeroDriftHtml": "<strong style=\"color:var(--parchment)\">Neden Sıfır Kayma:</strong> Video üretimi saf diyetetik foley’e kilitlenir (Sıfır Konuşma / Sıfır BGM), tüm İngilizce diyaloglar karakter bazlı EQ ile içerik adresli yerel VoxCPM2 MLX üzerinden işlenir; STFT netlik bastırması, açık %36 sıfır-örnek müzik sessizliği ve temiz konturlu Swift altyazılarıyla 48kHz PCM’de mikslenir.",
+    "whyZeroDriftHtml": "<strong>Neden Sıfır Kayma:</strong> Video üretimi saf diyetetik foley’e kilitlenir (Sıfır Konuşma / Sıfır BGM), tüm İngilizce diyaloglar karakter bazlı EQ ile içerik adresli yerel VoxCPM2 MLX üzerinden işlenir; STFT netlik bastırması, açık %36 sıfır-örnek müzik sessizliği ve temiz konturlu Swift altyazılarıyla 48kHz PCM’de mikslenir.",
     "phasesH2Html": "Çok Modelli Üretim Hattı <em>v4.0</em>",
     "phasesSpan": "0 KREDİLİK SESLİ ANİMATİK · EN İYİ 6 AMİRAL GEMİSİ VİDEO MODELİ · 12/12 REGRESYON DOĞRULANDI",
     "phases": [
-      { "num": "FAZ 01 · OMURGA VE ANİMATİK", "title": "Motivasyon Omurgası + 0 Kredilik Sesli Animatik Kapısı", "descHtml": "Karşıt karakterin motivasyon omurgasını ve net diyalog yoğunluğunu (55–80 kelime/dk) kilitleyin; ardından 0 video kredisiyle 16–20 adet 4K storyboard + tam VoxCPM2 ses + çift dilli altyazı üretip çekim öncesi öyküyü %100 netleştirin." },
-      { "num": "FAZ 02 · İLK KARE ÇAPASI", "title": "Marka Paleti Kilidi ve 3 Planlık Look-Dev Testi", "descHtml": "Onaylı 16:9 storyboard’ları doğrudan video ilk kare çapası olarak verin, yaratıcı tekrar oranlarını %11,1’den <code>5.56%–6.90%</code> düzeyine indirin; hex paletlerini kilitleyin ve 3 planlık ışık değişimi stres testini geçin." },
-      { "num": "FAZ 03 · VOXCPM2 MLX", "title": "İçerik Adresli Çok Sesli Dublaj", "descHtml": "<code>VoxCPM2-4bit</code> MLX dry/wet ayrımı fısıltıdan çığlığa doğal dinamiği tam <code>1.0000×</code> hızında korur; SHA-256 önbellek anahtarları herhangi bir metin veya EQ düzenlemesinde otomatik olarak yenilenir." },
-      { "num": "FAZ 04 · EN İYİ 6 VİDEO MOTORU", "title": "En İyi 6 Amiral Gemisi Adaptörü + Tekilleştirmeli Toplu Üretim", "descHtml": "Veo/Flow (<code>/video</code> + ana ızgara filtresi), Seedance 2.6 (zamanlı <code>@Image1</code> vuruşları), MiniMax H3/H3 Max (2K 12-ref), MAGI-2 (480B · 4–30sn 20-ref + 25→24fps uyumu), Kling 4.5/O3 ve Wan 3.0 (artı yerel RTX 5080) için planlar arası SHA-256 tekilleştirmeli yerel destek." },
-      { "num": "FAZ 05 · 5 PERDELİK MÜZİK", "title": "Flow Music Sıkı İndirme Olayı Yakalama", "descHtml": "Yalıtılmış TaskSpace, doğrulanmış <code>Instrumental</code> anahtarı, saf tarayıcı indirme olayı kaydı (İndirilenler klasörü tahmini sıfır), tam 48kHz stereo ön işlemeye kilitli." },
-      { "num": "FAZ 06 · KAYIPSIZ BÜYÜTME", "title": "Çok Profilli 1080p Büyütme + Otomatik Geri Dönüş", "descHtml": "<code>lanczos</code>, <code>anime4k_light</code> ve <code>anime4k_full</code> destekler; <code>mpv</code> tek 1 kare bile düşürürse (örn. 264→263) otomatik olarak BT.709 etiketli tam kare koruyan <code>lanczos</code>’a döner." },
-      { "num": "FAZ 07 · 4 DURUMLU TESLİMAT", "title": "Temiz Konturlu Çift Dilli Altyazı ve 4 Durumlu Teslimat", "descHtml": "Standart 4 durumlu paket: Clean 1080p Master + Temiz Konturlu Gömülü Master (<code>min_gap ≥ 2f</code>) + Müziksiz Kaba Miks + <code>&lt;50MB</code> yüksek SSIM 720p önizleme ve 3 harici SRT." },
-      { "num": "FAZ 08 · PCM MASTER", "title": "Tek Kodlamalı Master ve STFT Netlik Bastırması", "descHtml": "48kHz PCM 6 stem dışa aktarır; STFT 1,8–4,5kHz konuşma netliği bastırması, %30–45 sıfır-örnek <code>no_score</code> sessizlik, iki geçişli <code>loudnorm</code> tek AAC kodlama ve 12/12 otomatik test koruması." }
+      {
+        "num": "FAZ 01 · OMURGA VE ANİMATİK",
+        "title": "Motivasyon Omurgası + 0 Kredilik Sesli Animatik Kapısı",
+        "descHtml": "Karşıt karakterin motivasyon omurgasını ve net diyalog yoğunluğunu (55–80 kelime/dk) kilitleyin; ardından 0 video kredisiyle 16–20 adet 4K storyboard + tam VoxCPM2 ses + çift dilli altyazı üretip çekim öncesi öyküyü %100 netleştirin."
+      },
+      {
+        "num": "FAZ 02 · İLK KARE ÇAPASI",
+        "title": "Marka Paleti Kilidi ve 3 Planlık Look-Dev Testi",
+        "descHtml": "Onaylı 16:9 storyboard’ları doğrudan video ilk kare çapası olarak verin, yaratıcı tekrar oranlarını %11,1’den <code>5.56%–6.90%</code> düzeyine indirin; hex paletlerini kilitleyin ve 3 planlık ışık değişimi stres testini geçin."
+      },
+      {
+        "num": "FAZ 03 · VOXCPM2 MLX",
+        "title": "İçerik Adresli Çok Sesli Dublaj",
+        "descHtml": "<code>VoxCPM2-4bit</code> MLX dry/wet ayrımı fısıltıdan çığlığa doğal dinamiği tam <code>1.0000×</code> hızında korur; SHA-256 önbellek anahtarları herhangi bir metin veya EQ düzenlemesinde otomatik olarak yenilenir."
+      },
+      {
+        "num": "FAZ 04 · EN İYİ 6 VİDEO MOTORU",
+        "title": "En İyi 6 Amiral Gemisi Adaptörü + Tekilleştirmeli Toplu Üretim",
+        "descHtml": "Veo/Flow (<code>/video</code> + ana ızgara filtresi), Seedance 2.6 (zamanlı <code>@Image1</code> vuruşları), MiniMax H3/H3 Max (2K 12-ref), MAGI-2 (480B · 4–30sn 20-ref + 25→24fps uyumu), Kling 4.5/O3 ve Wan 3.0 (artı yerel RTX 5080) için planlar arası SHA-256 tekilleştirmeli yerel destek."
+      },
+      {
+        "num": "FAZ 05 · 5 PERDELİK MÜZİK",
+        "title": "Flow Music Sıkı İndirme Olayı Yakalama",
+        "descHtml": "Yalıtılmış TaskSpace, doğrulanmış <code>Instrumental</code> anahtarı, saf tarayıcı indirme olayı kaydı (İndirilenler klasörü tahmini sıfır), tam 48kHz stereo ön işlemeye kilitli."
+      },
+      {
+        "num": "FAZ 06 · KAYIPSIZ BÜYÜTME",
+        "title": "Çok Profilli 1080p Büyütme + Otomatik Geri Dönüş",
+        "descHtml": "<code>lanczos</code>, <code>anime4k_light</code> ve <code>anime4k_full</code> destekler; <code>mpv</code> tek 1 kare bile düşürürse (örn. 264→263) otomatik olarak BT.709 etiketli tam kare koruyan <code>lanczos</code>’a döner."
+      },
+      {
+        "num": "FAZ 07 · 4 DURUMLU TESLİMAT",
+        "title": "Temiz Konturlu Çift Dilli Altyazı ve 4 Durumlu Teslimat",
+        "descHtml": "Standart 4 durumlu paket: Clean 1080p Master + Temiz Konturlu Gömülü Master (<code>min_gap ≥ 2f</code>) + Müziksiz Kaba Miks + <code>&lt;50MB</code> yüksek SSIM 720p önizleme ve 3 harici SRT."
+      },
+      {
+        "num": "FAZ 08 · PCM MASTER",
+        "title": "Tek Kodlamalı Master ve STFT Netlik Bastırması",
+        "descHtml": "48kHz PCM 6 stem dışa aktarır; STFT 1,8–4,5kHz konuşma netliği bastırması, %30–45 sıfır-örnek <code>no_score</code> sessizlik, iki geçişli <code>loudnorm</code> tek AAC kodlama ve 12/12 otomatik test koruması."
+      }
     ],
-    "scoresH2": "Özel 5 Perdelik Müzik Önizlemesi",
+    "scoresH2": "Beş perdede müzik",
     "scoresSpan": "GOOGLE FLOW MUSIC · SAF ENSTRÜMANTAL",
     "scores": [
-      { "num": "PERDE I · SİPARİŞ #0404", "title": "Gerilimli Pizzicato Caz", "desc": "Do Majör · 104 BPM · Pizzicato yaylılar, ksilofon, klarnet" },
-      { "num": "PERDE II · MEMNUNİYET", "title": "Hicivli Bossa Nova", "desc": "Fa Majör · 118 BPM · Asansör cazı × surdinli trompet" },
-      { "num": "PERDE III · DÖRT YILDIZ", "title": "Çılgın Big-Band Kovalamacası", "desc": "Re Minör · 146 BPM · Koşan ksilofon × senkoplu bakır nefesliler" },
-      { "num": "PERDE IV · SON 17SN", "title": "Solo Keçe Piyano ve Çello", "desc": "La Minör · 68 BPM · Samimi keçe piyano × lirik çello" },
-      { "num": "PERDE V · BEŞ YILDIZ", "title": "Sıcak Yaylılardan Şakacı Finale", "desc": "Sol Majör · 92 BPM · Akustik gitar ve yaylılar × muzip bakır nefesliler" }
+      {
+        "num": "PERDE I · SİPARİŞ #0404",
+        "title": "Gerilimli Pizzicato Caz",
+        "desc": "Do Majör · 104 BPM · Pizzicato yaylılar, ksilofon, klarnet"
+      },
+      {
+        "num": "PERDE II · MEMNUNİYET",
+        "title": "Hicivli Bossa Nova",
+        "desc": "Fa Majör · 118 BPM · Asansör cazı × surdinli trompet"
+      },
+      {
+        "num": "PERDE III · DÖRT YILDIZ",
+        "title": "Çılgın Big-Band Kovalamacası",
+        "desc": "Re Minör · 146 BPM · Koşan ksilofon × senkoplu bakır nefesliler"
+      },
+      {
+        "num": "PERDE IV · SON 17SN",
+        "title": "Solo Keçe Piyano ve Çello",
+        "desc": "La Minör · 68 BPM · Samimi keçe piyano × lirik çello"
+      },
+      {
+        "num": "PERDE V · BEŞ YILDIZ",
+        "title": "Sıcak Yaylılardan Şakacı Finale",
+        "desc": "Sol Majör · 92 BPM · Akustik gitar ve yaylılar × muzip bakır nefesliler"
+      }
     ],
-    "platesH2": "Karakter Kilit Sayfaları, 1080p Kareler ve 40 Planlık QC Izgarası",
+    "platesH2": "Karakterler ve dekor",
     "platesSpan": "KARANLIK ODADA İNCELEMEK İÇİN HERHANGİ BİR LEVHAYA TIKLAYIN",
     "thumbs": [
-      { "cap": "KAR · K-04 Küratör", "modalCap": "KARAKTER KİLİDİ · K-04 (Nane Yeşili İngiliz Arkeoloji Küratörü)" },
-      { "cap": "KAR · B-99 Huysuz", "modalCap": "KARAKTER KİLİDİ · B-99 (Krem-Turuncu Mikrodalga Yardımcı)" },
-      { "cap": "KAR · R-07 Kurye", "modalCap": "KARAKTER KİLİDİ · R-07 (Parlak Sarı Tek Bacaklı Kurye)" },
-      { "cap": "SET · Harabe Boba Dükkânı", "modalCap": "SET KİLİDİ · Sarmaşık Kaplı Kıyamet Sonrası Boba Dükkânı (Ana Set)" },
-      { "cap": "SET · Pastel Harabe Sokak", "modalCap": "SET KİLİDİ · Kıyamet Sonrası Pastel Ticaret Sokağı (Final Açılımı)" },
-      { "cap": "1080P KARE · PERDE I Tarama", "modalCap": "1080P MASTER · PERDE I S02 (Fosilleşmiş Boba Lazer Taraması + Temiz Çift Dilli Altyazı)" },
-      { "cap": "1080P KARE · PERDE IV 17sn", "modalCap": "1080P MASTER · PERDE IV S29 (Son 17 Saniye Sipariş Notu Hologramı)" },
-      { "cap": "1080P KARE · PERDE V Ters Köşe", "modalCap": "1080P MASTER · PERDE V S39 (47 Ortak Dükkân Otomatik Yenileme Final Ters Köşesi)" }
+      {
+        "cap": "KAR · K-04 Küratör",
+        "modalCap": "KARAKTER KİLİDİ · K-04 (Nane Yeşili İngiliz Arkeoloji Küratörü)"
+      },
+      {
+        "cap": "KAR · B-99 Huysuz",
+        "modalCap": "KARAKTER KİLİDİ · B-99 (Krem-Turuncu Mikrodalga Yardımcı)"
+      },
+      {
+        "cap": "KAR · R-07 Kurye",
+        "modalCap": "KARAKTER KİLİDİ · R-07 (Parlak Sarı Tek Bacaklı Kurye)"
+      },
+      {
+        "cap": "SET · Harabe Boba Dükkânı",
+        "modalCap": "SET KİLİDİ · Sarmaşık Kaplı Kıyamet Sonrası Boba Dükkânı (Ana Set)"
+      },
+      {
+        "cap": "SET · Pastel Harabe Sokak",
+        "modalCap": "SET KİLİDİ · Kıyamet Sonrası Pastel Ticaret Sokağı (Final Açılımı)"
+      },
+      {
+        "cap": "PERDE I Tarama",
+        "modalCap": "PERDE I S02 (Fosilleşmiş Boba Lazer Taraması + Temiz Çift Dilli Altyazı)"
+      },
+      {
+        "cap": "PERDE IV 17sn",
+        "modalCap": "PERDE IV S29 (Son 17 Saniye Sipariş Notu Hologramı)"
+      },
+      {
+        "cap": "PERDE V Ters Köşe",
+        "modalCap": "PERDE V S39 (47 Ortak Dükkân Otomatik Yenileme Final Ters Köşesi)"
+      }
     ],
     "qcCaption": "40 PLANLIK GÖRSEL QC KONTAK BASKI (S01–S40 TAM KARE DENETİMİ · SIFIR KARAKTER KAYMASI)",
     "qcModalCap": "TAM 40 PLANLIK GÖRSEL QC KONTAK BASKI · S01—S40 SIFIR KARAKTER/STİL KAYMASI",
@@ -400,7 +668,7 @@
   "modals": {
     "prev": "← ÖNCEKİ",
     "next": "SONRAKİ →",
-    "close": "ESC · KAPAT",
+    "close": "KAPAT",
     "darkroomTitleTpl": "KARANLIK ODA İNCELEYİCİ · MAKARA {id} / 14 · {title}",
     "label8sStory": "8sn Öykü",
     "labelVisualDna": "Görsel DNA",
@@ -409,7 +677,7 @@
     "copyEnBtn": "İngilizce İstemi Kopyala",
     "showreelTitle": "ANTOLOJİ SALONU · TAM 14 STİLLİK SHOWREEL (113 SANİYE · 48KHZ STEREO)",
     "showreelDesc": "Tüm 14 saf görsel stil × 8 saniyelik çift kilitli gösterim makaraları sırayla derlendi (01 → 14), ses yüksekliği -16 LUFS’a eşitlendi.",
-    "skillTitle": "AJAN YETENEK KASASI · V4.0 ÇOK MODELLİ PAKET",
+    "skillTitle": "Beceri kitaplığı",
     "skillTabs": {
       "styles": "01 · Görsel Stiller v4.0",
       "playbook": "02 · Yönetmen El Kitabı v4.0",
@@ -451,5 +719,401 @@
     "loadedReelTpl": "MAKARA {id} YÜKLENDİ · {title}",
     "checklistReset": "YEŞİL IŞIK LİSTESİ SIFIRLANDI",
     "langSwitchedTpl": "DİL · {name}"
+  },
+  "theatre": {
+    "screening": "Gösterim salonu",
+    "studio": "3D stüdyo",
+    "title": "Perde Aydınlanınca",
+    "subtitle": "Filmleri izleyin, her planın İngilizce komutunu kopyalayın.",
+    "showreel": "14 stil bir arada",
+    "browse": "Filmlere göz at",
+    "copy": "Komutu kopyala",
+    "copied": "İngilizce komut kopyalandı",
+    "viewPrompt": "Komutu gör",
+    "menu": "Menü",
+    "language": "Dil",
+    "skip": "İçeriğe geç",
+    "categories": [
+      "Tümü",
+      "Görsel stiller",
+      "Kamera ve ışık",
+      "Kurgu ve geçişler",
+      "Çizim süreci",
+      "Film incelemesi"
+    ],
+    "genres": [
+      "Tüm stiller",
+      "Gerçekçilik",
+      "İllüstrasyon",
+      "Maket ve stop motion",
+      "Stilize animasyon"
+    ],
+    "filters": "Filtrele",
+    "search": "Ara",
+    "empty": "Eşleşen film yok",
+    "clear": "Filtreleri temizle",
+    "manual": "Otomatik kopyalama başarısız. Aşağıdaki seçili metni kopyalayın.",
+    "problem": "Yüklenemedi. Yeniden deneyin.",
+    "seek": "Oynatma konumu",
+    "ratio": "En boy oranı",
+    "fullscreen": "Tam ekran",
+    "exitFullscreen": "Tam ekrandan çık",
+    "tray": "Fragmanı izle",
+    "caseTitle": "Beş Yıldız",
+    "excerpt": "Filmden kesit",
+    "lesson": "Bitmiş plana göre hazırlanan eğitim komutu",
+    "original": "Stil komutu",
+    "template": "İki alanlı şablon",
+    "style": "Görsel stil",
+    "details": "Film ayrıntıları",
+    "toc": "İçindekiler",
+    "reference": "Referans",
+    "related": "İlgili filmler",
+    "example": "Plan örneği",
+    "retry": "Yeniden dene",
+    "top": "Başa dön",
+    "noMatches": "Dil bulunamadı",
+    "selection": "Kategori seç",
+    "about": "Salon hakkında",
+    "download": "İndir",
+    "zoom": "Yakınlaştır",
+    "back": "Geri",
+    "shots": [
+      "Bardak taraması",
+      "Tezgahta hologram",
+      "Duvarın içinden",
+      "Son sipariş",
+      "Sokak uyanıyor",
+      "Robotun tepkisi"
+    ],
+    "lessons": [
+      "İkili planda tarama ışığı bakışı bardaktan yüzlere taşır.",
+      "Tezgâhtan yükselecek pembe görüntü için robotlar arasında yer bırakın.",
+      "Darbe toz bulutunda kuryeye yol açar. Kapı boşluğu girişi çerçeveler.",
+      "Altın ışık yüzlerine vururken üç kişiyi yerinde tutun. İzleyici de onlarla birlikte okur.",
+      "Tabelalar yanarken geri çekilin. Küçük bir hata bütün sokağa yayılan bir şakaya dönüşür.",
+      "Sokaktan yakın tepki planına kesin. Replikten önce bakışa bir vuruş ayırın."
+    ],
+    "wings": [
+      "Hazırlık",
+      "Set",
+      "Ses",
+      "Yapım sonrası"
+    ],
+    "rooms": [
+      "Senaryo odası",
+      "Sanat atölyesi",
+      "Karakter ve dekor",
+      "Öykü panosu",
+      "Kamera platosu",
+      "Işık platosu",
+      "Prova sahnesi",
+      "Sanal yapım",
+      "Seslendirme",
+      "Foley ve efektler",
+      "Müzik odası",
+      "Miks odası",
+      "Kurgu odası",
+      "Geçişler",
+      "Birleştirme ve renk",
+      "Kontrol salonu"
+    ],
+    "devices": [
+      "Daktilo",
+      "Şövale",
+      "Döner tabla",
+      "Işıklı masa",
+      "Kamera arabası",
+      "Spot ışığı",
+      "Sahne",
+      "Monitör duvarı",
+      "Mikrofon",
+      "Foley masası",
+      "Piyano",
+      "Miks masası",
+      "Kurgu masası",
+      "Film yapıştırıcı",
+      "Renk konsolu",
+      "Projeksiyon cihazı"
+    ],
+    "overview": "Genel görünüm",
+    "rotate": "Döndürmek için sürükleyin",
+    "roomGuide": "Denemek için cihazı seçin.",
+    "pan": "Görünümü döndür",
+    "directory": "Oda listesi",
+    "method": "Yöntem",
+    "result": "Çıktı",
+    "check": "Kontrol",
+    "source": "Beceri metnini oku",
+    "stepBack": "Önceki oda",
+    "stepNext": "Sonraki oda",
+    "resetView": "Görünümü sıfırla",
+    "no3d": "Bu cihazda sabit görsellerle gezebilirsiniz. Tüm uygulamalar aşağıda kullanılabilir.",
+    "scene": "Sahil stüdyosu",
+    "tour": "Bir oda seçin",
+    "closeup": "Odaya gir",
+    "beats": [
+      "Kural",
+      "Güdü",
+      "Dönüm noktası"
+    ],
+    "beatNotes": [
+      "Kepenk yalnızca dükkân beş yıldız alınca açılır.",
+      "Dükkân puanını korumak ister. Kurye üç asır sonra siparişi tamamlamalıdır.",
+      "Yorum bütün sokağı aydınlatır. Sırada 47 dükkân daha var."
+    ],
+    "turn": "Karakteri döndür",
+    "frames": "kare",
+    "boards": [
+      "Tarama",
+      "Mesaj",
+      "Dönüm noktası"
+    ],
+    "shotsCamera": [
+      "Genel plan",
+      "Ters yakın plan",
+      "Eyleme dönüş"
+    ],
+    "lighting": [
+      "Gün ışığı",
+      "Kapalı kepenk",
+      "Alarm",
+      "Anı"
+    ],
+    "performance": "Duraklama",
+    "layers": [
+      "Ortam",
+      "Adımlar",
+      "Sesler",
+      "Projektör"
+    ],
+    "tracks": [
+      "Deniz",
+      "Foley",
+      "Diyalog",
+      "Mekanizma"
+    ],
+    "listen": "Dinle",
+    "solo": "Tek dinle",
+    "stop": "Durdur",
+    "volume": "Düzey",
+    "cast": [
+      "Makinist A",
+      "Makinist B"
+    ],
+    "take": [
+      "Dışarıda tek kişi var.",
+      "O zaman seyircimiz var."
+    ],
+    "drama": [
+      "Diyalog",
+      "Kriz",
+      "Karar"
+    ],
+    "edits": [
+      "Ön giriş",
+      "Uzama",
+      "Duraklama"
+    ],
+    "deliveries": [
+      "Temiz",
+      "İki dilli",
+      "Müziksiz",
+      "Ön izleme"
+    ],
+    "method0": [
+      "Dünyanın bir kuralını, rakibin somut çıkarını ve tek bir ters köşeyi belirleyin. Her vuruşta görüntü, ses, bilgi farkı, karar ve repliğin işlevini yazın.",
+      "Öykü vuruşları listesi",
+      "İlk kez izleyen biri güdüyü açıklayabiliyor mu?"
+    ],
+    "method1": [
+      "Biçimleri, malzemeyi ve fırça izini sabitleyin. Konuyu {SUBJECT} alanına, ışığı ve objektifi {LIGHTING_AND_CAMERA} alanına yazın.",
+      "Yeniden kullanılabilir stil şablonu",
+      "Sahne değişince karakter ve doku korunuyor mu?"
+    ],
+    "method2": [
+      "Ön, yan ve arka görünüşleri renkler, siluet ve özgün hareketle çizin. Ekseni, kişileri, nesneleri ve öyküdeki ekranları ayrı kaydedin.",
+      "Model paftası ve dört devamlılık çizelgesi",
+      "Siluet üç saniyede tanınıyor mu?"
+    ],
+    "method3": [
+      "16:9 oranında 16–20 çizimle başlayın. Sesleri erkenden doğal hızda alın. İki dilli altyazıyla kurgulayın ve video üretmeden önce öyküyü sınayın.",
+      "Sesli animatik",
+      "Senaryoyu okumadan takip ediliyor mu?"
+    ],
+    "method4": [
+      "Genel planda uzaklıkları kurun. Ters yakın planı 180° eksenini aşmadan çekin ve eyleme dönün. Her planda bir ana hareket kullanın.",
+      "Araba işaretleri ve üç çekimlik plan",
+      "Ön plandaki nesneler geçilince sağ ve sol anlaşılır mı?"
+    ],
+    "method5": [
+      "Her ışığa kaynak verin. Stil 06’da kepenk güneşi kesince ekranlar öne çıkar. Alarm duvarı kırmızıya boyar. Anılar için tek projektör bırakın.",
+      "Dört ışık durumu",
+      "Gölge ve yansımalar ışığı izliyor mu?"
+    ],
+    "method6": [
+      "İşarete basın, bir vuruş bekleyin, ardından diğer oyuncu başını eğsin. Her eyleme bir duygu dönüşü verin. Hareket küçük tepkiden önce okunsun.",
+      "Sahne yerleşimi ve oyun ritmi",
+      "Ses kapalıyken önce kimin karar verdiği belli mi?"
+    ],
+    "method7": [
+      "Bir çizimi ilk kareye sabitleyin. Aynı sette üç plan ve ışık değişimini sınayın. S, A, B planlarını dramatik ağırlığa göre altı motora dağıtın. Tam çözümleme yapın, tekrarları silin ve yabancı sesleri kontrol edin.",
+      "Onaylı ilk kareler ve öncelikli plan listesi",
+      "Yeni ışıkta yönler, yüzeyler ve açılar tutarlı mı?"
+    ],
+    "pair": [
+      "İleri kaydırma",
+      "Sabit zoom"
+    ],
+    "parallax": "2,4 saniyede durup sağdaki fenere bakın. Araba iskeleyi geçti. Zoom yalnızca görüntüyü büyüttü. İki çekim de sessiz.",
+    "acts": [
+      "Adım",
+      "Duraklama",
+      "Tepki"
+    ],
+    "priority": [
+      "Ana performans",
+      "Bağlantı",
+      "Ara plan"
+    ],
+    "method8": [
+      "Görüntüyü zamanlamadan önce iki kuru VoxCPM2 sesini doğal hızda dinleyin. Metin değişirse repliği yeniden üretin. EQ değişirse aynı kaydı kullanın.",
+      "Konuşmacıya göre kuru diyalog",
+      "Duraklamalar ve seslerin uzaklığı doğal mı?"
+    ],
+    "method9": [
+      "Denizi kesintisiz sürdürün. Ayak seslerini temasla hizalayın. Birkaç kare kaydırıp ±1 kareye dönün. Öznel bakış değişimi için ortamı kısa süreliğine kısın.",
+      "Ortam, temas ve öznel efekt kanalları",
+      "Diyalog olmadan yaklaşma ve projektörün çalışması duyuluyor mu?"
+    ],
+    "method10": [
+      "Her perde için enstrümantal bölümler yazın. Giriş, çıkış ve sessizlik nedenlerini kaydedin. Filmin %30–45 kadarını müziksiz bırakın.",
+      "Perdelere göre müzik çizelgesi",
+      "Öyküyü ortam ve eylem tek başına taşıyor mu?"
+    ],
+    "method11": [
+      "Kaba miksi müziksiz dinleyin. Kanalları tek tek açın ve müzikte konuşma için 1,8–4,5 kHz aralığını boşaltın. Dört 48 kHz kanal on saniye eşzamanlı çalar. %100 düzeyinde son miksi duyarsınız.",
+      "Kanallar ve ana miks",
+      "Dalgaların üzerinde iki replik de net mi? Perde aydınlanmadan hemen önce düğme sesi geliyor mu?"
+    ],
+    "withoutMusic": "Müziksiz süre",
+    "finishedMix": "Bitmiş planı izle",
+    "sourceAudio": "Sahil çalışması · İngilizce sesler",
+    "method12": [
+      "EDL’yi 24 fps hızda tam karelerle yazın. Diyaloğa 2–5, krize 0,75–2, karara 5–10 saniye verin. Nefese ve harekete göre kesin.",
+      "Kare hassasiyetinde kurgu listesi",
+      "Birkaç kare erken kesince karar hâlâ açık mı?"
+    ],
+    "method13": [
+      "J kesmede yeni sesi 8–24 kare erken verin. Tipik L kesmede önceki sesi 6–20 kare uzatın. Şaka için 10–24 kare bekleyin.",
+      "Ayrı görüntü ve ses kesimleri",
+      "Sesi duyduğumuzda kimin yüzünü görmeliyiz?"
+    ],
+    "method14": [
+      "Boş ekran çekin. Dört köşeyi izleyip yazıyı sonradan ekleyin. Önemli metni 24–36 kare tutun. Altyazılar arasında en az iki kare bırakın ve BT.709’u kontrol edin.",
+      "Birleştirme, renk ve altyazı zamanları",
+      "Yazı normal hızda okunuyor ve ekrana bağlı kalıyor mu?"
+    ],
+    "method15": [
+      "Her kareyi kayıp ve senkron açısından inceleyin. Temiz, iki dilli, müziksiz ve ön izleme sürümlerini ayrı denetleyin. Deneme için modları değiştirin.",
+      "Dört sürüm ve kalite raporu",
+      "Kayıp sıfır, kayma en çok bir kare mi?"
+    ],
+    "rhythm": "Plan süresi",
+    "offset": "Ses kayması",
+    "hold": "Bekleme süresi",
+    "sync": "Senkron farkı",
+    "release": [
+      "Altyazı ve grafik yok",
+      "Çince ve İngilizce iki satır",
+      "Diyalog ve efektler korunur",
+      "Küçük gösterim kopyası"
+    ],
+    "actual": "Tüm nefesi korumak için bu örnekte ses F078’den F108’e 30 kare uzar.",
+    "monitor": "Görüntü monitörü",
+    "animatic": "Animatik",
+    "finalShot": "Son plan",
+    "stageClip": "Tek Kişilik Seyirci",
+    "reconstructed": "Bitmiş plandan yeniden kurulan sesli animatik",
+    "syncOK": "Eşzamanlı",
+    "syncBad": "Zamanı ayarla",
+    "cutTitles": [
+      "Trenden önce buhar · J kesme",
+      "Dışarıda bir nefes · L kesme",
+      "Işık noktası · Grafik eşleme",
+      "Boşluğu aşarken · Hareket eşleme",
+      "İki makine çalışıyor · Paralel kurgu",
+      "Sessiz sıçrama · Komik kesme"
+    ],
+    "atelierTitles": [
+      "Kâğıtta gelgit · Suluboya",
+      "Renk renk · Yüksek baskı",
+      "Kâğıt alacakaranlığı · Yırtma kolaj",
+      "Çizgi denizi · Kalem tarama",
+      "Koyu kâğıtta ışık · Noktalama",
+      "Kumdan geçen ışık · Kum masası"
+    ],
+    "cutNotes": [
+      "Karlı köprüden 18 kare önce kapağın altında treni dinleyin.",
+      "Dalgıç göründükten sonra kabindeki nefes 30 kare daha sürer.",
+      "Merkezin biraz altında mavi küpün yerini fener alevi alır.",
+      "Koşucunun uzanan elinden ön tekerleğe geçin. İkisi de sağa ve yukarı gider.",
+      "Altı plan 42 kareden 16’ya iner. Saatçiye tepki için 30 kare kalır.",
+      "Temasın ardından görüntü bir saniye sessizlikte hareket eder."
+    ],
+    "atelierNotes": [
+      "Sudaki yatay renkleri ve izleyiciyi yansımasından ayıran son koyu çizgileri izleyin.",
+      "Perde baskısız kalır. Son koyu kalıp izleyiciyi belirginleştirir.",
+      "Açık yırtık kenarların altındaki gölgeye ve üst üste parçalarla oluşan yansımaya bakın.",
+      "Kayadaki çapraz taramadan kumaş kıvrımlarına ve suyun yatay çizgilerine geçin.",
+      "Noktalar sıklaşırken dokunulmamış koyu kâğıtta izleyici belirir.",
+      "Süpürülen perdenin kenarındaki tanelere ve ayaklardaki ince ışığa bakın."
+    ],
+    "cameraTitles": [
+      "İskelede ileri kaydırma",
+      "İskeleden zoom",
+      "Römorkörü takip",
+      "Saatten yelkene pan",
+      "Çatı üstünde vinç",
+      "Projektör çevresinde dönüş",
+      "Revakta dolly zoom",
+      "Koyda netlik aktarımı",
+      "Tek Kişilik Seyirci · Kaynaklı ışık",
+      "Panjurdan ters ışık"
+    ],
+    "cameraNotes": [
+      "Kule merkeze yakın kalırken can simidi ve asılı lamba kadrajdan çıkar.",
+      "Sağ üstteki fener büyür ve direklerle birlikte sonuna kadar görünür.",
+      "Çizgili bacaya odaklanıp yakın babalarla gerideki vinçlerin hızını karşılaştırın.",
+      "Saatten iskele sonuna iki sıra lambayı, sonra ayın altındaki kırmızı yelkeni izleyin.",
+      "Çatı alçalınca önce oyuncak tekne, sonra orta koridor ve beş sıra kırmızı koltuk görünür.",
+      "Objektif ve ışık huzmesi belirirken makaraların arası daralır.",
+      "Arkadaki kemer büyürken orta sıradaki dış düğmelerin arası değişmez.",
+      "Tel örgü bulanıklaşır, uzak kulenin korkuluk ve parmaklıkları netleşir.",
+      "Tık sesinden sonra sıcak ışığı perdeden kumaş kıvrımlarına ve koltuğun çevresindeki suya doğru izleyin.",
+      "Işık şeritlerinin yerini sağ üst saptaki ve pirinç çemberdeki parlak kenar alır."
+    ],
+    "handbook": "Yönetmen el kitabı",
+    "guide": "Yapım kılavuzu",
+    "shelf": "Beceri kitaplığı",
+    "chapters": "Tüm bölümler",
+    "making": "Filmin yapımı",
+    "score": "Beş perdede müzik",
+    "design": "Karakterler ve dekor",
+    "manualIntro": "İlk replikten son mikse sekiz bölüm boyunca örnek planları izleyebilirsiniz.",
+    "guideIntro": "Beş Yıldız’ı öykü panosundan perdeye kadar izleyin. Kurguyu görün, beş perdelik müziği dinleyin ve karakterlerle dekoru inceleyin.",
+    "audition": "Bu kesimi dinle",
+    "fixed": "Özgün örnek",
+    "draftTiming": "Sıçrama altı kare sürer. Sessizlik F102’de başlar. Kaydırıcıyla sesin dönüş anını seçin.",
+    "caseSource": "Beş Yıldız fragmanı",
+    "viewTemplate": "Şablonu gör",
+    "copyTemplate": "Şablonu kopyala",
+    "silent": "Sessiz",
+    "picture": "Görüntü",
+    "audio": "Ses",
+    "studyPrompt": "İngilizce eğitim komutu",
+    "reelTitle": "Tek filmde 14 stil",
+    "allStrokes": "Sahil çizim çalışmaları",
+    "simulation": "Benzetim"
   }
 }

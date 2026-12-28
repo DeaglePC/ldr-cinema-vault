@@ -53,7 +53,9 @@ jobs:
           mkdir -p _site
           cp index.html README.md LICENSE _site/
           touch _site/.nojekyll
-          cp -R skills media locales _site/
+          cp -R assets skills media locales _site/
+          node tools/check-site.mjs _site
+          node tools/check-i18n.mjs _site
           du -sh _site
 
       - name: Configure GitHub Pages

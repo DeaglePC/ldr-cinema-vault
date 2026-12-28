@@ -4,19 +4,19 @@
     "nativeName": "Bahasa Indonesia",
     "englishName": "Indonesian",
     "dir": "ltr",
-    "htmlTitle": "LDR Cinema Vault — 14 Gaya Film Arsip & Alur Produksi Multi-Model v4.0"
+    "htmlTitle": "LDR Cinema Vault · Ruang pemutaran"
   },
   "nav": {
     "brandSub": "14 GAYA VISUAL · BUKU PANDUAN SUTRADARA · PIPELINE V4",
-    "screening": "01 · Ruang Pemutaran",
-    "playbook": "02 · Panduan Sutradara",
-    "pipeline": "03 · Pipeline Sinema",
-    "skillVault": "Brankas Skill",
+    "screening": "Ruang pemutaran",
+    "playbook": "Panduan sutradara",
+    "pipeline": "Panduan produksi",
+    "skillVault": "Pustaka keterampilan",
     "showreel": "▶ Showreel · 113d",
     "langAuto": "Ikuti Sistem",
     "langAutoSub": "Deteksi otomatis bahasa peramban",
     "langSearchPlaceholder": "Cari bahasa...",
-    "langModalTitle": "BAHASA ANTARMUKA · PROMPT TETAP BERBAHASA INGGRIS",
+    "langModalTitle": "Bahasa",
     "langBtnAutoPrefix": "AUTO"
   },
   "edgeRail": {
@@ -35,10 +35,10 @@
     "hudTech": "OMNI 1.2 FLASH · KUNCI GANDA · 24FPS",
     "scope169": "16:9",
     "scope239": "2.39:1 SCOPE",
-    "prev": "← SEBELUMNYA",
+    "prev": "SEBELUMNYA",
     "play": "PUTAR",
     "pause": "JEDA",
-    "next": "BERIKUTNYA →",
+    "next": "BERIKUTNYA",
     "playPillPlay": "PUTAR · SPACE",
     "playPillPause": "JEDA · SPACE",
     "soundOff": "SUARA MATI",
@@ -59,7 +59,7 @@
     "darkroomBtn": "Kamar Gelap ↗",
     "catalogEyebrow": "INDEKS LENGKAP · ARAHKAN KURSOR KE ROL MANA PUN UNTUK PUTAR LANGSUNG",
     "catalogH2Html": "Lembar <em>Kontak Arsip</em>",
-    "searchPlaceholder": "Cari gaya / studio... [/]",
+    "searchPlaceholder": "Cari gaya / studio…",
     "filterAll": "Semua 14 Rol",
     "filterBase": "Inti 01–06",
     "filterAdv": "Arsip NAS 07–14",
@@ -82,7 +82,11 @@
       "story": "Di dalam lonceng selam bertekanan di laut dalam, seorang penyelam pencari bangkai kapal yang bermandi keringat menyapukan senternya melintasi jendela bulat saat pupil leviathan bioluminesen raksasa perlahan terbuka di jurang luar.",
       "dna": "Subsurface-scattering kulit & kain mikro-serat lembap + 70% melukis dengan kegelapan + satu cahaya kunci praktis hangat + dispersi anamorfik 35mm & butiran film",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3 · MAGI-2",
-      "tags": ["Melukis dengan Kegelapan", "Cahaya Kunci Praktis Tunggal", "Anamorfik 35mm"]
+      "tags": [
+        "Melukis dengan Kegelapan",
+        "Cahaya Kunci Praktis Tunggal",
+        "Anamorfik 35mm"
+      ]
     },
     {
       "id": "02",
@@ -90,7 +94,11 @@
       "story": "Di malam neon cyberpunk yang diguyur hujan, seorang kurir muda berjas hujan kuning terang berlari melintasi atap-atap licin dan melompati jurang neon menuju papan tanda sian yang berpendar.",
       "dna": "Perspektif ruang 3D berbalut sapuan kuas cat minyak/guache 2D mentah yang tampak jelas + kontras neon magenta/sian/amber eksplosif + kamera genggam gelisah bersudut Dutch-angle",
       "route": "Jangkar Frame Pertama (anti-geser 3D) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["2.5D Lukisan Tangan", "Kontras Cyberpunk", "Handheld Dutch"]
+      "tags": [
+        "2.5D Lukisan Tangan",
+        "Kontras Cyberpunk",
+        "Handheld Dutch"
+      ]
     },
     {
       "id": "03",
@@ -98,7 +106,11 @@
       "story": "Di bawah lengkungan putih menjulang di atas hamparan padang garam cermin abu-abu pucat tanpa batas, sesosok figur geometris ramping menyentuh lembut kubus biru-Zima melayang, menciptakan satu riak biru tajam di permukaan air.",
       "dna": "Garis luar tinta hitam tebal setajam silet + proporsi menyudut memanjang + bidang kertas matte datar yang tenang + satu warna aksen fokal tunggal",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · Seedance 2.6 · MAGI-2 (kunci 2D kokoh)",
-      "tags": ["2D Minimalis", "Simetri Arsitektural", "Warna Aksen Tunggal"]
+      "tags": [
+        "2D Minimalis",
+        "Simetri Arsitektural",
+        "Warna Aksen Tunggal"
+      ]
     },
     {
       "id": "04",
@@ -106,7 +118,11 @@
       "story": "Melintasi bukit pasir ungu kristal di bawah dua bulan, seorang astronot bersetelan retro oranye-putih berhenti dan menengadah saat pasir yang tertiup angin berubah menjadi pita aurora bercahaya yang melingkar ke langit.",
       "dna": "Garis tinta hitam halus ligne-claire Eropa + gradasi cel pastel kuning belerang, lavender, dan koral + keajaiban fiksi ilmiah puitis",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · Seedance 2.6 · Vidu Q4",
-      "tags": ["Ligne-Claire", "Gradasi Pastel", "Sci-Fi Puitis"]
+      "tags": [
+        "Ligne-Claire",
+        "Gradasi Pastel",
+        "Sci-Fi Puitis"
+      ]
     },
     {
       "id": "05",
@@ -114,7 +130,11 @@
       "story": "Di atas jembatan batu Alpen berselimut salju, kereta uap bercahaya hangat melaju sebelum tentakel mekanis raksasa menjulang dari lembah dan mencabut satu gerbong bak mainan plastik.",
       "dna": "Sudut tinggi telefoto 135mm terkunci + bokeh tilt-shift ultra-dangkal + figur mungil 2% seukuran semut + ritme stop-motion miniatur yang cekatan",
       "route": "Kamera Terkunci Frame-Ganda · Google Flow Omni 1.2 Flash · Kling 4.5",
-      "tags": ["Tilt-Shift 135mm", "Diorama Skala HO", "Absurditas Datar"]
+      "tags": [
+        "Tilt-Shift 135mm",
+        "Diorama Skala HO",
+        "Absurditas Datar"
+      ]
     },
     {
       "id": "06",
@@ -122,7 +142,11 @@
       "story": "Di dalam kedai boba pasca-apokaliptik yang dirambati sulur tanaman, dua robot arkeolog bercat retro mengguncang segelas bubble tea yang membatu dan memindainya dengan pemindai holografis.",
       "dna": "3D PBR bergaya tajam + logam bercat matte dengan goresan tepi halus + pencahayaan praktis berdasar adegan + ketepatan jeda komedi wajah datar",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · MiniMax H3 · RTX 5080 Wan 2.2",
-      "tags": ["PBR Bergaya", "Sentuhan Retro", "Komedi Datar"]
+      "tags": [
+        "PBR Bergaya",
+        "Sentuhan Retro",
+        "Komedi Datar"
+      ]
     },
     {
       "id": "07",
@@ -130,7 +154,11 @@
       "story": "Di dermaga kayu kuno berselimut kabut hijau zamrud-teal, seorang detektif berwajah menyudut perlahan mengangkat lentera minyak kuning amber hangat saat haluan kapal hantu bisu muncul dari kabut pekat.",
       "dna": "Bentuk 3D menyudut bergaya yang dibungkus sapuan tebal pisau palet cat minyak + palet low-key zamrud gelap + satu cahaya tepi amber hangat",
       "route": "Jangkar Frame Pertama (menjaga sapuan kuas) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Kuas Minyak Impasto", "Low-Key Zamrud Gelap", "Rim Light Tunggal"]
+      "tags": [
+        "Kuas Minyak Impasto",
+        "Low-Key Zamrud Gelap",
+        "Rim Light Tunggal"
+      ]
     },
     {
       "id": "08",
@@ -138,7 +166,11 @@
       "story": "Di dapur loteng bermandikan cahaya bulan dan kerlip lilin, makhluk mungil dari tanah liat dan kain flanel penuh sidik jari halus mengangkat tutup panci perak hingga tampak enam pasang mata pucat berpendar.",
       "dna": "Sidik jari tanah liat plastisin pahatan tangan, flanel wol miniatur matte & silikon basah berkilau + benturan lilin hangat vs biru tengah malam dingin + stop-motion makro 12fps",
       "route": "Jangkar Frame Pertama · Google Flow · Kling 4.5 · RTX 5080 Wan 2.2",
-      "tags": ["Sidik Jari Tanah Liat", "Cahaya Hangat vs Dingin", "Stop-Motion 12fps"]
+      "tags": [
+        "Sidik Jari Tanah Liat",
+        "Cahaya Hangat vs Dingin",
+        "Stop-Motion 12fps"
+      ]
     },
     {
       "id": "09",
@@ -146,7 +178,11 @@
       "story": "Di bar kumuh penuh asap era 1980-an, petarung penuh bekas luka beradu panco melawan lengan bionik berat berkarat, lalu membantingnya menembus meja besi dalam hujan percikan api dan uap.",
       "dna": "Garis luar tinta hitam berat berketebalan dinamis + bayangan arsiran silang tinta hitam tajam + palet zaitun kusam & amber karat dengan butiran cel era 80-an",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · Wan 3.0 · Vidu Q4",
-      "tags": ["Garis Tinta Tebal", "Bayangan Arsir Silang", "Butiran Cel 80-an"]
+      "tags": [
+        "Garis Tinta Tebal",
+        "Bayangan Arsir Silang",
+        "Butiran Cel 80-an"
+      ]
     },
     {
       "id": "10",
@@ -154,7 +190,11 @@
       "story": "Melayang tanpa bobot di dalam gua abisal gelap gulita, seorang penyelam tunggal menyaksikan leviathan semi-transparan yang berdenyut dengan bioluminesensi sian elektrik meluncur senyap melewatinya.",
       "dna": "Subsurface scattering fotorealistis pada permukaan organik basah semi-transparan + kabut volumetrik berlapis + iluminasi bioluminesen sian/nila murni & mikro-partikel melayang",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3",
-      "tags": ["SSS Transparan", "Bioluminesensi", "Jurang Volumetrik"]
+      "tags": [
+        "SSS Transparan",
+        "Bioluminesensi",
+        "Jurang Volumetrik"
+      ]
     },
     {
       "id": "11",
@@ -162,7 +202,11 @@
       "story": "Di dalam bengkel loteng Inggris yang diguyur hujan, pembuat jam jangkung bergaya boneka memutar kunci terakhir pada gagak mekanis baja sikat yang mendadak membentangkan sayapnya dan menebarkan cetak biru.",
       "dna": "Proporsi boneka jangkung karikatural & fitur pahatan + kontras PBR taktil antara wol tweed kasar, kayu lapuk & baja sikat + cahaya siang mendung lembut",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · MiniMax H3 Max",
-      "tags": ["Proporsi Boneka", "Tweed & Baja Sikat", "Cahaya Siang Mendung"]
+      "tags": [
+        "Proporsi Boneka",
+        "Tweed & Baja Sikat",
+        "Cahaya Siang Mendung"
+      ]
     },
     {
       "id": "12",
@@ -170,7 +214,11 @@
       "story": "Di bawah cahaya matahari belang, seorang penari bertopeng emas tempa berkilau dan manik-manik rubi menatap tajam ke lensa sebelum berputar liar, melemparkan tetesan air berlatar hutan bokeh cat minyak.",
       "dna": "Latar depan super-taktil berdetail mikro (kulit basah, emas antik tempa, kilau permata) berbenturan dengan latar belakang bokeh sapuan cat minyak impresionistik longgar + fokus kamera genggam gelisah",
       "route": "Jangkar Frame Pertama · MiniMax H3 Max · Kling 4.5 Motion Control · MAGI-2",
-      "tags": ["Emas Detail Mikro", "Latar Bokeh Minyak", "Rack Focus Genggam"]
+      "tags": [
+        "Emas Detail Mikro",
+        "Latar Bokeh Minyak",
+        "Rack Focus Genggam"
+      ]
     },
     {
       "id": "13",
@@ -178,7 +226,11 @@
       "story": "Di jembatan jalan tol runtuh pada malam badai kelam, pengendara bersiluet hitam setajam silet melesatkan sepeda motor berapi sian melintasi jurang saat asap kuas-kering merah tua menyala meledak di belakangnya.",
       "dna": "Geometri menyudut memanjang + siluet hitam pekat di ruang negatif + dasar biru-hijau tinta pekat yang dibelah guache kuas-kering sian elektrik & merah tua menyala 2D",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · Seedance 2.6 · Wan 3.0",
-      "tags": ["Siluet Hitam", "Neon Sian/Merah Tua", "Kuas Kering 2D"]
+      "tags": [
+        "Siluet Hitam",
+        "Neon Sian/Merah Tua",
+        "Kuas Kering 2D"
+      ]
     },
     {
       "id": "14",
@@ -186,18 +238,22 @@
       "story": "Di dapur retro-pastel bermandikan sinar matahari, pekerja kantor bertungkai kurus berwajah datar mengangkat cangkir kosong tepat saat mesin kopi pintar mengeluarkan tiga lengan robot dan menyemprotkan espresso ke langit-langit.",
       "dna": "Proporsi designer-toy karikatural ekstrem (tungkai kurus, kepala besar, wajah datar berkelopak berat) + 3D vinil satin halus & plastik matte + cahaya siang pastel retro",
       "route": "Jangkar Frame Pertama · Google Flow Omni 1.2 Flash · RTX 5080 LTX-2.5",
-      "tags": ["Proporsi Mainan Vinil", "3D Vinil Satin", "Satir Pastel"]
+      "tags": [
+        "Proporsi Mainan Vinil",
+        "3D Vinil Satin",
+        "Satir Pastel"
+      ]
     }
   ],
   "playbook": {
     "eyebrow": "KITAB PRODUKSI · SEPULUH DEPARTEMEN · PROTOKOL LAMPU HIJAU V4.0",
     "h1Html": "Panduan Sutradara &amp; <em>Produser.</em>",
-    "subtitle": "Metodologi penyutradaraan & produksi eksekutif film AI 10 departemen yang dikalibrasi terhadap 6 episode asli 1080p Love, Death & Robots dan teruji pada produksi penuh-dinamis 8 menit — mulai dari tulang punggung motivasi dan Animatik Bersuara 0-kredit hingga perutean multi-model 6 mesin teratas.",
+    "subtitle": "Delapan bab dari dialog pertama hingga campuran akhir, dengan bidikan yang bisa ditonton sambil membaca.",
     "statDepts": "Departemen",
     "statGates": "Gerbang Lampu Hijau",
     "statReady": "Siap Produksi",
     "tabs": [
-      "SEMUA 10",
+      "Semua bab",
       "01 Cerita & Ketukan",
       "02 Karakter & Seni",
       "03 Kamera & Cahaya",
@@ -214,19 +270,52 @@
       "calloutHtml": "<strong>Hukum Pertama Sinema Pendek (v4.0):</strong> Film pendek hebat bukanlah film panjang yang diperkecil — melainkan <code>1 aturan konsep tinggi (Bagaimana Jika)</code> × <code>1 tulang punggung motivasi antagonis tak terbantahkan</code> × <code>1 pelintiran kognitif penutup</code>. Jaga kejelasan eksposisi (55–80 kata Inggris/menit untuk satir/sci-fi) agar penonton baru paham 100% pada tontonan pertama.",
       "beatLabel": "LINIMASA TERKOMPRESI · BILAH KETUKAN DETIK-DEMI-DETIK (FILM PENDEK AI 3–8 MENIT)",
       "beats": [
-        { "b": "0–10%", "span": "Pancingan Seketika" },
-        { "b": "10–35%", "span": "Pengenalan Aturan Visual" },
-        { "b": "35–75%", "span": "Belokan Memuncak (45–90d)" },
-        { "b": "75–92%", "span": "Klimaks Moral / Sensorik" },
-        { "b": "92–100%", "span": "Pelintiran & Kesan Akhir" }
+        {
+          "b": "0–10%",
+          "span": "Pancingan Seketika"
+        },
+        {
+          "b": "10–35%",
+          "span": "Pengenalan Aturan Visual"
+        },
+        {
+          "b": "35–75%",
+          "span": "Belokan Memuncak (45–90d)"
+        },
+        {
+          "b": "75–92%",
+          "span": "Klimaks Moral / Sensorik"
+        },
+        {
+          "b": "92–100%",
+          "span": "Pelintiran & Kesan Akhir"
+        }
       ],
       "cards": [
-        { "title": "Runtuhnya Kognisi", "desc": "Biarkan penonton mempercayai realitas sang protagonis selama 85% film, lalu hancurkan ilusi itu di babak akhir (Beyond the Aquila Rift, Swarm)." },
-        { "title": "Lingkaran Möbius", "desc": "Pengejaran dan pengejaran balik terkunci dalam siklus fatalistis mulus tempat pemburu dan mangsa bertukar posisi (The Witness)." },
-        { "title": "Dilema Moral Klaustrofobik", "desc": "Ruang tertutup + ancaman luar mematikan + pemungutan suara pengkhianatan memeras ketegangan manusia maksimal dari satu set mungil (Bad Travelling)." },
-        { "title": "Satir Datar Sudut Pandang Dewa", "desc": "Bingkai keangkuhan manusia dan kiamat dari perspektif mungil, berjarak, atau birokratis demi komedi gelap setajam silet (Night of the Mini Dead, ACS)." },
-        { "title": "Fabel Puitis Eksistensial", "desc": "Kurangi pertarungan melawan penjahat demi perjalanan evolusioner yang mempertanyakan identitas dan kebenaran (Zima Blue, The Very Pulse of the Machine)." },
-        { "title": "Sensorik Tanpa Dialog / Potongan Perang", "desc": "Gerakkan hasrat mentah murni lewat koreografi dan suara (Jibaro), atau lempar penonton ke satu pertempuran sengit yang menyiratkan seluruh semesta (Kill Team Kill)." }
+        {
+          "title": "Runtuhnya Kognisi",
+          "desc": "Biarkan penonton mempercayai realitas sang protagonis selama 85% film, lalu hancurkan ilusi itu di babak akhir (Beyond the Aquila Rift, Swarm)."
+        },
+        {
+          "title": "Lingkaran Möbius",
+          "desc": "Pengejaran dan pengejaran balik terkunci dalam siklus fatalistis mulus tempat pemburu dan mangsa bertukar posisi (The Witness)."
+        },
+        {
+          "title": "Dilema Moral Klaustrofobik",
+          "desc": "Ruang tertutup + ancaman luar mematikan + pemungutan suara pengkhianatan memeras ketegangan manusia maksimal dari satu set mungil (Bad Travelling)."
+        },
+        {
+          "title": "Satir Datar Sudut Pandang Dewa",
+          "desc": "Bingkai keangkuhan manusia dan kiamat dari perspektif mungil, berjarak, atau birokratis demi komedi gelap setajam silet (Night of the Mini Dead, ACS)."
+        },
+        {
+          "title": "Fabel Puitis Eksistensial",
+          "desc": "Kurangi pertarungan melawan penjahat demi perjalanan evolusioner yang mempertanyakan identitas dan kebenaran (Zima Blue, The Very Pulse of the Machine)."
+        },
+        {
+          "title": "Sensorik Tanpa Dialog / Potongan Perang",
+          "desc": "Gerakkan hasrat mentah murni lewat koreografi dan suara (Jibaro), atau lempar penonton ke satu pertempuran sengit yang menyiratkan seluruh semesta (Kill Team Kill)."
+        }
       ]
     },
     "s2": {
@@ -254,13 +343,38 @@
     "s3": {
       "h2Html": "Lima Aliran Sinematografi × Melukis dengan Kegelapan <small>Kamera &amp; Pencahayaan</small>",
       "dept": "PENATA KAMERA · GAFFER",
-      "th": ["Aliran Kamera / Rol", "Gerak Blocking Inti", "Fungsi Emosional & Naratif", "Jangkar Kamera AI (Klik untuk Salin)"],
+      "th": [
+        "Aliran Kamera / Rol",
+        "Gerak Blocking Inti",
+        "Fungsi Emosional & Naratif",
+        "Jangkar Kamera AI (Klik untuk Salin)"
+      ],
       "rows": [
-        { "title": "1. Kekacauan Handheld Viseral", "action": "Whip pan, dorongan tak menentu, sudut Dutch tilt, pelacakan parkour jarak dekat, napas fokus", "mood": "Memicu kecemasan, klaustrofobia, kepanikan, dan luapan sensorik" },
-        { "title": "2. Blocking Ruang Bedah Presisi", "action": "Dolly push-in lambat terkendali, sumbu 180° ketat, titik aktor presisi, close-up menekan", "mood": "Mengunci geografi interior untuk mempertajam catur psikologis dan teror tak terelakkan" },
-        { "title": "3. Simetri Zen Geometris", "action": "Simetri terpusat, garis arsitektur bersih, pan lateral perlahan, ritme melambat", "mood": "Takdir, kesunyian, perenungan eksistensial, dan skala monumental yang tenang" },
-        { "title": "4. Sudut Dewa Tilt-Shift", "action": "Sudut atas terkunci dari udara, bokeh makro ekstrem, tarikan mundur tak berujung ke kosmos", "mood": "Humor gelap absurd yang mengejek ketidakberartian manusia dari ketinggian" },
-        { "title": "5. Spektakel Aksi Kinetik", "action": "Pengikutan rapat over-the-shoulder, sudut rendah berskala raksasa, potongan hantaman speed-ramp", "mood": "Daya kinetik menghantam keras dan tekanan skala raksasa" }
+        {
+          "title": "1. Kekacauan Handheld Viseral",
+          "action": "Whip pan, dorongan tak menentu, sudut Dutch tilt, pelacakan parkour jarak dekat, napas fokus",
+          "mood": "Memicu kecemasan, klaustrofobia, kepanikan, dan luapan sensorik"
+        },
+        {
+          "title": "2. Blocking Ruang Bedah Presisi",
+          "action": "Dolly push-in lambat terkendali, sumbu 180° ketat, titik aktor presisi, close-up menekan",
+          "mood": "Mengunci geografi interior untuk mempertajam catur psikologis dan teror tak terelakkan"
+        },
+        {
+          "title": "3. Simetri Zen Geometris",
+          "action": "Simetri terpusat, garis arsitektur bersih, pan lateral perlahan, ritme melambat",
+          "mood": "Takdir, kesunyian, perenungan eksistensial, dan skala monumental yang tenang"
+        },
+        {
+          "title": "4. Sudut Dewa Tilt-Shift",
+          "action": "Sudut atas terkunci dari udara, bokeh makro ekstrem, tarikan mundur tak berujung ke kosmos",
+          "mood": "Humor gelap absurd yang mengejek ketidakberartian manusia dari ketinggian"
+        },
+        {
+          "title": "5. Spektakel Aksi Kinetik",
+          "action": "Pengikutan rapat over-the-shoulder, sudut rendah berskala raksasa, potongan hantaman speed-ramp",
+          "mood": "Daya kinetik menghantam keras dan tekanan skala raksasa"
+        }
       ],
       "cards": [
         {
@@ -284,44 +398,110 @@
       "h2Html": "Ritme Penyuntingan &amp; 3 Teknik Sinema Penghapus Kesan 'Slideshow AI' <small>Sunting &amp; Tempo</small>",
       "dept": "PASCAPRODUKSI · PENYUNTINGAN",
       "cards": [
-        { "title": "Jembatan Audio J-Cut / L-Cut", "descHtml": "Dahulukan ambien, langkah kaki, atau dialog shot berikutnya sebesar <strong>8–24 frame</strong> sebelum potongan gambar (J-Cut), atau teruskan ujung ucapan ke reaksi pendengar (L-Cut) — seketika menghapus sambungan kaku klip AI." },
-        { "title": "Penyelamat Insert Shot 1 Detik", "descHtml": "Setiap kali dua shot AI menunjukkan loncatan pose ringan, sisipkan <strong>close-up insert 1–1,5 detik</strong> (kepalan tangan, lampu indikator berkedip, kedutan mata); otak penonton akan menjembatani kontinuitas secara mulus." },
-        { "title": "Gelombang Napas Durasi Bervariasi", "descHtml": "Jangan pernah mengunci semua potongan di 8d atau 12d! Bangun <strong>lapisan dialog inti 2–5d</strong> (50–70% shot), potongan krisis cepat 0,8–2d, dan <strong>hening datar disengaja 10–24 frame</strong> tepat sebelum punchline atau benturan." }
+        {
+          "title": "Jembatan Audio J-Cut / L-Cut",
+          "descHtml": "Dahulukan ambien, langkah kaki, atau dialog shot berikutnya sebesar <strong>8–24 frame</strong> sebelum potongan gambar (J-Cut), atau teruskan ujung ucapan ke reaksi pendengar (L-Cut) — seketika menghapus sambungan kaku klip AI."
+        },
+        {
+          "title": "Penyelamat Insert Shot 1 Detik",
+          "descHtml": "Setiap kali dua shot AI menunjukkan loncatan pose ringan, sisipkan <strong>close-up insert 1–1,5 detik</strong> (kepalan tangan, lampu indikator berkedip, kedutan mata); otak penonton akan menjembatani kontinuitas secara mulus."
+        },
+        {
+          "title": "Gelombang Napas Durasi Bervariasi",
+          "descHtml": "Jangan pernah mengunci semua potongan di 8d atau 12d! Bangun <strong>lapisan dialog inti 2–5d</strong> (50–70% shot), potongan krisis cepat 0,8–2d, dan <strong>hening datar disengaja 10–24 frame</strong> tepat sebelum punchline atau benturan."
+        }
       ]
     },
     "s5": {
       "h2Html": "Desain Suara, Foley &amp; Musik Terkendali (50% dari Sinema) <small>Mix Audio Empat Lapis</small>",
       "dept": "DESAIN SUARA · KOMPOSER",
       "tracks": [
-        { "name": "Ambien Ruang Berkelanjutan", "desc": "Hujan, derit kayu lambung kapal, dengung HVAC rendah, gemuruh sub ruang angkasa — membentuk skala ruang dan udara.", "ruleHtml": "<strong>Hukum Besi:</strong> Harus mengalir tanpa putus melintasi potongan; jangan pernah berhenti atau mengulang di batas shot." },
-        { "name": "Foley Jarak Dekat Super-Taktil", "desc": "Gemerisik kain, gesekan logam, langkah kerikil, napas, desis servo — memberi bobot fisik pada piksel.", "ruleHtml": "<strong>Hukum Besi:</strong> Semakin bergaya visualnya, semakin nyata dan membumi secara fisik foley yang dibutuhkan." },
-        { "name": "Suara Psikologis Subjektif", "desc": "Tinnitus nada tinggi, detak jantung rendah, filter teredam bawah air, <strong>putus total seluruh trek audio secara mendadak</strong>.", "ruleHtml": "<strong>Senjata Rahasia:</strong> Suara subjektif bergaya Jibaro menghantam saraf purba lebih cepat dari dialog apa pun." },
-        { "name": "Musik Terkendali + 30–45% Hening", "desc": "Jendela <code>no_score</code> eksplisit yang menyisakan 30–45% durasi dalam hening nol-sampel mutlak + STFT ducking kejernihan vokal 1,8–4,5kHz.", "ruleHtml": "<strong>Hukum Besi:</strong> Larang BGM buatan AI di dalam klip video; selalu setujui Rough Mix Tanpa Musik terlebih dahulu." }
+        {
+          "name": "Ambien Ruang Berkelanjutan",
+          "desc": "Hujan, derit kayu lambung kapal, dengung HVAC rendah, gemuruh sub ruang angkasa — membentuk skala ruang dan udara.",
+          "ruleHtml": "<strong>Hukum Besi:</strong> Harus mengalir tanpa putus melintasi potongan; jangan pernah berhenti atau mengulang di batas shot."
+        },
+        {
+          "name": "Foley Jarak Dekat Super-Taktil",
+          "desc": "Gemerisik kain, gesekan logam, langkah kerikil, napas, desis servo — memberi bobot fisik pada piksel.",
+          "ruleHtml": "<strong>Hukum Besi:</strong> Semakin bergaya visualnya, semakin nyata dan membumi secara fisik foley yang dibutuhkan."
+        },
+        {
+          "name": "Suara Psikologis Subjektif",
+          "desc": "Tinnitus nada tinggi, detak jantung rendah, filter teredam bawah air, <strong>putus total seluruh trek audio secara mendadak</strong>.",
+          "ruleHtml": "<strong>Senjata Rahasia:</strong> Suara subjektif bergaya Jibaro menghantam saraf purba lebih cepat dari dialog apa pun."
+        },
+        {
+          "name": "Musik Terkendali + 30–45% Hening",
+          "desc": "Jendela <code>no_score</code> eksplisit yang menyisakan 30–45% durasi dalam hening nol-sampel mutlak + STFT ducking kejernihan vokal 1,8–4,5kHz.",
+          "ruleHtml": "<strong>Hukum Besi:</strong> Larang BGM buatan AI di dalam klip video; selalu setujui Rough Mix Tanpa Musik terlebih dahulu."
+        }
       ]
     },
     "s6": {
       "h2Html": "Penyutradaraan Akting &amp; Anggaran Aksi per Shot <small>Performa &amp; Kadens</small>",
       "dept": "PENYUTRADARAAN · ANIMASI",
       "cards": [
-        { "title": "Mikro-Ekspresi Mengalahkan Teriakan", "descHtml": "Tatapan menghindar, jeda kedipan mata, napas tertahan, bahu menegang — akting mikro yang tertahan terender dengan presisi tinggi dan wibawa sinematik, sedangkan wajah berteriak mudah merusak geometri." },
-        { "title": "Jeda &amp; Kadens Bertahap untuk Komedi", "descHtml": "Gunakan <strong>jeda datar 0,5d (Ketukan Komedi)</strong> dan kadens animasi bertahap (<code>12fps stepped</code> / <code>stop-motion</code>) untuk melipatgandakan daya pukul humor satir." },
-        { "title": "1 Aksi Utama + 1 Belokan Mikro", "descHtml": "Berikan tiap shot AI 5–10d maksimal <strong>1 aksi fisik jelas + 1 perubahan tatapan/ekspresi</strong>. Jangan menjejalkan 3 aksi besar dalam satu klip — pecahkan adegan rumit dengan pemotongan cerdas." }
+        {
+          "title": "Mikro-Ekspresi Mengalahkan Teriakan",
+          "descHtml": "Tatapan menghindar, jeda kedipan mata, napas tertahan, bahu menegang — akting mikro yang tertahan terender dengan presisi tinggi dan wibawa sinematik, sedangkan wajah berteriak mudah merusak geometri."
+        },
+        {
+          "title": "Jeda &amp; Kadens Bertahap untuk Komedi",
+          "descHtml": "Gunakan <strong>jeda datar 0,5d (Ketukan Komedi)</strong> dan kadens animasi bertahap (<code>12fps stepped</code> / <code>stop-motion</code>) untuk melipatgandakan daya pukul humor satir."
+        },
+        {
+          "title": "1 Aksi Utama + 1 Belokan Mikro",
+          "descHtml": "Berikan tiap shot AI 5–10d maksimal <strong>1 aksi fisik jelas + 1 perubahan tatapan/ekspresi</strong>. Jangan menjejalkan 3 aksi besar dalam satu klip — pecahkan adegan rumit dengan pemotongan cerdas."
+        }
       ]
     },
     "s7": {
       "h2Html": "Produser Eksekutif: Perutean S/A/B 6 Model Teratas &amp; 4 Gerbang Lampu Hijau <small>Pipeline v4.0</small>",
       "dept": "PRODUKSI · PERUTEAN PIPELINE",
-      "th": ["Kelas Shot", "Porsi", "Jenis Shot", "Perutean Optimal 6 Mesin Video AI Teratas"],
+      "th": [
+        "Kelas Shot",
+        "Porsi",
+        "Jenis Shot",
+        "Perutean Optimal 6 Mesin Video AI Teratas"
+      ],
       "rows": [
-        { "tier": "Kelas-S Hero", "share": "15–20%", "shots": "Pancingan pembuka, close-up utama, dialog lip-sync, klimaks multi-potongan 15–30d, fisika rumit", "routeHtml": "Jangkar Frame Pertama + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>" },
-        { "tier": "Kelas-A Naratif", "share": "50–55%", "shots": "Dialog karakter inti, medium two-shot, ketukan cerita bermotivasi", "routeHtml": "Jangkar Frame Pertama Storyboard 16:9 Disetujui + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, ulang 5,56%–6,90%) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>" },
-        { "tier": "Kelas-B Insert", "share": "25–30%", "shots": "Shot penetap lokasi, insert tangan/properti, jembatan atmosfer", "routeHtml": "Cloud <strong>Wan 3.0 / 2.7</strong> atau <strong>RTX 5080 Local ComfyUI</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> dengan biaya kredit marjinal nol)" }
+        {
+          "tier": "Kelas-S Hero",
+          "share": "15–20%",
+          "shots": "Pancingan pembuka, close-up utama, dialog lip-sync, klimaks multi-potongan 15–30d, fisika rumit",
+          "routeHtml": "Jangkar Frame Pertama + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>"
+        },
+        {
+          "tier": "Kelas-A Naratif",
+          "share": "50–55%",
+          "shots": "Dialog karakter inti, medium two-shot, ketukan cerita bermotivasi",
+          "routeHtml": "Jangkar Frame Pertama Storyboard 16:9 Disetujui + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, ulang 5,56%–6,90%) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>"
+        },
+        {
+          "tier": "Kelas-B Insert",
+          "share": "25–30%",
+          "shots": "Shot penetap lokasi, insert tangan/properti, jembatan atmosfer",
+          "routeHtml": "Cloud <strong>Wan 3.0 / 2.7</strong> atau <strong>RTX 5080 Local ComfyUI</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> dengan biaya kredit marjinal nol)"
+        }
       ],
       "gates": [
-        { "title": "Animatik Bersuara 0-Kredit", "descHtml": "Buat 16–20 storyboard 4K + suara penuh Inggris VoxCPM2 + takarir dwibahasa rapi dengan <strong>0 kredit video</strong>. Buktikan 100% keterpahaman alur sebelum membelanjakan satu kredit video pun!" },
-        { "title": "Uji Look-Dev 3-Shot Frame Pertama", "descHtml": "Jangkarkan 3 storyboard berurutan (termasuk perubahan cahaya) di mesin video pilihan untuk memverifikasi nol pergeseran 3D, foley bersih, dan tingkat pengulangan rendah." },
-        { "title": "SHA-256 &amp; QC Visual/Audio", "descHtml": "Terapkan anti-duplikasi SHA-256 lintas shot, jumlah frame presisi, inspeksi visual lembar kontak 40-shot, dan pemeriksaan audio foley murni." },
-        { "title": "Mix Tanpa Musik → Master 4-Status", "descHtml": "Setujui Rough Mix Tanpa Musik lebih dulu, lalu single-encode master 24fps/48kHz PCM menjadi Clean, Dwibahasa, Tanpa Musik, dan Pratinjau <code>&lt;50MB</code> + SRT + Stems." }
+        {
+          "title": "Animatik Bersuara 0-Kredit",
+          "descHtml": "Buat 16–20 storyboard 4K + suara penuh Inggris VoxCPM2 + takarir dwibahasa rapi dengan <strong>0 kredit video</strong>. Buktikan 100% keterpahaman alur sebelum membelanjakan satu kredit video pun!"
+        },
+        {
+          "title": "Uji Look-Dev 3-Shot Frame Pertama",
+          "descHtml": "Jangkarkan 3 storyboard berurutan (termasuk perubahan cahaya) di mesin video pilihan untuk memverifikasi nol pergeseran 3D, foley bersih, dan tingkat pengulangan rendah."
+        },
+        {
+          "title": "SHA-256 &amp; QC Visual/Audio",
+          "descHtml": "Terapkan anti-duplikasi SHA-256 lintas shot, jumlah frame presisi, inspeksi visual lembar kontak 40-shot, dan pemeriksaan audio foley murni."
+        },
+        {
+          "title": "Mix Tanpa Musik → Master 4-Status",
+          "descHtml": "Setujui Rough Mix Tanpa Musik lebih dulu, lalu single-encode master 24fps/48kHz PCM menjadi Clean, Dwibahasa, Tanpa Musik, dan Pratinjau <code>&lt;50MB</code> + SRT + Stems."
+        }
       ]
     },
     "s8": {
@@ -345,53 +525,141 @@
   "pipeline": {
     "eyebrow": "STUDIO FILM PENDEK AI UJUNG-KE-UJUNG · PIPELINE V4.0 · 6 MODEL VIDEO TERATAS · GERBANG ANIMATIK BERSUARA",
     "h1Html": "Dari Skenario hingga <em>Master 1080p</em>.",
-    "subtitleHtml": "Edisi Jangkar Frame Pertama Multi-Model <code>google-flow-cinema-pipeline v4.0</code> — dibangun di atas kalibrasi forensik 6 episode asli 1080p (mastering single-encode 24fps/48kHz PCM, STFT clarity ducking, 30–45% hening nol-sampel <code>no_score</code>) ditambah terobosan film 8 menit kami <em>The Quiet Handshake</em> v5.0: <strong>Gerbang Animatik Bersuara 0-Kredit</strong>, <strong>Penjangkaran Frame Pertama Storyboard (ulang 5,56%–6,90%)</strong>, <strong>Adaptor 6 Model Video Unggulan</strong> (Veo/Flow · Seedance 2.6 · MiniMax H3 · MAGI-2 · Kling 4.5 · Wan 3.0), upscaling auto-fallback tanpa drop frame, serta 12/12 uji regresi otomatis.",
+    "subtitleHtml": "Ikuti Lima Bintang dari papan cerita ke layar. Amati potongan, dengarkan musik lima babak dan periksa tokoh serta set.",
     "openSkillBtn": "Baca Pipeline v4.0 SKILL.md",
-    "inspectStyle06Btn": "Inspeksi Rol Gaya 06 →",
+    "inspectStyle06Btn": "Inspeksi Rol Gaya 06",
     "videoBarLeft": "ROL SOROTAN FILM PENDEK · 73d · 720P FASTSTART",
     "videoBarRight": "DUB INGGRIS VOXCPM2 + TAKARIR DWIBAHASA + SKOR 5 BABAK",
     "caseEyebrow": "STUDI KASUS FILM PENDEK · GAYA 06 PBR 3D",
     "caseSubTitle": "Five Stars",
     "caseSynopsis": "300 tahun setelah kepunahan umat manusia, dua robot arkeolog antik memindai segelas bubble tea membatu yang dipesan 17 detik sebelum kiamat — memicu penguncian toko bertenaga surya yang menolak terbuka tanpa ulasan bintang lima, memanggil kurir berkaki satu, dan menyingkap kebenaran terakhir umat manusia yang paling lembut sekaligus absurd.",
     "specs": [
-      { "k": "Master Penuh", "v": "5m 41d (v3 Cut) · 1080p24" },
-      { "k": "Mesin Suara", "v": "VoxCPM2-4bit MLX (6 Pengisi)" },
-      { "k": "Mesin Video", "v": "Flow Omni + Adaptor Top 6" },
-      { "k": "Skor & Mix", "v": "Flow Music 5 Babak · -16 LUFS" }
+      {
+        "k": "Master Penuh",
+        "v": "5m 41d (v3 Cut) · 1080p24"
+      },
+      {
+        "k": "Mesin Suara",
+        "v": "VoxCPM2-4bit MLX (6 Pengisi)"
+      },
+      {
+        "k": "Mesin Video",
+        "v": "Flow Omni + Adaptor Top 6"
+      },
+      {
+        "k": "Skor & Mix",
+        "v": "Flow Music 5 Babak · -16 LUFS"
+      }
     ],
-    "whyZeroDriftHtml": "<strong style=\"color:var(--parchment)\">Mengapa Nol Pergeseran:</strong> Generasi video dikunci pada foley diegetik murni (Tanpa Ucapan / Tanpa BGM), seluruh dialog Inggris dijalankan lewat VoxCPM2 MLX lokal beralamat-konten dengan EQ per karakter, di-mix pada 48kHz PCM dengan STFT clarity ducking, 36% hening musik nol-sampel eksplisit, serta takarir Swift bertepi bersih.",
+    "whyZeroDriftHtml": "<strong>Mengapa Nol Pergeseran:</strong> Generasi video dikunci pada foley diegetik murni (Tanpa Ucapan / Tanpa BGM), seluruh dialog Inggris dijalankan lewat VoxCPM2 MLX lokal beralamat-konten dengan EQ per karakter, di-mix pada 48kHz PCM dengan STFT clarity ducking, 36% hening musik nol-sampel eksplisit, serta takarir Swift bertepi bersih.",
     "phasesH2Html": "Pipeline Produksi Multi-Model <em>v4.0</em>",
     "phasesSpan": "ANIMATIK BERSUARA 0-KREDIT · 6 MODEL VIDEO UNGGULAN · 12/12 REGRESI TERVERIFIKASI",
     "phases": [
-      { "num": "FASE 01 · TULANG PUNGGUNG & ANIMATIK", "title": "Motivasi Inti + Gerbang Animatik Bersuara 0-Kredit", "descHtml": "Kunci tulang punggung motivasi antagonis dan kepadatan dialog jernih (55–80 kata/menit), lalu render 16–20 storyboard 4K + suara penuh VoxCPM2 + takarir dwibahasa pada 0 kredit video agar cerita 100% jelas sebelum syuting." },
-      { "num": "FASE 02 · JANGKAR FRAME PERTAMA", "title": "Kunci Palet Merek & Uji Look-Dev 3-Shot", "descHtml": "Masukkan storyboard 16:9 yang disetujui langsung sebagai jangkar frame pertama video, memangkas tingkat pengulangan kreatif dari 11,1% turun ke <code>5.56%–6.90%</code>; kunci palet Hex dan lolos uji tekan perubahan cahaya 3-shot." },
-      { "num": "FASE 03 · VOXCPM2 MLX", "title": "Sulih Suara Multi-Karakter Beralamat-Konten", "descHtml": "Pemisahan dry/wet <code>VoxCPM2-4bit</code> MLX menjaga dinamika alami dari bisikan hingga teriakan pada kecepatan persis <code>1.0000×</code>, dengan kunci tembolok SHA-256 yang otomatis memvalidasi ulang saat ada perubahan teks atau EQ." },
-      { "num": "FASE 04 · 6 MESIN VIDEO TERATAS", "title": "Adaptor 6 Model Unggulan + Batching Anti-Duplikat", "descHtml": "Dukungan asli untuk Veo/Flow (<code>/video</code> + filter main-grid), Seedance 2.6 (ketukan berwaktu <code>@Image1</code>), MiniMax H3/H3 Max (2K 12-ref), MAGI-2 (480B · 4–30s 20-ref + konformasi 25→24fps), Kling 4.5/O3, dan Wan 3.0 (plus RTX 5080 lokal) dengan deduplikasi SHA-256 lintas shot." },
-      { "num": "FASE 05 · SKOR 5 BABAK", "title": "Tangkapan Event Unduhan Ketat Flow Music", "descHtml": "TaskSpace terisolasi, sakelar <code>Instrumental</code> terverifikasi, penyimpanan murni via event unduhan peramban (nol tebakan folder Downloads), terkunci pada prapemrosesan stereo persis 48kHz." },
-      { "num": "FASE 06 · UPSCALE TANPA DROP", "title": "Upscale 1080p Multi-Profil + Auto Fallback", "descHtml": "Mendukung <code>lanczos</code>, <code>anime4k_light</code>, dan <code>anime4k_full</code>; jika <code>mpv</code> menjatuhkan bahkan 1 frame (mis. 264→263), otomatis beralih ke <code>lanczos</code> penjaga jumlah frame presisi dengan tag BT.709." },
-      { "num": "FASE 07 · PENGIRIMAN 4-STATUS", "title": "Takarir Dwibahasa Bersih & Pengiriman 4-Status", "descHtml": "Paket standar 4-status: Master 1080p Clean + Master Takarir Tertanam Bertepi Bersih (<code>min_gap ≥ 2f</code>) + Rough Mix Tanpa Musik + pratinjau 720p SSIM tinggi <code>&lt;50MB</code>, plus 3 SRT eksternal." },
-      { "num": "FASE 08 · MASTER PCM", "title": "Master Single-Encode & STFT Clarity Ducking", "descHtml": "48kHz PCM mengekspor 6 stems, STFT ducking kejernihan vokal 1,8–4,5kHz, 30–45% hening nol-sampel <code>no_score</code>, single-encode AAC <code>loudnorm</code> dua lintasan, dijaga oleh 12/12 pengujian otomatis." }
+      {
+        "num": "FASE 01 · TULANG PUNGGUNG & ANIMATIK",
+        "title": "Motivasi Inti + Gerbang Animatik Bersuara 0-Kredit",
+        "descHtml": "Kunci tulang punggung motivasi antagonis dan kepadatan dialog jernih (55–80 kata/menit), lalu render 16–20 storyboard 4K + suara penuh VoxCPM2 + takarir dwibahasa pada 0 kredit video agar cerita 100% jelas sebelum syuting."
+      },
+      {
+        "num": "FASE 02 · JANGKAR FRAME PERTAMA",
+        "title": "Kunci Palet Merek & Uji Look-Dev 3-Shot",
+        "descHtml": "Masukkan storyboard 16:9 yang disetujui langsung sebagai jangkar frame pertama video, memangkas tingkat pengulangan kreatif dari 11,1% turun ke <code>5.56%–6.90%</code>; kunci palet Hex dan lolos uji tekan perubahan cahaya 3-shot."
+      },
+      {
+        "num": "FASE 03 · VOXCPM2 MLX",
+        "title": "Sulih Suara Multi-Karakter Beralamat-Konten",
+        "descHtml": "Pemisahan dry/wet <code>VoxCPM2-4bit</code> MLX menjaga dinamika alami dari bisikan hingga teriakan pada kecepatan persis <code>1.0000×</code>, dengan kunci tembolok SHA-256 yang otomatis memvalidasi ulang saat ada perubahan teks atau EQ."
+      },
+      {
+        "num": "FASE 04 · 6 MESIN VIDEO TERATAS",
+        "title": "Adaptor 6 Model Unggulan + Batching Anti-Duplikat",
+        "descHtml": "Dukungan asli untuk Veo/Flow (<code>/video</code> + filter main-grid), Seedance 2.6 (ketukan berwaktu <code>@Image1</code>), MiniMax H3/H3 Max (2K 12-ref), MAGI-2 (480B · 4–30s 20-ref + konformasi 25→24fps), Kling 4.5/O3, dan Wan 3.0 (plus RTX 5080 lokal) dengan deduplikasi SHA-256 lintas shot."
+      },
+      {
+        "num": "FASE 05 · SKOR 5 BABAK",
+        "title": "Tangkapan Event Unduhan Ketat Flow Music",
+        "descHtml": "TaskSpace terisolasi, sakelar <code>Instrumental</code> terverifikasi, penyimpanan murni via event unduhan peramban (nol tebakan folder Downloads), terkunci pada prapemrosesan stereo persis 48kHz."
+      },
+      {
+        "num": "FASE 06 · UPSCALE TANPA DROP",
+        "title": "Upscale 1080p Multi-Profil + Auto Fallback",
+        "descHtml": "Mendukung <code>lanczos</code>, <code>anime4k_light</code>, dan <code>anime4k_full</code>; jika <code>mpv</code> menjatuhkan bahkan 1 frame (mis. 264→263), otomatis beralih ke <code>lanczos</code> penjaga jumlah frame presisi dengan tag BT.709."
+      },
+      {
+        "num": "FASE 07 · PENGIRIMAN 4-STATUS",
+        "title": "Takarir Dwibahasa Bersih & Pengiriman 4-Status",
+        "descHtml": "Paket standar 4-status: Master 1080p Clean + Master Takarir Tertanam Bertepi Bersih (<code>min_gap ≥ 2f</code>) + Rough Mix Tanpa Musik + pratinjau 720p SSIM tinggi <code>&lt;50MB</code>, plus 3 SRT eksternal."
+      },
+      {
+        "num": "FASE 08 · MASTER PCM",
+        "title": "Master Single-Encode & STFT Clarity Ducking",
+        "descHtml": "48kHz PCM mengekspor 6 stems, STFT ducking kejernihan vokal 1,8–4,5kHz, 30–45% hening nol-sampel <code>no_score</code>, single-encode AAC <code>loudnorm</code> dua lintasan, dijaga oleh 12/12 pengujian otomatis."
+      }
     ],
-    "scoresH2": "Pratinjau Skor Khusus 5 Babak",
+    "scoresH2": "Musik dalam lima babak",
     "scoresSpan": "GOOGLE FLOW MUSIC · INSTRUMENTAL MURNI",
     "scores": [
-      { "num": "BABAK I · PESANAN #0404", "title": "Jazz Pizzicato Penuh Ketegangan", "desc": "C Mayor · 104 BPM · Gesek pizzicato, xilofon, klarinet" },
-      { "num": "BABAK II · KEPUASAN", "title": "Bossa Nova Satir", "desc": "F Mayor · 118 BPM · Jazz elevator × terompet berperedam" },
-      { "num": "BABAK III · EMPAT BINTANG", "title": "Kejar-Kejaran Big-Band Panik", "desc": "D Minor · 146 BPM · Xilofon memacu × tiup kuningan sinkopasi" },
-      { "num": "BABAK IV · 17 DETIK TERAKHIR", "title": "Solo Piano Felt & Cello", "desc": "A Minor · 68 BPM · Piano felt intim × cello liris" },
-      { "num": "BABAK V · LIMA BINTANG", "title": "Gesek Hangat ke Penutup Jenaka", "desc": "G Mayor · 92 BPM · Gitar akustik & gesek × kuningan jenaka" }
+      {
+        "num": "BABAK I · PESANAN #0404",
+        "title": "Jazz Pizzicato Penuh Ketegangan",
+        "desc": "C Mayor · 104 BPM · Gesek pizzicato, xilofon, klarinet"
+      },
+      {
+        "num": "BABAK II · KEPUASAN",
+        "title": "Bossa Nova Satir",
+        "desc": "F Mayor · 118 BPM · Jazz elevator × terompet berperedam"
+      },
+      {
+        "num": "BABAK III · EMPAT BINTANG",
+        "title": "Kejar-Kejaran Big-Band Panik",
+        "desc": "D Minor · 146 BPM · Xilofon memacu × tiup kuningan sinkopasi"
+      },
+      {
+        "num": "BABAK IV · 17 DETIK TERAKHIR",
+        "title": "Solo Piano Felt & Cello",
+        "desc": "A Minor · 68 BPM · Piano felt intim × cello liris"
+      },
+      {
+        "num": "BABAK V · LIMA BINTANG",
+        "title": "Gesek Hangat ke Penutup Jenaka",
+        "desc": "G Mayor · 92 BPM · Gitar akustik & gesek × kuningan jenaka"
+      }
     ],
-    "platesH2": "Lembar Kunci Karakter, Still 1080p & Grid QC 40-Shot",
+    "platesH2": "Tokoh dan set",
     "platesSpan": "KLIK PELAT MANA PUN UNTUK INSPEKSI DI KAMAR GELAP",
     "thumbs": [
-      { "cap": "KAR · Kurator K-04", "modalCap": "KUNCI KARAKTER · K-04 (Kurator Arkeologi Inggris Hijau Mint)" },
-      { "cap": "KAR · B-99 Pemarah", "modalCap": "KUNCI KARAKTER · B-99 (Rekan Microwave Krem-Oranye)" },
-      { "cap": "KAR · Kurir R-07", "modalCap": "KUNCI KARAKTER · R-07 (Kurir Pengantar Kuning Terang Berkaki Satu)" },
-      { "cap": "SET · Kedai Boba Runtuh", "modalCap": "KUNCI SET · Kedai Boba Pasca-Apokaliptik Bersulur (Set Utama)" },
-      { "cap": "SET · Jalan Runtuh Pastel", "modalCap": "KUNCI SET · Jalan Niaga Pastel Pasca-Apokaliptik (Pengungkapan Akhir)" },
-      { "cap": "STILL 1080P · Pindai Babak I", "modalCap": "MASTER 1080P · BABAK I S02 (Pindai Laser Boba Membatu + Takarir Dwibahasa Bersih)" },
-      { "cap": "STILL 1080P · Babak IV 17d", "modalCap": "MASTER 1080P · BABAK IV S29 (Hologram Catatan Pesanan 17 Detik Terakhir)" },
-      { "cap": "STILL 1080P · Twist Babak V", "modalCap": "MASTER 1080P · BABAK V S39 (Pelintiran Akhir Perpanjangan Otomatis 47 Toko Mitra)" }
+      {
+        "cap": "KAR · Kurator K-04",
+        "modalCap": "KUNCI KARAKTER · K-04 (Kurator Arkeologi Inggris Hijau Mint)"
+      },
+      {
+        "cap": "KAR · B-99 Pemarah",
+        "modalCap": "KUNCI KARAKTER · B-99 (Rekan Microwave Krem-Oranye)"
+      },
+      {
+        "cap": "KAR · Kurir R-07",
+        "modalCap": "KUNCI KARAKTER · R-07 (Kurir Pengantar Kuning Terang Berkaki Satu)"
+      },
+      {
+        "cap": "SET · Kedai Boba Runtuh",
+        "modalCap": "KUNCI SET · Kedai Boba Pasca-Apokaliptik Bersulur (Set Utama)"
+      },
+      {
+        "cap": "SET · Jalan Runtuh Pastel",
+        "modalCap": "KUNCI SET · Jalan Niaga Pastel Pasca-Apokaliptik (Pengungkapan Akhir)"
+      },
+      {
+        "cap": "Pindai Babak I",
+        "modalCap": "BABAK I S02 (Pindai Laser Boba Membatu + Takarir Dwibahasa Bersih)"
+      },
+      {
+        "cap": "Babak IV 17d",
+        "modalCap": "BABAK IV S29 (Hologram Catatan Pesanan 17 Detik Terakhir)"
+      },
+      {
+        "cap": "Twist Babak V",
+        "modalCap": "BABAK V S39 (Pelintiran Akhir Perpanjangan Otomatis 47 Toko Mitra)"
+      }
     ],
     "qcCaption": "LEMBAR KONTAK QC VISUAL 40-SHOT (AUDIT FRAME PENUH S01–S40 · NOL PERGESERAN KARAKTER)",
     "qcModalCap": "LEMBAR KONTAK QC VISUAL 40-SHOT LENGKAP · S01—S40 NOL PERGESERAN KARAKTER/GAYA",
@@ -400,7 +668,7 @@
   "modals": {
     "prev": "← SEBELUMNYA",
     "next": "BERIKUTNYA →",
-    "close": "ESC · TUTUP",
+    "close": "TUTUP",
     "darkroomTitleTpl": "INSPEKTOR KAMAR GELAP · ROL {id} / 14 · {title}",
     "label8sStory": "Cerita 8d",
     "labelVisualDna": "DNA Visual",
@@ -409,7 +677,7 @@
     "copyEnBtn": "Salin Prompt Bahasa Inggris",
     "showreelTitle": "TEATER ANTOLOGI · SHOWREEL LENGKAP 14 GAYA (113 DETIK · STEREO 48KHZ)",
     "showreelDesc": "Seluruh 14 gaya visual murni × rol pertunjukan 8 detik terkunci ganda disusun berurutan (01 → 14), disetarakan kenyaringannya pada -16 LUFS.",
-    "skillTitle": "BRANKAS SKILL AGEN · PAKET MULTI-MODEL V4.0",
+    "skillTitle": "Pustaka keterampilan",
     "skillTabs": {
       "styles": "01 · Gaya Visual v4.0",
       "playbook": "02 · Panduan Sutradara v4.0",
@@ -451,5 +719,401 @@
     "loadedReelTpl": "ROL {id} DIMUAT · {title}",
     "checklistReset": "DAFTAR LAMPU HIJAU DIATUR ULANG",
     "langSwitchedTpl": "BAHASA · {name}"
+  },
+  "theatre": {
+    "screening": "Ruang pemutaran",
+    "studio": "Studio 3D",
+    "title": "Saat Layar Menyala",
+    "subtitle": "Tonton filmnya dan salin prompt bahasa Inggris untuk tiap bidikan.",
+    "showreel": "Reel 14 gaya",
+    "browse": "Jelajahi film",
+    "copy": "Salin prompt",
+    "copied": "Prompt bahasa Inggris disalin",
+    "viewPrompt": "Lihat prompt",
+    "menu": "Menu",
+    "language": "Bahasa",
+    "skip": "Ke isi utama",
+    "categories": [
+      "Semua",
+      "Gaya visual",
+      "Kamera dan cahaya",
+      "Penyuntingan dan transisi",
+      "Proses menggambar",
+      "Studi film"
+    ],
+    "genres": [
+      "Semua gaya",
+      "Realisme",
+      "Ilustrasi",
+      "Miniatur dan stop motion",
+      "Animasi bergaya"
+    ],
+    "filters": "Filter",
+    "search": "Cari",
+    "empty": "Tidak ada film yang cocok",
+    "clear": "Hapus filter",
+    "manual": "Gagal menyalin otomatis. Salin teks yang dipilih di bawah.",
+    "problem": "Gagal memuat. Coba lagi.",
+    "seek": "Posisi pemutaran",
+    "ratio": "Rasio aspek",
+    "fullscreen": "Layar penuh",
+    "exitFullscreen": "Keluar dari layar penuh",
+    "tray": "Putar trailer",
+    "caseTitle": "Lima Bintang",
+    "excerpt": "Cuplikan film",
+    "lesson": "Prompt pembelajaran berdasarkan bidikan akhir",
+    "original": "Prompt gaya",
+    "template": "Templat dua kolom",
+    "style": "Gaya visual",
+    "details": "Detail film",
+    "toc": "Daftar isi",
+    "reference": "Referensi",
+    "related": "Film terkait",
+    "example": "Contoh bidikan",
+    "retry": "Coba lagi",
+    "top": "Kembali ke atas",
+    "noMatches": "Bahasa tidak ditemukan",
+    "selection": "Pilih kategori",
+    "about": "Tentang ruang pemutaran",
+    "download": "Unduh",
+    "zoom": "Perbesar",
+    "back": "Kembali",
+    "shots": [
+      "Memindai gelas",
+      "Hologram di meja",
+      "Menembus dinding",
+      "Pesanan terakhir",
+      "Jalanan terbangun",
+      "Reaksi robot"
+    ],
+    "lessons": [
+      "Dalam bidikan dua tokoh, sinar pemindai mengarahkan mata dari gelas ke wajah.",
+      "Sisakan ruang di antara robot agar proyeksi merah muda muncul dari meja.",
+      "Benturan membuka jalan bagi kurir di tengah debu. Ambang pintu membingkai kedatangannya.",
+      "Pertahankan posisi ketiganya saat wajah mereka tersapu cahaya emas. Penonton ikut membaca.",
+      "Mundur saat papan-papan menyala. Kesalahan kecil menjadi lelucon sepanjang jalan.",
+      "Potong dari jalan ke reaksi jarak dekat. Beri jeda pada tatapan sebelum dialog."
+    ],
+    "wings": [
+      "Praproduksi",
+      "Lokasi syuting",
+      "Suara",
+      "Pascaproduksi"
+    ],
+    "rooms": [
+      "Ruang penulis",
+      "Studio seni",
+      "Tokoh dan set",
+      "Papan cerita",
+      "Studio kamera",
+      "Tata cahaya",
+      "Ruang latihan",
+      "Produksi virtual",
+      "Sulih suara",
+      "Foley dan efek",
+      "Studio musik",
+      "Ruang mixing",
+      "Ruang sunting",
+      "Transisi",
+      "Komposit dan warna",
+      "Ruang tinjau"
+    ],
+    "devices": [
+      "Mesin tik",
+      "Penyangga kanvas",
+      "Meja putar",
+      "Meja cahaya",
+      "Dolly kamera",
+      "Lampu sorot",
+      "Panggung",
+      "Dinding monitor",
+      "Mikrofon",
+      "Meja foley",
+      "Piano",
+      "Konsol audio",
+      "Mesin sunting",
+      "Penyambung film",
+      "Panel warna",
+      "Proyektor"
+    ],
+    "overview": "Tampilan umum",
+    "rotate": "Seret untuk memutar",
+    "roomGuide": "Pilih alat untuk mencobanya.",
+    "pan": "Putar sudut pandang",
+    "directory": "Daftar ruang",
+    "method": "Metode",
+    "result": "Hasil",
+    "check": "Pemeriksaan",
+    "source": "Baca panduan teknis",
+    "stepBack": "Ruang sebelumnya",
+    "stepNext": "Ruang berikutnya",
+    "resetView": "Atur ulang tampilan",
+    "no3d": "Perangkat ini menampilkan gambar diam. Semua demonstrasi tetap tersedia di bawah.",
+    "scene": "Studio pesisir",
+    "tour": "Pilih ruang",
+    "closeup": "Masuk",
+    "beats": [
+      "Aturan",
+      "Motif",
+      "Kejutan"
+    ],
+    "beatNotes": [
+      "Pintu gulung hanya terbuka jika toko mendapat lima bintang.",
+      "Toko menjaga peringkatnya. Sang kurir harus menyelesaikan pesanan setelah tiga abad.",
+      "Ulasan itu menerangi seluruh jalan. Masih ada 47 toko lagi."
+    ],
+    "turn": "Putar tokoh",
+    "frames": "bingkai",
+    "boards": [
+      "Pindai",
+      "Pesan",
+      "Kejutan"
+    ],
+    "shotsCamera": [
+      "Bidikan lebar",
+      "Balik jarak dekat",
+      "Kembali ke aksi"
+    ],
+    "lighting": [
+      "Siang",
+      "Pintu tertutup",
+      "Alarm",
+      "Ingatan"
+    ],
+    "performance": "Jeda",
+    "layers": [
+      "Lingkungan",
+      "Langkah",
+      "Suara",
+      "Proyektor"
+    ],
+    "tracks": [
+      "Laut",
+      "Foley",
+      "Dialog",
+      "Mesin"
+    ],
+    "listen": "Dengarkan",
+    "solo": "Solo",
+    "stop": "Hentikan",
+    "volume": "Level",
+    "cast": [
+      "Operator A",
+      "Operator B"
+    ],
+    "take": [
+      "Hanya ada satu orang di luar sana.",
+      "Berarti kita punya penonton."
+    ],
+    "drama": [
+      "Dialog",
+      "Krisis",
+      "Keputusan"
+    ],
+    "edits": [
+      "Mendahului",
+      "Ekor",
+      "Jeda"
+    ],
+    "deliveries": [
+      "Bersih",
+      "Dwibahasa",
+      "Tanpa musik",
+      "Pratinjau"
+    ],
+    "method0": [
+      "Tetapkan satu aturan dunia, satu kepentingan nyata lawan dan satu pembalikan. Catat gambar, suara, perbedaan informasi, keputusan dan fungsi dialog pada setiap ketukan.",
+      "Daftar ketukan cerita",
+      "Apakah motifnya jelas saat pertama ditonton?"
+    ],
+    "method1": [
+      "Pertahankan bentuk, bahan dan sapuan kuas. Isi {SUBJECT} dengan subjek dan {LIGHTING_AND_CAMERA} dengan cahaya serta lensa.",
+      "Templat gaya yang bisa dipakai ulang",
+      "Apakah tokoh dan tekstur konsisten di lokasi baru?"
+    ],
+    "method2": [
+      "Gambar tampak depan, samping dan belakang lengkap dengan warna, siluet dan gerak khas. Catat sumbu, tokoh, properti dan layar dalam cerita secara terpisah.",
+      "Lembar model dan empat catatan kontinuitas",
+      "Bisakah siluet dikenali dalam tiga detik?"
+    ],
+    "method3": [
+      "Mulai dengan 16–20 panel berasio 16:9. Rekam suara sejak awal pada kecepatan alami. Sunting dengan takarir dwibahasa dan uji cerita sebelum membuat video.",
+      "Animatik bersuara",
+      "Bisakah penonton mengikuti tanpa membaca naskah?"
+    ],
+    "method4": [
+      "Tunjukkan jarak dalam bidikan lebar. Ambil sudut balik dekat tanpa melintasi sumbu 180°, lalu kembali ke aksi. Satu gerakan utama per bidikan.",
+      "Tanda dolly dan rencana tiga bidikan",
+      "Apakah kiri dan kanan tetap jelas setelah melewati latar depan?"
+    ],
+    "method5": [
+      "Beri sumber pada setiap cahaya. Dalam gaya 06, layar menggantikan matahari saat pintu ditutup. Alarm memerahkan dinding. Gunakan satu proyektor untuk kenangan.",
+      "Empat kondisi cahaya",
+      "Apakah bayangan dan pantulan mengikuti sumbernya?"
+    ],
+    "method6": [
+      "Melangkah ke tanda, tunggu satu ketukan, lalu lawan main memiringkan kepala. Beri satu perubahan emosi per aksi. Baca gerakan sebelum reaksi kecil.",
+      "Posisi pemain dan irama adegan",
+      "Tanpa suara, tampakkah siapa yang memutuskan lebih dahulu?"
+    ],
+    "method7": [
+      "Kunci satu panel sebagai bingkai awal. Uji tiga bidikan dan pergantian cahaya di set yang sama. Bagi bidikan S, A dan B menurut bobot drama ke enam mesin. Dekode seluruh hasil, hapus duplikat dan periksa bunyi liar.",
+      "Bingkai awal yang disetujui dan prioritas bidikan",
+      "Apakah arah, permukaan dan sudut tetap sesuai di bawah cahaya baru?"
+    ],
+    "pair": [
+      "Dolly maju",
+      "Zoom di tempat"
+    ],
+    "parallax": "Jeda pada 2,4 detik dan amati lentera kanan. Dolly telah melewati dermaga. Zoom hanya memperbesar gambar. Keduanya tanpa suara.",
+    "acts": [
+      "Langkah",
+      "Jeda",
+      "Reaksi"
+    ],
+    "priority": [
+      "Akting utama",
+      "Penghubung",
+      "Sisipan"
+    ],
+    "method8": [
+      "Dengarkan kedua suara mentah VoxCPM2 pada kecepatan alami sebelum menentukan waktu gambar. Buat ulang jika dialog berubah. Pakai rekaman yang sama untuk perubahan EQ.",
+      "Dialog mentah tiap tokoh",
+      "Apakah jeda dan jarak antarsuara terasa alami?"
+    ],
+    "method9": [
+      "Jaga suara laut tetap mengalir. Tepatkan langkah saat kaki menyentuh tanah. Geser beberapa bingkai lalu kembalikan ke ±1 bingkai. Redupkan suasana sejenak untuk mengubah sudut dengar.",
+      "Trek lingkungan, kontak dan efek subjektif",
+      "Tanpa dialog, apakah langkah mendekat dan proyektor mulai terdengar?"
+    ],
+    "method10": [
+      "Tulis bagian instrumental per babak. Catat awal, akhir dan alasan setiap keheningan. Sisakan 30–45% film tanpa musik.",
+      "Daftar musik per babak",
+      "Cukupkah suara lingkungan dan aksi untuk bercerita?"
+    ],
+    "method11": [
+      "Periksa campuran kasar tanpa musik. Dengarkan tiap trek sendiri dan sisakan ruang 1,8–4,5 kHz pada musik untuk dialog. Empat trek 48 kHz diputar serempak selama sepuluh detik. Pada 100% hasilnya sama dengan campuran akhir.",
+      "Trek terpisah dan campuran akhir",
+      "Apakah kedua kalimat jelas di atas ombak? Apakah sakelar berbunyi tepat sebelum layar menyala?"
+    ],
+    "withoutMusic": "Waktu tanpa musik",
+    "finishedMix": "Tonton hasil akhir",
+    "sourceAudio": "Studi pesisir · Suara bahasa Inggris",
+    "method12": [
+      "Tulis EDL dalam bingkai utuh pada 24 fps. Beri 2–5 detik untuk dialog, 0,75–2 untuk krisis dan 5–10 untuk keputusan. Potong mengikuti napas dan gerakan.",
+      "Daftar sunting per bingkai",
+      "Apakah keputusan tetap jelas bila dipotong lebih awal?"
+    ],
+    "method13": [
+      "Pada potongan J, majukan suara berikutnya 8–24 bingkai. Pada L biasa, lanjutkan suara sebelumnya 6–20 bingkai. Tahan jeda komedi 10–24 bingkai.",
+      "Titik potong gambar dan suara terpisah",
+      "Wajah siapa yang terlihat saat suara terdengar?"
+    ],
+    "method14": [
+      "Rekam layar kosong. Lacak empat sudut dan tambahkan teks di pascaproduksi. Tahan teks utama 24–36 bingkai, beri jarak minimal dua bingkai antartakarir dan periksa BT.709.",
+      "Komposit, warna dan waktu takarir",
+      "Apakah teks terbaca pada kecepatan normal dan melekat pada layar bergerak?"
+    ],
+    "method15": [
+      "Periksa bingkai yang hilang dan sinkronisasi. Tinjau versi bersih, dwibahasa, tanpa musik dan pratinjau secara terpisah. Ganti mode untuk simulasi.",
+      "Empat versi dan laporan mutu",
+      "Tidak ada bingkai hilang dan selisih paling banyak satu bingkai?"
+    ],
+    "rhythm": "Durasi bidikan",
+    "offset": "Geser suara",
+    "hold": "Durasi jeda",
+    "sync": "Selisih sinkronisasi",
+    "release": [
+      "Tanpa takarir atau grafis",
+      "Dua baris Mandarin dan Inggris",
+      "Dialog dan efek dipertahankan",
+      "Salinan ringan untuk ditonton"
+    ],
+    "actual": "Agar embusan napas utuh, suara contoh ini diperpanjang 30 bingkai dari F078 ke F108.",
+    "monitor": "Monitor gambar",
+    "animatic": "Animatik",
+    "finalShot": "Bidikan akhir",
+    "stageClip": "Satu Penonton",
+    "reconstructed": "Animatik bersuara yang direkonstruksi dari bidikan akhir",
+    "syncOK": "Sinkron",
+    "syncBad": "Sesuaikan waktu",
+    "cutTitles": [
+      "Uap sebelum kereta · Potongan J",
+      "Napas di luar · Potongan L",
+      "Titik cahaya · Kesamaan bentuk",
+      "Menyeberangi celah · Sambungan gerak",
+      "Dua mesin menyala · Montase paralel",
+      "Cipratan senyap · Potongan komedi"
+    ],
+    "atelierTitles": [
+      "Pasang di kertas · Cat air",
+      "Tinta demi tinta · Cetak tinggi",
+      "Senja kertas · Kolase sobek",
+      "Lautan garis · Arsiran pena",
+      "Cahaya di kertas gelap · Titik-titik",
+      "Cahaya menembus pasir · Meja pasir"
+    ],
+    "cutNotes": [
+      "Kereta terdengar di balik tutup panci 18 bingkai sebelum jembatan bersalju terlihat.",
+      "Napas di kabin terus terdengar 30 bingkai setelah penyelam muncul.",
+      "Lihat sedikit di bawah tengah. Nyala lentera menggantikan kubus biru.",
+      "Ikuti tangan pelari ke roda depan. Keduanya naik ke kanan.",
+      "Enam bidikan menyusut dari 42 ke 16 bingkai. Pembuat jam mendapat 30 untuk bereaksi.",
+      "Setelah kontak, gambar terus bergerak dalam satu detik keheningan penuh."
+    ],
+    "atelierNotes": [
+      "Lihat sapuan mendatar di air dan goresan gelap terakhir yang memisahkan penonton dari bayangannya.",
+      "Layar tidak tercetak. Pelat gelap terakhir membentuk penonton.",
+      "Cari bayangan di bawah tepi sobekan terang dan pantulan dari tumpukan potongan.",
+      "Ikuti arsiran silang tebing, lengkung kain dan garis air yang hampir mendatar.",
+      "Sosok muncul dari kertas gelap yang belum disentuh saat titik di sekitarnya memadat.",
+      "Perhatikan butiran di tepi layar yang disapu dan garis cahaya di kaki penonton."
+    ],
+    "cameraTitles": [
+      "Dolly maju di dermaga",
+      "Zoom dari dermaga",
+      "Mengikuti kapal tunda",
+      "Pan dari jam ke layar kapal",
+      "Crane di atas atap",
+      "Mengitari proyektor",
+      "Dolly zoom di selasar",
+      "Alih fokus melintasi teluk",
+      "Satu Penonton · Cahaya bermotivasi",
+      "Cahaya belakang lewat kerai"
+    ],
+    "cameraNotes": [
+      "Pelampung dan lampu gantung keluar dari bingkai sementara menara tetap dekat tengah.",
+      "Lentera kanan atas membesar dan tetap terlihat bersama tiang hingga akhir.",
+      "Tatap cerobong bergaris dan bandingkan kecepatan tambatan dekat dengan derek di belakang.",
+      "Ikuti dua baris lampu dari jam ke ujung dermaga dan layar merah di bawah bulan.",
+      "Saat atap turun terlihat perahu mainan, lalu lorong tengah dan lima baris kursi merah.",
+      "Jarak gulungan menyempit saat lensa dan berkas cahaya terlihat.",
+      "Tombol luar baris tengah menjaga jarak saat lengkungan jauh membesar.",
+      "Kawat menyilang mengabur dan pagar serta jeruji menara jauh menajam.",
+      "Setelah klik, ikuti cahaya hangat dari layar ke lipatan tirai dan air di sekitar kursi.",
+      "Garis cahaya di sela kerai berganti tepi terang pada pegangan kanan atas dan lingkar kuningan."
+    ],
+    "handbook": "Panduan sutradara",
+    "guide": "Panduan produksi",
+    "shelf": "Pustaka keterampilan",
+    "chapters": "Semua bab",
+    "making": "Di balik layar",
+    "score": "Musik dalam lima babak",
+    "design": "Tokoh dan set",
+    "manualIntro": "Delapan bab dari dialog pertama hingga campuran akhir, dengan bidikan yang bisa ditonton sambil membaca.",
+    "guideIntro": "Ikuti Lima Bintang dari papan cerita ke layar. Amati potongan, dengarkan musik lima babak dan periksa tokoh serta set.",
+    "audition": "Dengarkan potongan ini",
+    "fixed": "Contoh asli",
+    "draftTiming": "Cipratan berlangsung enam bingkai. Hening mulai F102. Geser untuk memilih saat suara kembali.",
+    "caseSource": "Trailer Lima Bintang",
+    "viewTemplate": "Lihat templat",
+    "copyTemplate": "Salin templat",
+    "silent": "Tanpa suara",
+    "picture": "Gambar",
+    "audio": "Suara",
+    "studyPrompt": "Prompt pembelajaran bahasa Inggris",
+    "reelTitle": "14 gaya dalam satu reel",
+    "allStrokes": "Studi gambar pesisir",
+    "simulation": "Simulasi"
   }
 }

@@ -1,0 +1,255 @@
+[
+  {
+    "id": "cut-01",
+    "titleZh": "蒸汽先到 · J 型剪辑",
+    "titleEn": "Steam Before the Train · J-Cut",
+    "seconds": 8.0,
+    "video": "cut-01.mp4",
+    "poster": "cut-01.webp",
+    "prompt": "Cut an eight-second miniature at 24 fps. Start in a locked medium shot of a small, long-eared cook lifting a copper pot lid. Window blue meets a single candle. Let the lid rattle and the broth bubble. At 2.00 seconds bring in the separate chuffs of a locomotive while two curls of steam still frame the cook. Wait 18 frames. At 2.75 seconds cut straight to a wide snowy viaduct with the steam train moving right. Leave the shot running as a jointed claw reaches through the arch and lifts a carriage. Keep the whistle on the rail shot. Use only kitchen and train sounds, with no music, dialogue, titles or dissolves.",
+    "noteZh": "锅盖还没移开时先听车轮的节拍，再数到雪桥出现前的 18 帧。",
+    "noteEn": "Listen for the train under the pot lid, 18 frames before the snowy bridge appears.",
+    "sourceIds": [
+      "style_08",
+      "style_05"
+    ],
+    "cutFrame": 66,
+    "cutFrames": [
+      66
+    ],
+    "offsetFrames": -18,
+    "posterFrame": 53,
+    "fps": 24,
+    "frameCount": 192,
+    "sourceRanges": [
+      [
+        "style_08",
+        0,
+        66
+      ],
+      [
+        "style_05",
+        18,
+        144
+      ]
+    ],
+    "audioCutFrame": 48
+  },
+  {
+    "id": "cut-02",
+    "titleZh": "舱外的一口气 · L 型剪辑",
+    "titleEn": "One Breath Outside · L-Cut",
+    "seconds": 6.5,
+    "video": "cut-02.mp4",
+    "poster": "cut-02.webp",
+    "prompt": "Build a 6.5-second underwater scene at 24 fps. Frame a tense crewman on the left and a wet brass porthole on the right. Let the flashlight graze the rim as a huge eyelid opens on the far side. At 3.25 seconds cut from the close cabin view to a diver suspended on the left in a blue-black wide shot. Carry the cabin rumble and the man's exhale across that picture cut for exactly 30 frames. At 4.50 seconds give the track over to underwater bubbles as a luminous jellyfish unfurls from the right. Preserve the pause between the two figures. Use a hard picture cut, no score, speech, graphics or artificial camera moves.",
+    "noteZh": "潜水员已经入画，舱里那口呼气还会再留 30 帧。",
+    "noteEn": "Hear the cabin exhale continue for 30 frames after the diver appears.",
+    "sourceIds": [
+      "style_01",
+      "style_10"
+    ],
+    "cutFrame": 78,
+    "cutFrames": [
+      78
+    ],
+    "offsetFrames": 30,
+    "posterFrame": 67,
+    "fps": 24,
+    "frameCount": 156,
+    "sourceRanges": [
+      [
+        "style_01",
+        62,
+        140
+      ],
+      [
+        "style_10",
+        24,
+        102
+      ]
+    ],
+    "audioCutFrame": 108
+  },
+  {
+    "id": "cut-03",
+    "titleZh": "一粒光 · 图形匹配",
+    "titleEn": "A Point of Light · Graphic Match",
+    "seconds": 7.0,
+    "video": "cut-03.mp4",
+    "poster": "cut-03.webp",
+    "prompt": "Make a silent seven-second graphic match at 24 fps. Begin on an extreme wide, nearly white hall with a mirrored floor, one tiny visitor and a cobalt cube suspended inside a tall lintel. Let a raised hand turn the cube cyan. At 3.00 seconds replace that glowing center with the flame of an old lantern on a fogbound pier. Keep both bright cores halfway across the frame and just below the horizontal centerline. Cut directly from cool high-key light to amber against deep green. Let the watcher raise the lantern as a hull takes shape through the fog. Leave the entire soundtrack empty. No zoom through the light, flash, dissolve or text.",
+    "noteZh": "盯住画面中央略偏下的蓝方块，下一帧提灯的火光会落在同一点。",
+    "noteEn": "Fix your eye just below center as the blue cube gives way to a lantern flame in the same spot.",
+    "sourceIds": [
+      "style_03",
+      "style_07"
+    ],
+    "cutFrame": 72,
+    "cutFrames": [
+      72
+    ],
+    "offsetFrames": 0,
+    "posterFrame": 71,
+    "fps": 24,
+    "frameCount": 168,
+    "sourceRanges": [
+      [
+        "style_03",
+        12,
+        84
+      ],
+      [
+        "style_07",
+        24,
+        120
+      ]
+    ],
+    "silent": true,
+    "secondShotCrop": [
+      152,
+      0,
+      960,
+      540
+    ]
+  },
+  {
+    "id": "cut-04",
+    "titleZh": "越过断面 · 动势匹配",
+    "titleEn": "Across the Gap · Match on Action",
+    "seconds": 7.0,
+    "video": "cut-04.mp4",
+    "poster": "cut-04.webp",
+    "prompt": "Stage a seven-second match on action at 24 fps. Track a runner in a yellow raincoat from the side across a wet rooftop. Hold the rightward direction through the glance back, the splash of each stride and the crouch on the lip. Let the rain fall away as the arms swing up. At 4.00 seconds, just as the runner leaves the edge, cut to a motorcycle clearing the end of a broken overpass on the same rising diagonal. Change scale sharply, from a close tracking shot to a graphic wide with red clouds and a cyan exhaust streak. Land the motor burst on the cut. Keep only rain, footfalls and engine noise. No mirrored frames, speed ramp, score or captions.",
+    "noteZh": "把视线从黄雨衣伸出的手移到抬起的前轮，两个动作都向右上方冲。",
+    "noteEn": "Follow the runner’s reaching hand into the rising front wheel as both drive up and right.",
+    "sourceIds": [
+      "style_02",
+      "style_13"
+    ],
+    "cutFrame": 96,
+    "cutFrames": [
+      96
+    ],
+    "offsetFrames": 0,
+    "posterFrame": 121,
+    "fps": 24,
+    "frameCount": 168,
+    "sourceRanges": [
+      [
+        "style_02",
+        26,
+        122
+      ],
+      [
+        "style_13",
+        33,
+        105
+      ]
+    ]
+  },
+  {
+    "id": "cut-05",
+    "titleZh": "同一根发条 · 平行剪辑",
+    "titleEn": "Two Machines Wind Up · Parallel Editing",
+    "seconds": 8.0,
+    "video": "cut-05.mp4",
+    "poster": "cut-05.webp",
+    "prompt": "Intercut two mechanical contests over eight seconds at 24 fps. In soft window light a clockmaker turns a key in a metal raven. In a hard pool of amber light a man strains against a robot across another table. Keep each human on the left. Alternate seven shots lasting 42, 36, 28, 22, 18, 16 and 30 frames. Pair the red eye switching on with mounting pressure in the robot arm. Cut from the opening wings to sparks at the elbow, then return to the startled clockmaker as the gears fly. Let ticking and sharp breaths punctuate a rising mechanical strain. Keep the final reaction longer than the impact. Straight cuts only, no music, narration or titles.",
+    "noteZh": "前六段从 42 帧逐次缩到 16 帧，火花一闪后，给钟表匠的反应留足 30 帧。",
+    "noteEn": "Watch six shots contract from 42 to 16 frames before the clockmaker gets a full 30 frames to react.",
+    "sourceIds": [
+      "style_11",
+      "style_09"
+    ],
+    "cutFrame": 42,
+    "cutFrames": [
+      42,
+      78,
+      106,
+      128,
+      146,
+      162
+    ],
+    "offsetFrames": 0,
+    "posterFrame": 152,
+    "fps": 24,
+    "frameCount": 192,
+    "sourceRanges": [
+      [
+        "style_11",
+        0,
+        42
+      ],
+      [
+        "style_09",
+        10,
+        46
+      ],
+      [
+        "style_11",
+        42,
+        70
+      ],
+      [
+        "style_09",
+        48,
+        70
+      ],
+      [
+        "style_11",
+        70,
+        88
+      ],
+      [
+        "style_09",
+        72,
+        88
+      ],
+      [
+        "style_11",
+        88,
+        118
+      ]
+    ]
+  },
+  {
+    "id": "cut-06",
+    "titleZh": "溅落无声 · 冷面停顿",
+    "titleEn": "The Silent Splash · Deadpan Cut",
+    "seconds": 7.0,
+    "video": "cut-06.mp4",
+    "poster": "cut-06.webp",
+    "prompt": "Make a seven-second visual punch line at 24 fps. Follow a masked dancer through one turn in flecks of gold sunlight. Keep her outstretched arm and the arc of clear water readable as they sweep left. At 4.00 seconds cut hard to a locked, sunlit kitchen where a coffee machine fires a brown arc toward a sleepy man. Allow six frames of spray noise. As it reaches his face at 4.25 seconds, drop the whole soundtrack to silence for exactly 24 frames while the picture keeps moving. At 5.25 seconds restore the sputter and a small wet plop. Hold his flat expression until the end. No reaction zoom, freeze frame, music, laughter or titles.",
+    "noteZh": "咖啡碰到脸时，画面照常往前走，声音却整整消失一秒。",
+    "noteEn": "At first contact the picture keeps moving through one full second of silence.",
+    "sourceIds": [
+      "style_12",
+      "style_14"
+    ],
+    "cutFrame": 96,
+    "cutFrames": [
+      96
+    ],
+    "offsetFrames": 6,
+    "posterFrame": 124,
+    "fps": 24,
+    "frameCount": 168,
+    "sourceRanges": [
+      [
+        "style_12",
+        48,
+        144
+      ],
+      [
+        "style_14",
+        84,
+        156
+      ]
+    ],
+    "silenceFrames": [
+      102,
+      126
+    ]
+  }
+]

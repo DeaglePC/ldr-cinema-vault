@@ -4,19 +4,19 @@
     "nativeName": "Nederlands",
     "englishName": "Dutch",
     "dir": "ltr",
-    "htmlTitle": "LDR Cinema Vault — 14 archief-filmstijlen & multi-model pijplijn v4.0"
+    "htmlTitle": "LDR Cinema Vault · Filmzaal"
   },
   "nav": {
     "brandSub": "14 VISUELE STIJLEN · REGIEHANDBOEK · PIJPLIJN V4",
-    "screening": "01 · Filmzaal",
-    "playbook": "02 · Regiehandboek",
-    "pipeline": "03 · Filmpijplijn",
-    "skillVault": "Skill Vault",
+    "screening": "Filmzaal",
+    "playbook": "Regiehandboek",
+    "pipeline": "Productiegids",
+    "skillVault": "Vaardighedenbibliotheek",
     "showreel": "▶ Showreel · 113s",
     "langAuto": "Systeemtaal volgen",
     "langAutoSub": "Browsertaal automatisch herkennen",
     "langSearchPlaceholder": "Taal zoeken...",
-    "langModalTitle": "INTERFACETAAL · PROMPTS BLIJVEN ENGELS",
+    "langModalTitle": "Taal",
     "langBtnAutoPrefix": "AUTO"
   },
   "edgeRail": {
@@ -35,10 +35,10 @@
     "hudTech": "OMNI 1.2 FLASH · DUAL-LOCK · 24FPS",
     "scope169": "16:9",
     "scope239": "2.39:1 SCOPE",
-    "prev": "← VORIGE",
+    "prev": "VORIGE",
     "play": "AFSPELEN",
     "pause": "PAUZE",
-    "next": "VOLGENDE →",
+    "next": "VOLGENDE",
     "playPillPlay": "AFSPELEN · SPACE",
     "playPillPause": "PAUZE · SPACE",
     "soundOff": "GELUID UIT",
@@ -59,7 +59,7 @@
     "darkroomBtn": "Donkere kamer ↗",
     "catalogEyebrow": "VOLLEDIGE INDEX · BEWEEG OVER EEN ROL VOOR LIVE WEERGAVE",
     "catalogH2Html": "Het archief-<em>contactvel</em>",
-    "searchPlaceholder": "Zoek stijl / studio... [/]",
+    "searchPlaceholder": "Zoek stijl / studio…",
     "filterAll": "Alle 14 rollen",
     "filterBase": "Kern 01–06",
     "filterAdv": "NAS-archief 07–14",
@@ -82,7 +82,11 @@
       "story": "In een diepzee-duikklok onder hoge druk laat een bezwete berger zijn zaklamp langs de patrijspoort glijden, terwijl in de pikzwarte afgrond buiten een kolossale bioluminescente leviathanpupil traag opengaat.",
       "dna": "Huid met subsurface scattering en vochtige microvezelstoffen + 70% schilderen met duisternis + één praktisch warm hoofdlicht + 35mm anamorfische dispersie en filmkorrel",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3 · MAGI-2",
-      "tags": ["Schilderen met duisternis", "Eén praktisch hoofdlicht", "35mm anamorfisch"]
+      "tags": [
+        "Schilderen met duisternis",
+        "Eén praktisch hoofdlicht",
+        "35mm anamorfisch"
+      ]
     },
     {
       "id": "02",
@@ -90,7 +94,11 @@
       "story": "In een door regen gegeselde cyberpunk-neonnacht sprint een jonge koerier in een felgele regenjas over spiegelgladde daken en springt over een neonkloof richting een gloeiend cyaankleurig uithangbord.",
       "dna": "3D-ruimtelijk perspectief verpakt in ruwe zichtbare 2D olie-/gouache-penseelstreken + explosief neoncontrast van magenta, cyaan en amber + onrustige handheld Dutch-angle camera",
       "route": "Eerste-frame anker (anti-3D-drift) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Geschilderd 2.5D", "Cyberpunk-contrast", "Handheld Dutch angle"]
+      "tags": [
+        "Geschilderd 2.5D",
+        "Cyberpunk-contrast",
+        "Handheld Dutch angle"
+      ]
     },
     {
       "id": "03",
@@ -98,7 +106,11 @@
       "story": "Onder een torenhoge witte boog op een eindeloze lichtgrijze spiegelende zoutvlakte raakt een langgerekte geometrische figuur zachtjes een zwevende Zima-blauwe kubus aan, waardoor één vlijmscherpe blauwe rimpeling over het water trekt.",
       "dna": "Vlijmscherpe dikke zwarte inktcontouren + langgerekte hoekige proporties + serene vlakke matte papiervlakken + één enkele focale accentkleur",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · Seedance 2.6 · MAGI-2 (rotsvast 2D-slot)",
-      "tags": ["Minimalistisch 2D", "Architecturale symmetrie", "Eén accentkleur"]
+      "tags": [
+        "Minimalistisch 2D",
+        "Architecturale symmetrie",
+        "Eén accentkleur"
+      ]
     },
     {
       "id": "04",
@@ -106,7 +118,11 @@
       "story": "Over kristallijnen paarse duinen onder twee manen houdt een astronaut in een oranje-wit retropak stil en staart omhoog, terwijl opwaaiend zand verandert in lichtgevende poollichtlinten die spiraalsgewijs hemelwaarts stijgen.",
       "dna": "Verfijnde Europese klare-lijn fijne zwarte inktlijnen + pastelkleurige cel-verlopen in zwavelgeel, lavendel en koraal + poëtische sci-fi verwondering",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · Seedance 2.6 · Vidu Q4",
-      "tags": ["Klare lijn", "Pastelverlopen", "Poëtische sci-fi"]
+      "tags": [
+        "Klare lijn",
+        "Pastelverlopen",
+        "Poëtische sci-fi"
+      ]
     },
     {
       "id": "05",
@@ -114,7 +130,11 @@
       "story": "Over een met sneeuw bestrooid Alpien stenen viaduct puft een warm verlichte stoomtrein, totdat een kolossale mechanische tentakel uit het dal oprijst en een rijtuig als een plastic speelgoedje weggrist.",
       "dna": "Vergrendeld hoog 135mm telelens-standpunt + extreem ondiepe tilt-shift bokeh + mierkleine 2%-figuurtjes + vinnige miniatuur stop-motion cadans",
       "route": "Vergrendelde camera Dual-Frame · Google Flow Omni 1.2 Flash · Kling 4.5",
-      "tags": ["135mm tilt-shift", "HO-schaal diorama", "Droogkomische absurditeit"]
+      "tags": [
+        "135mm tilt-shift",
+        "HO-schaal diorama",
+        "Droogkomische absurditeit"
+      ]
     },
     {
       "id": "06",
@@ -122,7 +142,11 @@
       "story": "In een door ranken overwoekerde post-apocalyptische bubble-teawinkel schudden twee retrogelakte archeologierobots een versteende beker boba-thee en beschijnen die met holografische scanners.",
       "dna": "Strakke gestileerde PBR 3D + mat gelakt metaal met subtiele randslijtage + door de scène gemotiveerde praktische belichting + droogkomische timing",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · MiniMax H3 · RTX 5080 Wan 2.2",
-      "tags": ["Gestileerde PBR", "Retro-afwerking", "Droogkomische satire"]
+      "tags": [
+        "Gestileerde PBR",
+        "Retro-afwerking",
+        "Droogkomische satire"
+      ]
     },
     {
       "id": "07",
@@ -130,7 +154,11 @@
       "story": "Op een eeuwenoude houten pier gehuld in smaragd-petrol mist heft een hoekige detective langzaam een warme amberkleurige olielantaarn op, terwijl de boeg van een geluidloos spookschip uit de pikzwarte nevel opdoemt.",
       "dna": "Hoekige gestileerde 3D-vormen gehuld in dikke zichtbare paletmes-olieverfstreken + diep smaragdgroen low-key palet + één warm amber tegenlicht",
       "route": "Eerste-frame anker (behoudt penseelstreek) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Impasto olieverf", "Diep smaragd low-key", "Enkel tegenlicht"]
+      "tags": [
+        "Impasto olieverf",
+        "Diep smaragd low-key",
+        "Enkel tegenlicht"
+      ]
     },
     {
       "id": "08",
@@ -138,7 +166,11 @@
       "story": "In een maanverlichte zolderkeuken met flikkerend kaarslicht licht een piepklein wezentje van klei en vilt vol subtiele vingerafdrukken een zilveren deksel op, waarop zes paar bleek gloeiende ogen zichtbaar worden.",
       "dna": "Handgeboetseerde plasticine klei-vingerafdrukken, mat miniatuur wolvilt en glanzende natte siliconen + clash tussen warme kaars en koud middernachtblauw + macro 12fps stop-motion",
       "route": "Eerste-frame anker · Google Flow · Kling 4.5 · RTX 5080 Wan 2.2",
-      "tags": ["Klei-vingerafdrukken", "Warm vs koud licht", "12fps stop-motion"]
+      "tags": [
+        "Klei-vingerafdrukken",
+        "Warm vs koud licht",
+        "12fps stop-motion"
+      ]
     },
     {
       "id": "09",
@@ -146,7 +178,11 @@
       "story": "In een door rook verstikte jaren-80 kroeg doet een gehavende vechtersbaas armpje drukken tegen een verroeste zware bionische arm en slaat die dwars door de ijzeren tafel in een regen van vonken en stoom.",
       "dna": "Zware variabele zwarte inktcontouren + grillige kruisarcering in de schaduwen + onverzadigde olijfgroene en roest-amber jaren-80 cel-korrel",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · Wan 3.0 · Vidu Q4",
-      "tags": ["Dikke inktlijnen", "Kruisarcering", "Jaren-80 cel-korrel"]
+      "tags": [
+        "Dikke inktlijnen",
+        "Kruisarcering",
+        "Jaren-80 cel-korrel"
+      ]
     },
     {
       "id": "10",
@@ -154,7 +190,11 @@
       "story": "Gewichtloos zwevend in een pikzwarte diepzeegrot ziet een eenzame duiker een doorschijnende leviathan, pulserend van elektrisch cyaan bioluminescentie, geruisloos voorbijglijden.",
       "dna": "Fotorealistische subsurface scattering op natte doorschijnende organische huid + gelaagde volumetrische nevel + puur cyaan/indigo bioluminescent licht en zwevende microdeeltjes",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3",
-      "tags": ["Doorschijnende SSS", "Bioluminescentie", "Volumetrische afgrond"]
+      "tags": [
+        "Doorschijnende SSS",
+        "Bioluminescentie",
+        "Volumetrische afgrond"
+      ]
     },
     {
       "id": "11",
@@ -162,7 +202,11 @@
       "story": "In een regenachtig Brits zolderatelier draait een slungelige popachtige horlogemaker de laatste sleutel om in een opwindraaf van geborsteld staal, die plots zijn vleugels uitslaat en bouwtekeningen rondstrooit.",
       "dna": "Karikaturale slungelige poppenproporties en gebeeldhouwde gelaatstrekken + tastbaar PBR-contrast van ruwe wollen tweed, verweerd hout en geborsteld staal + zacht bewolkt daglicht",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · MiniMax H3 Max",
-      "tags": ["Poppenproporties", "Tweed & geborsteld staal", "Bewolkt daglicht"]
+      "tags": [
+        "Poppenproporties",
+        "Tweed & geborsteld staal",
+        "Bewolkt daglicht"
+      ]
     },
     {
       "id": "12",
@@ -170,7 +214,11 @@
       "story": "Onder gefilterd zonlicht fixeert een danseres met een glinsterend gehamerd gouden masker en robijnrode kralen haar blik op de lens, om daarna woest rond te tollen en waterdruppels te slingeren tegen een schilderachtig olieverf-bokeh bos.",
       "dna": "Microgedetailleerde hypertastbare voorgrond (natte huid, gehamerd antiek goud, edelsteenglinstering) botsend met losse impressionistische olieverf-bokeh + onrustige handheld focusverschuiving",
       "route": "Eerste-frame anker · MiniMax H3 Max · Kling 4.5 Motion Control · MAGI-2",
-      "tags": ["Microdetail goud", "Olieverf-bokeh", "Handheld rack focus"]
+      "tags": [
+        "Microdetail goud",
+        "Olieverf-bokeh",
+        "Handheld rack focus"
+      ]
     },
     {
       "id": "13",
@@ -178,7 +226,11 @@
       "story": "Op een ingestorte snelwegbrug in een houtskoolzwarte stormnacht lanceert een vlijmscherp zwart silhouet op een motor met cyaankleurige vlammen zich over de kloof, terwijl achter hem karmozijnrode droge-kwast rook opbolt.",
       "dna": "Langgerekte hoekige geometrie + massief zwarte negatieve-ruimte silhouetten + diepe inkt-petrol basis doorkliefd door elektrisch cyaan en vurig karmozijn droge-kwast gouache 2D",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · Seedance 2.6 · Wan 3.0",
-      "tags": ["Zwarte silhouetten", "Cyaan/karmozijn neon", "Droge kwast 2D"]
+      "tags": [
+        "Zwarte silhouetten",
+        "Cyaan/karmozijn neon",
+        "Droge kwast 2D"
+      ]
     },
     {
       "id": "14",
@@ -186,18 +238,22 @@
       "story": "In een zonovergoten retro-pastelkeuken heft een spichtig gebouwde, uitdrukkingsloze kantoormedewerker een lege mok precies op het moment dat een strakke slimme koffiemachine drie robotarmen uitschuift en espresso tegen het plafond spuit.",
       "dna": "Extreem karikaturale designer-toy proporties (spichtige ledematen, overmaats hoofd, zware oogleden en uitdrukkingsloos gezicht) + glad satijnvinyl en mat kunststof 3D + retro-pastel daglicht",
       "route": "Eerste-frame anker · Google Flow Omni 1.2 Flash · RTX 5080 LTX-2.5",
-      "tags": ["Vinylspeelgoed-proporties", "Satijnvinyl 3D", "Pastelsatire"]
+      "tags": [
+        "Vinylspeelgoed-proporties",
+        "Satijnvinyl 3D",
+        "Pastelsatire"
+      ]
     }
   ],
   "playbook": {
     "eyebrow": "PRODUCTIEBIJBEL · TIEN AFDELINGEN · GREENLIGHT-PROTOCOL V4.0",
     "h1Html": "Het regie- &amp; <em>productiehandboek</em>.",
-    "subtitle": "AI-filmregie- en uitvoerend producentmethodologie in 10 afdelingen, gekalibreerd op 6 originele 1080p Love, Death & Robots-afleveringen en getoetst op een 8-minuten vol-dynamische productie — van motivatieruggengraat en 0-credit ingesproken animatics tot Top 6 multi-model routing.",
+    "subtitle": "Acht hoofdstukken van de eerste zin tot de eindmix, met shots om tijdens het lezen te bekijken.",
     "statDepts": "Afdelingen",
     "statGates": "Greenlight-poorten",
     "statReady": "Klaar voor opname",
     "tabs": [
-      "ALLE 10",
+      "Alle hoofdstukken",
       "01 Verhaal & beats",
       "02 Cast & art",
       "03 Camera & licht",
@@ -214,19 +270,52 @@
       "calloutHtml": "<strong>Eerste wet van de korte film (v4.0):</strong> een grote korte film is geen gekrompen speelfilm — het is <code>1 high-concept spelregel (Wat als)</code> × <code>1 onmiskenbare motivatieruggengraat van de antagonist</code> × <code>1 slotwending die het begrip kantelt</code>. Houd de expositie helder (55–80 Engelse woorden/min voor satire/sci-fi) zodat de kijker bij de eerste vertoning 100% mee is.",
       "beatLabel": "GECOMPRIMEERDE TIJDLIJN · BEATBALK PER SECONDE (3–8 MIN AI-SHORT)",
       "beats": [
-        { "b": "0–10%", "span": "Directe haak" },
-        { "b": "10–35%", "span": "Visuele spelregel" },
-        { "b": "35–75%", "span": "Escalerende wendingen (45–90s)" },
-        { "b": "75–92%", "span": "Morele / zintuiglijke climax" },
-        { "b": "92–100%", "span": "Twist & nasmaak" }
+        {
+          "b": "0–10%",
+          "span": "Directe haak"
+        },
+        {
+          "b": "10–35%",
+          "span": "Visuele spelregel"
+        },
+        {
+          "b": "35–75%",
+          "span": "Escalerende wendingen (45–90s)"
+        },
+        {
+          "b": "75–92%",
+          "span": "Morele / zintuiglijke climax"
+        },
+        {
+          "b": "92–100%",
+          "span": "Twist & nasmaak"
+        }
       ],
       "cards": [
-        { "title": "Cognitieve instorting", "desc": "Laat het publiek 85% van de film vertrouwen op de waargenomen realiteit van de protagonist en verbrijzel de illusie in de finale (Beyond the Aquila Rift, Swarm)." },
-        { "title": "Möbiuslus", "desc": "Achtervolging en tegenachtervolging sluiten aan tot een naadloze fatalistische kringloop waarin jager en prooi van plek wisselen (The Witness)." },
-        { "title": "Claustrofobisch moreel dilemma", "desc": "Afgesloten ruimte + dodelijke dreiging van buiten + stemming vol verraad persen maximale menselijke spanning uit één krappe set (Bad Travelling)." },
-        { "title": "Droogkomische godsoog-satire", "desc": "Kader menselijke hoogmoed en apocalyps vanuit een piepklein, afstandelijk of bureaucratisch perspectief voor messcherpe zwarte humor (Night of the Mini Dead, ACS)." },
-        { "title": "Existentiële poëtische fabel", "desc": "Laat schurkengevechten los ten gunste van een evolutiereis die identiteit en waarheid bevraagt (Zima Blue, The Very Pulse of the Machine)." },
-        { "title": "Woordloze zintuiglijkheid / Oorlogsfragment", "desc": "Drijf rauw verlangen puur via choreografie en geluid (Jibaro), of werp de kijker midden in één meedogenloze strijd die een heel universum suggereert (Kill Team Kill)." }
+        {
+          "title": "Cognitieve instorting",
+          "desc": "Laat het publiek 85% van de film vertrouwen op de waargenomen realiteit van de protagonist en verbrijzel de illusie in de finale (Beyond the Aquila Rift, Swarm)."
+        },
+        {
+          "title": "Möbiuslus",
+          "desc": "Achtervolging en tegenachtervolging sluiten aan tot een naadloze fatalistische kringloop waarin jager en prooi van plek wisselen (The Witness)."
+        },
+        {
+          "title": "Claustrofobisch moreel dilemma",
+          "desc": "Afgesloten ruimte + dodelijke dreiging van buiten + stemming vol verraad persen maximale menselijke spanning uit één krappe set (Bad Travelling)."
+        },
+        {
+          "title": "Droogkomische godsoog-satire",
+          "desc": "Kader menselijke hoogmoed en apocalyps vanuit een piepklein, afstandelijk of bureaucratisch perspectief voor messcherpe zwarte humor (Night of the Mini Dead, ACS)."
+        },
+        {
+          "title": "Existentiële poëtische fabel",
+          "desc": "Laat schurkengevechten los ten gunste van een evolutiereis die identiteit en waarheid bevraagt (Zima Blue, The Very Pulse of the Machine)."
+        },
+        {
+          "title": "Woordloze zintuiglijkheid / Oorlogsfragment",
+          "desc": "Drijf rauw verlangen puur via choreografie en geluid (Jibaro), of werp de kijker midden in één meedogenloze strijd die een heel universum suggereert (Kill Team Kill)."
+        }
       ]
     },
     "s2": {
@@ -254,13 +343,38 @@
     "s3": {
       "h2Html": "Vijf scholen van cinematografie × Schilderen met duisternis <small>Camera &amp; licht</small>",
       "dept": "DIRECTOR OF PHOTOGRAPHY · GAFFER",
-      "th": ["Cameraschool / Referentie", "Kernbeweging & blocking", "Emotionele & narratieve functie", "AI-camera-anker (klik om te kopiëren)"],
+      "th": [
+        "Cameraschool / Referentie",
+        "Kernbeweging & blocking",
+        "Emotionele & narratieve functie",
+        "AI-camera-anker (klik om te kopiëren)"
+      ],
       "rows": [
-        { "title": "1. Viscerale handheld chaos", "action": "Zweeppans, grillige push-ins, Dutch tilt, dichte parkour-tracking, focusademhaling", "mood": "Wekt angst, claustrofobie, paniek en zintuiglijke overbelasting op" },
-        { "title": "2. Chirurgische ruimtelijke blocking", "action": "Beheerste trage dolly push-in, strikte 180°-as, exacte acteursmarkeringen, drukkende close-ups", "mood": "Vergrendelt interieurgeografie voor psychologisch schaakspel en onontkoombare dreiging" },
-        { "title": "3. Geometrische zen-symmetrie", "action": "Centrale symmetrie, strakke architecturale lijnen, trage zijwaartse pan, vertragend ritme", "mood": "Lot, eenzaamheid, existentiële bezinning en stille monumentaliteit" },
-        { "title": "4. Tilt-shift godsoog", "action": "Vergrendeld hoog vogelperspectief, extreme macro-bokeh, eindeloze slot-pull-out naar de kosmos", "mood": "Absurde zwarte humor die menselijke nietigheid van bovenaf bespot" },
-        { "title": "5. Kinetisch actiespektakel", "action": "Krappe over-the-shoulder volgshots, laag kikvorsperspectief voor reuzenschaal, speed-ramp impactcuts", "mood": "Keiharde fysieke kinetiek en verpletterende monsterschaal" }
+        {
+          "title": "1. Viscerale handheld chaos",
+          "action": "Zweeppans, grillige push-ins, Dutch tilt, dichte parkour-tracking, focusademhaling",
+          "mood": "Wekt angst, claustrofobie, paniek en zintuiglijke overbelasting op"
+        },
+        {
+          "title": "2. Chirurgische ruimtelijke blocking",
+          "action": "Beheerste trage dolly push-in, strikte 180°-as, exacte acteursmarkeringen, drukkende close-ups",
+          "mood": "Vergrendelt interieurgeografie voor psychologisch schaakspel en onontkoombare dreiging"
+        },
+        {
+          "title": "3. Geometrische zen-symmetrie",
+          "action": "Centrale symmetrie, strakke architecturale lijnen, trage zijwaartse pan, vertragend ritme",
+          "mood": "Lot, eenzaamheid, existentiële bezinning en stille monumentaliteit"
+        },
+        {
+          "title": "4. Tilt-shift godsoog",
+          "action": "Vergrendeld hoog vogelperspectief, extreme macro-bokeh, eindeloze slot-pull-out naar de kosmos",
+          "mood": "Absurde zwarte humor die menselijke nietigheid van bovenaf bespot"
+        },
+        {
+          "title": "5. Kinetisch actiespektakel",
+          "action": "Krappe over-the-shoulder volgshots, laag kikvorsperspectief voor reuzenschaal, speed-ramp impactcuts",
+          "mood": "Keiharde fysieke kinetiek en verpletterende monsterschaal"
+        }
       ],
       "cards": [
         {
@@ -284,44 +398,110 @@
       "h2Html": "Montageritme &amp; 3 filmtechnieken die het ‘AI-diashow’-gevoel uitschakelen <small>Montage &amp; tempo</small>",
       "dept": "POSTPRODUCTIE · MONTAGE",
       "cards": [
-        { "title": "J-Cut / L-Cut geluidsbruggen", "descHtml": "Laat de ambiance, voetstappen of dialoog van het volgende shot <strong>8–24 frames</strong> eerder binnenkomen vóór de beeldcut (J-Cut), of laat spraak doorlopen over de reactie van de luisteraar (L-Cut) — zo verdwijnen AI-clipnaden direct." },
-        { "title": "Redding via 1-seconden insert", "descHtml": "Zodra twee AI-shots een lichte houdingssprong hebben, snijd een <strong>1–1,5s close-up insert</strong> in (gebalde vuist, knipperend lampje, oogtrilling); het brein van de kijker overbrugt de continuïteit moeiteloos." },
-        { "title": "Ademende golf van variabele lengte", "descHtml": "Zet nooit elk shot vast op 8s of 12s! Bouw een <strong>2–5s kerndialooglaag</strong> (50–70% van de shots), snelle 0,8–2s crisiscuts en bewuste <strong>droogkomische stiltes van 10–24 frames</strong> vlak voor een pointe of klap." }
+        {
+          "title": "J-Cut / L-Cut geluidsbruggen",
+          "descHtml": "Laat de ambiance, voetstappen of dialoog van het volgende shot <strong>8–24 frames</strong> eerder binnenkomen vóór de beeldcut (J-Cut), of laat spraak doorlopen over de reactie van de luisteraar (L-Cut) — zo verdwijnen AI-clipnaden direct."
+        },
+        {
+          "title": "Redding via 1-seconden insert",
+          "descHtml": "Zodra twee AI-shots een lichte houdingssprong hebben, snijd een <strong>1–1,5s close-up insert</strong> in (gebalde vuist, knipperend lampje, oogtrilling); het brein van de kijker overbrugt de continuïteit moeiteloos."
+        },
+        {
+          "title": "Ademende golf van variabele lengte",
+          "descHtml": "Zet nooit elk shot vast op 8s of 12s! Bouw een <strong>2–5s kerndialooglaag</strong> (50–70% van de shots), snelle 0,8–2s crisiscuts en bewuste <strong>droogkomische stiltes van 10–24 frames</strong> vlak voor een pointe of klap."
+        }
       ]
     },
     "s5": {
       "h2Html": "Geluidsontwerp, foley &amp; ingetogen score (50% van cinema) <small>Vierlaags audiomix</small>",
       "dept": "SOUND DESIGN · COMPONIST",
       "tracks": [
-        { "name": "Doorlopende ruimte-ambiance", "desc": "Regen, krakend scheepshout, laag HVAC-gebrom, diepruimte-subgerommel — bepaalt ruimteschaal en lucht.", "ruleHtml": "<strong>IJzeren wet:</strong> moet onafgebroken door cuts heen lopen; nooit wegvallen of resetten op shotgrenzen." },
-        { "name": "Hypertastbare nabije foley", "desc": "Ritselende stof, metaalschrapen, grindstappen, ademhaling, servogezoem — geeft pixels fysiek gewicht.", "ruleHtml": "<strong>IJzeren wet:</strong> hoe sterker gestileerd het beeld, des te fysieker gegrond de foley moet klinken." },
-        { "name": "Subjectief psychologisch geluid", "desc": "Hoge oorsuis, doffe hartslagen, gedempt onderwaterfilter, <strong>plotselinge volledige uitval van alle sporen</strong>.", "ruleHtml": "<strong>Geheim wapen:</strong> subjectief geluid à la Jibaro raakt oerzenuwen sneller dan welke dialoog ook." },
-        { "name": "Ingetogen score + 30–45% stilte", "desc": "Expliciete <code>no_score</code>-vensters die 30–45% van de speelduur exact nul-sample stil laten + STFT 1,8–4,5kHz spraakverstaanbaarheids-ducking.", "ruleHtml": "<strong>IJzeren wet:</strong> verbied AI-achtergrondmuziek in videoclips; keur altijd eerst een ruwe mix zonder score goed." }
+        {
+          "name": "Doorlopende ruimte-ambiance",
+          "desc": "Regen, krakend scheepshout, laag HVAC-gebrom, diepruimte-subgerommel — bepaalt ruimteschaal en lucht.",
+          "ruleHtml": "<strong>IJzeren wet:</strong> moet onafgebroken door cuts heen lopen; nooit wegvallen of resetten op shotgrenzen."
+        },
+        {
+          "name": "Hypertastbare nabije foley",
+          "desc": "Ritselende stof, metaalschrapen, grindstappen, ademhaling, servogezoem — geeft pixels fysiek gewicht.",
+          "ruleHtml": "<strong>IJzeren wet:</strong> hoe sterker gestileerd het beeld, des te fysieker gegrond de foley moet klinken."
+        },
+        {
+          "name": "Subjectief psychologisch geluid",
+          "desc": "Hoge oorsuis, doffe hartslagen, gedempt onderwaterfilter, <strong>plotselinge volledige uitval van alle sporen</strong>.",
+          "ruleHtml": "<strong>Geheim wapen:</strong> subjectief geluid à la Jibaro raakt oerzenuwen sneller dan welke dialoog ook."
+        },
+        {
+          "name": "Ingetogen score + 30–45% stilte",
+          "desc": "Expliciete <code>no_score</code>-vensters die 30–45% van de speelduur exact nul-sample stil laten + STFT 1,8–4,5kHz spraakverstaanbaarheids-ducking.",
+          "ruleHtml": "<strong>IJzeren wet:</strong> verbied AI-achtergrondmuziek in videoclips; keur altijd eerst een ruwe mix zonder score goed."
+        }
       ]
     },
     "s6": {
       "h2Html": "Spelregie &amp; actiebudget per shot <small>Spel &amp; cadans</small>",
       "dept": "REGIE · ANIMATIE",
       "cards": [
-        { "title": "Micro-expressies winnen van schreeuwen", "descHtml": "Afgewende blik, knippertiming, ingehouden adem, verstijfde schouders — ingetogen microspel rendert uiterst natuurgetrouw en filmisch, terwijl schreeuwende gezichten de geometrie snel breken." },
-        { "title": "Beats &amp; gestapelde cadans voor komedie", "descHtml": "Gebruik een <strong>0,5s droogkomische pauze (Comedic Beat)</strong> en getrapte animatiecadans (<code>12fps stepped</code> / <code>stop-motion</code>) om satirische impact te verdubbelen." },
-        { "title": "1 hoofdactie + 1 microwending", "descHtml": "Geef elk 5–10s AI-shot hoogstens <strong>1 duidelijke fysieke actie + 1 blik-/expressiewissel</strong>. Prop nooit 3 grote acties in één clip — los complexe scènes op met slimme montage." }
+        {
+          "title": "Micro-expressies winnen van schreeuwen",
+          "descHtml": "Afgewende blik, knippertiming, ingehouden adem, verstijfde schouders — ingetogen microspel rendert uiterst natuurgetrouw en filmisch, terwijl schreeuwende gezichten de geometrie snel breken."
+        },
+        {
+          "title": "Beats &amp; gestapelde cadans voor komedie",
+          "descHtml": "Gebruik een <strong>0,5s droogkomische pauze (Comedic Beat)</strong> en getrapte animatiecadans (<code>12fps stepped</code> / <code>stop-motion</code>) om satirische impact te verdubbelen."
+        },
+        {
+          "title": "1 hoofdactie + 1 microwending",
+          "descHtml": "Geef elk 5–10s AI-shot hoogstens <strong>1 duidelijke fysieke actie + 1 blik-/expressiewissel</strong>. Prop nooit 3 grote acties in één clip — los complexe scènes op met slimme montage."
+        }
       ]
     },
     "s7": {
       "h2Html": "Uitvoerend producent: Top 6 multi-model S/A/B-routing &amp; 4 Greenlight-poorten <small>Pijplijn v4.0</small>",
       "dept": "PRODUCTIE · PIJPLIJNROUTING",
-      "th": ["Shotklasse", "Aandeel", "Shottypes", "Optimale Top 6 AI-video-engine routing"],
+      "th": [
+        "Shotklasse",
+        "Aandeel",
+        "Shottypes",
+        "Optimale Top 6 AI-video-engine routing"
+      ],
       "rows": [
-        { "tier": "S-Tier Hero", "share": "15–20%", "shots": "Openingshaak, hero close-ups, lip-sync dialoog, 15–30s multi-cut climax, complexe fysica", "routeHtml": "Eerste-frame anker + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>" },
-        { "tier": "A-Tier Narrative", "share": "50–55%", "shots": "Kern-karakterdialoog, medium two-shots, gemotiveerde verhaalbeats", "routeHtml": "Goedgekeurd 16:9 storyboard-anker + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, 5.56%–6.90% herkansing) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>" },
-        { "tier": "B-Tier Inserts", "share": "25–30%", "shots": "Establishing plates, hand-/rekwisiet-inserts, sfeerbruggetjes", "routeHtml": "<strong>Wan 3.0 / 2.7</strong> Cloud of <strong>RTX 5080 lokale ComfyUI</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> tegen nul marginale creditkosten)" }
+        {
+          "tier": "S-Tier Hero",
+          "share": "15–20%",
+          "shots": "Openingshaak, hero close-ups, lip-sync dialoog, 15–30s multi-cut climax, complexe fysica",
+          "routeHtml": "Eerste-frame anker + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>"
+        },
+        {
+          "tier": "A-Tier Narrative",
+          "share": "50–55%",
+          "shots": "Kern-karakterdialoog, medium two-shots, gemotiveerde verhaalbeats",
+          "routeHtml": "Goedgekeurd 16:9 storyboard-anker + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, 5.56%–6.90% herkansing) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>"
+        },
+        {
+          "tier": "B-Tier Inserts",
+          "share": "25–30%",
+          "shots": "Establishing plates, hand-/rekwisiet-inserts, sfeerbruggetjes",
+          "routeHtml": "<strong>Wan 3.0 / 2.7</strong> Cloud of <strong>RTX 5080 lokale ComfyUI</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> tegen nul marginale creditkosten)"
+        }
       ],
       "gates": [
-        { "title": "0-credit ingesproken animatic", "descHtml": "Genereer 16–20 4K-storyboards + volledige Engelse VoxCPM2-stemmen + strakke tweetalige ondertitels voor <strong>0 videocredits</strong>. Bewijs 100% plotbegrip vóór je één videocredit uitgeeft!" },
-        { "title": "Eerste-frame 3-shot look-dev", "descHtml": "Veranker 3 opeenvolgende storyboards (inclusief lichtwissel) in je gekozen video-engine om nul 3D-drift, zuivere foley en een lage herkansingsratio te verifiëren." },
-        { "title": "SHA-256 &amp; visuele/audio QC", "descHtml": "Handhaaf shot-overstijgende SHA-256 anti-duplicatie, exacte frame-aantallen, visuele inspectie op het 40-shot contactvel en zuivere-foley audiocontroles." },
-        { "title": "No-Score mix → 4-staten master", "descHtml": "Keur eerst de No-Score ruwe mix goed en codeer daarna in één slag de 24fps/48kHz PCM-master naar Clean, Bilingual, No-Score en <code>&lt;50MB</code> Preview + SRT’s + Stems." }
+        {
+          "title": "0-credit ingesproken animatic",
+          "descHtml": "Genereer 16–20 4K-storyboards + volledige Engelse VoxCPM2-stemmen + strakke tweetalige ondertitels voor <strong>0 videocredits</strong>. Bewijs 100% plotbegrip vóór je één videocredit uitgeeft!"
+        },
+        {
+          "title": "Eerste-frame 3-shot look-dev",
+          "descHtml": "Veranker 3 opeenvolgende storyboards (inclusief lichtwissel) in je gekozen video-engine om nul 3D-drift, zuivere foley en een lage herkansingsratio te verifiëren."
+        },
+        {
+          "title": "SHA-256 &amp; visuele/audio QC",
+          "descHtml": "Handhaaf shot-overstijgende SHA-256 anti-duplicatie, exacte frame-aantallen, visuele inspectie op het 40-shot contactvel en zuivere-foley audiocontroles."
+        },
+        {
+          "title": "No-Score mix → 4-staten master",
+          "descHtml": "Keur eerst de No-Score ruwe mix goed en codeer daarna in één slag de 24fps/48kHz PCM-master naar Clean, Bilingual, No-Score en <code>&lt;50MB</code> Preview + SRT’s + Stems."
+        }
       ]
     },
     "s8": {
@@ -345,53 +525,141 @@
   "pipeline": {
     "eyebrow": "END-TO-END AI-KORTEFILMSTUDIO · PIJPLIJN V4.0 · TOP 6 VIDEOMODELLEN · ANIMATIC-POORT",
     "h1Html": "Van script tot <em>1080p-master</em>.",
-    "subtitleHtml": "<code>google-flow-cinema-pipeline v4.0</code> Multi-Model First-Frame Anchor Edition — gebouwd op forensische kalibratie tegen 6 originele 1080p-afleveringen (24fps/48kHz PCM single-encode mastering, STFT-verstaanbaarheidsducking, 30–45% nul-sample <code>no_score</code>-stilte) plus doorbraken uit onze 8-minutenfilm <em>The Quiet Handshake</em> v5.0: <strong>0-credit ingesproken animatic-poort</strong>, <strong>storyboard eerste-frame verankering (5.56%–6.90% herkansing)</strong>, <strong>Top 6 vlaggenschip videomodel-adapters</strong> (Veo/Flow · Seedance 2.6 · MiniMax H3 · MAGI-2 · Kling 4.5 · Wan 3.0), zero-drop auto-fallback upscaling en 12/12 geautomatiseerde regressietests.",
+    "subtitleHtml": "Volg Vijf sterren van storyboard tot scherm. Bekijk de montage, luister naar de vijf akten en controleer de personages en het decor.",
     "openSkillBtn": "Lees Pijplijn v4.0 SKILL.md",
-    "inspectStyle06Btn": "Inspecteer Stijl 06 rol →",
+    "inspectStyle06Btn": "Inspecteer Stijl 06 rol",
     "videoBarLeft": "KORTEFILM HIGHLIGHT REEL · 73S · 720P FASTSTART",
     "videoBarRight": "VOXCPM2 ENGELSE DUB + TWEETALIGE ONDERTITELS + 5-AKTEN SCORE",
     "caseEyebrow": "KORTEFILM CASE STUDY · STIJL 06 PBR 3D",
     "caseSubTitle": "Five Stars",
     "caseSynopsis": "300 jaar na het uitsterven van de mensheid scannen twee vintage archeologierobots een versteende beker bubble tea die 17 seconden vóór de apocalyps werd besteld — wat een op zonne-energie werkende winkelvergrendeling activeert die pas opent na een vijfsterrenbeoordeling, een eenbenige bezorger oproept en de tederste, meest absurde laatste waarheid van de mensheid blootlegt.",
     "specs": [
-      { "k": "Volledige master", "v": "5m 41s (v3 Cut) · 1080p24" },
-      { "k": "Stemengine", "v": "VoxCPM2-4bit MLX (6 stemmen)" },
-      { "k": "Video-engines", "v": "Flow Omni + Top 6 adapters" },
-      { "k": "Score & mix", "v": "Flow Music 5 akten · -16 LUFS" }
+      {
+        "k": "Volledige master",
+        "v": "5m 41s (v3 Cut) · 1080p24"
+      },
+      {
+        "k": "Stemengine",
+        "v": "VoxCPM2-4bit MLX (6 stemmen)"
+      },
+      {
+        "k": "Video-engines",
+        "v": "Flow Omni + Top 6 adapters"
+      },
+      {
+        "k": "Score & mix",
+        "v": "Flow Music 5 akten · -16 LUFS"
+      }
     ],
-    "whyZeroDriftHtml": "<strong style=\"color:var(--parchment)\">Waarom nul drift:</strong> videogeneratie is vergrendeld op pure diëgetische foley (geen spraak / geen BGM), alle Engelse dialogen lopen via content-geadresseerde lokale VoxCPM2 MLX met EQ per personage, gemixt in 48kHz PCM met STFT-verstaanbaarheidsducking, expliciete 36% nul-sample muziekstilte en strak omlijnde Swift-ondertitels.",
+    "whyZeroDriftHtml": "<strong>Waarom nul drift:</strong> videogeneratie is vergrendeld op pure diëgetische foley (geen spraak / geen BGM), alle Engelse dialogen lopen via content-geadresseerde lokale VoxCPM2 MLX met EQ per personage, gemixt in 48kHz PCM met STFT-verstaanbaarheidsducking, expliciete 36% nul-sample muziekstilte en strak omlijnde Swift-ondertitels.",
     "phasesH2Html": "Multi-model productiepijplijn <em>v4.0</em>",
     "phasesSpan": "0-CREDIT ANIMATIC · TOP 6 VLAGGENSCHIP VIDEOMODELLEN · 12/12 REGRESSIE GEVERIFIEERD",
     "phases": [
-      { "num": "FASE 01 · RUGGENGRAAT & ANIMATIC", "title": "Motivatieruggengraat + 0-credit ingesproken animatic-poort", "descHtml": "Leg de motivatieruggengraat van de antagonist en heldere dialoogdichtheid (55–80 wpm) vast en render 16–20 4K-storyboards + volledige VoxCPM2-stemmen + tweetalige ondertitels voor 0 videocredits zodat het verhaal 100% helder is vóór opname." },
-      { "num": "FASE 02 · EERSTE-FRAME ANKER", "title": "Merkpalet-vergrendeling & 3-shot look-dev test", "descHtml": "Voer goedgekeurde 16:9-storyboards direct in als eerste-frame anker, waardoor creatieve herkansingen dalen van 11,1% naar <code>5.56%–6.90%</code>; vergrendel hex-paletten en slaag voor een 3-shot lichtwissel-stresstest." },
-      { "num": "FASE 03 · VOXCPM2 MLX", "title": "Content-geadresseerde meerstemmige dubbing", "descHtml": "<code>VoxCPM2-4bit</code> MLX dry/wet-scheiding behoudt natuurlijke dynamiek van fluisteren tot schreeuwen op exact <code>1.0000×</code> snelheid, met SHA-256 cachesleutels die automatisch vernieuwen bij elke tekst- of EQ-aanpassing." },
-      { "num": "FASE 04 · TOP 6 VIDEO-ENGINES", "title": "Top 6 vlaggenschip-adapters + anti-duplicatie batching", "descHtml": "Natieve ondersteuning voor Veo/Flow (<code>/video</code> + hoofdrasterfilter), Seedance 2.6 (getimede <code>@Image1</code>-beats), MiniMax H3/H3 Max (2K 12-ref), MAGI-2 (480B · 4–30s 20-ref + 25→24fps conform), Kling 4.5/O3 en Wan 3.0 (plus lokale RTX 5080) met shot-overstijgende SHA-256 deduplicatie." },
-      { "num": "FASE 05 · 5-AKTEN SCORE", "title": "Strikte download-event opname van Flow Music", "descHtml": "Geïsoleerde TaskSpace, geverifieerde <code>Instrumental</code>-schakelaar, pure browser download-event opslag (geen gegis in de Downloads-map), vergrendeld op exacte 48kHz stereo voorbewerking." },
-      { "num": "FASE 06 · ZERO-DROP UPSCALING", "title": "Multi-profiel 1080p upscaling + automatische fallback", "descHtml": "Ondersteunt <code>lanczos</code>, <code>anime4k_light</code> en <code>anime4k_full</code>; als <code>mpv</code> ook maar 1 frame mist (bijv. 264→263), valt het automatisch terug op exact framebehoudende <code>lanczos</code> met BT.709-tags." },
-      { "num": "FASE 07 · 4-STATEN LEVERING", "title": "Strak omlijnde tweetalige ondertitels & 4-staten levering", "descHtml": "Standaard 4-staten pakket: Clean 1080p Master + strak omlijnde ingebrande master (<code>min_gap ≥ 2f</code>) + No-Score ruwe mix + <code>&lt;50MB</code> hoge-SSIM 720p preview, plus 3 externe SRT’s." },
-      { "num": "FASE 08 · PCM-MASTER", "title": "Single-encode master & STFT-verstaanbaarheidsducking", "descHtml": "48kHz PCM exporteert 6 stems, STFT 1,8–4,5kHz spraakducking, 30–45% nul-sample <code>no_score</code>-stilte, two-pass <code>loudnorm</code> enkele AAC-codering, bewaakt door 12/12 geautomatiseerde tests." }
+      {
+        "num": "FASE 01 · RUGGENGRAAT & ANIMATIC",
+        "title": "Motivatieruggengraat + 0-credit ingesproken animatic-poort",
+        "descHtml": "Leg de motivatieruggengraat van de antagonist en heldere dialoogdichtheid (55–80 wpm) vast en render 16–20 4K-storyboards + volledige VoxCPM2-stemmen + tweetalige ondertitels voor 0 videocredits zodat het verhaal 100% helder is vóór opname."
+      },
+      {
+        "num": "FASE 02 · EERSTE-FRAME ANKER",
+        "title": "Merkpalet-vergrendeling & 3-shot look-dev test",
+        "descHtml": "Voer goedgekeurde 16:9-storyboards direct in als eerste-frame anker, waardoor creatieve herkansingen dalen van 11,1% naar <code>5.56%–6.90%</code>; vergrendel hex-paletten en slaag voor een 3-shot lichtwissel-stresstest."
+      },
+      {
+        "num": "FASE 03 · VOXCPM2 MLX",
+        "title": "Content-geadresseerde meerstemmige dubbing",
+        "descHtml": "<code>VoxCPM2-4bit</code> MLX dry/wet-scheiding behoudt natuurlijke dynamiek van fluisteren tot schreeuwen op exact <code>1.0000×</code> snelheid, met SHA-256 cachesleutels die automatisch vernieuwen bij elke tekst- of EQ-aanpassing."
+      },
+      {
+        "num": "FASE 04 · TOP 6 VIDEO-ENGINES",
+        "title": "Top 6 vlaggenschip-adapters + anti-duplicatie batching",
+        "descHtml": "Natieve ondersteuning voor Veo/Flow (<code>/video</code> + hoofdrasterfilter), Seedance 2.6 (getimede <code>@Image1</code>-beats), MiniMax H3/H3 Max (2K 12-ref), MAGI-2 (480B · 4–30s 20-ref + 25→24fps conform), Kling 4.5/O3 en Wan 3.0 (plus lokale RTX 5080) met shot-overstijgende SHA-256 deduplicatie."
+      },
+      {
+        "num": "FASE 05 · 5-AKTEN SCORE",
+        "title": "Strikte download-event opname van Flow Music",
+        "descHtml": "Geïsoleerde TaskSpace, geverifieerde <code>Instrumental</code>-schakelaar, pure browser download-event opslag (geen gegis in de Downloads-map), vergrendeld op exacte 48kHz stereo voorbewerking."
+      },
+      {
+        "num": "FASE 06 · ZERO-DROP UPSCALING",
+        "title": "Multi-profiel 1080p upscaling + automatische fallback",
+        "descHtml": "Ondersteunt <code>lanczos</code>, <code>anime4k_light</code> en <code>anime4k_full</code>; als <code>mpv</code> ook maar 1 frame mist (bijv. 264→263), valt het automatisch terug op exact framebehoudende <code>lanczos</code> met BT.709-tags."
+      },
+      {
+        "num": "FASE 07 · 4-STATEN LEVERING",
+        "title": "Strak omlijnde tweetalige ondertitels & 4-staten levering",
+        "descHtml": "Standaard 4-staten pakket: Clean 1080p Master + strak omlijnde ingebrande master (<code>min_gap ≥ 2f</code>) + No-Score ruwe mix + <code>&lt;50MB</code> hoge-SSIM 720p preview, plus 3 externe SRT’s."
+      },
+      {
+        "num": "FASE 08 · PCM-MASTER",
+        "title": "Single-encode master & STFT-verstaanbaarheidsducking",
+        "descHtml": "48kHz PCM exporteert 6 stems, STFT 1,8–4,5kHz spraakducking, 30–45% nul-sample <code>no_score</code>-stilte, two-pass <code>loudnorm</code> enkele AAC-codering, bewaakt door 12/12 geautomatiseerde tests."
+      }
     ],
-    "scoresH2": "Preview van op maat gemaakte 5-akten score",
+    "scoresH2": "Muziek in vijf akten",
     "scoresSpan": "GOOGLE FLOW MUSIC · PUUR INSTRUMENTAAL",
     "scores": [
-      { "num": "AKTE I · BESTELLING #0404", "title": "Spannende pizzicato-jazz", "desc": "C majeur · 104 BPM · Pizzicato-strijkers, xylofoon, klarinet" },
-      { "num": "AKTE II · TEVREDENHEID", "title": "Satirische bossa nova", "desc": "F majeur · 118 BPM · Liftjazz × gedempte trompet" },
-      { "num": "AKTE III · VIER STERREN", "title": "Hectische bigband-achtervolging", "desc": "D mineur · 146 BPM · Jagende xylofoon × gesyncopeerd koper" },
-      { "num": "AKTE IV · LAATSTE 17S", "title": "Solo viltpiano & cello", "desc": "A mineur · 68 BPM · Intieme viltpiano × lyrische cello" },
-      { "num": "AKTE V · VIJF STERREN", "title": "Warme strijkers naar speelse finale", "desc": "G majeur · 92 BPM · Akoestische gitaar & strijkers × ondeugend koper" }
+      {
+        "num": "AKTE I · BESTELLING #0404",
+        "title": "Spannende pizzicato-jazz",
+        "desc": "C majeur · 104 BPM · Pizzicato-strijkers, xylofoon, klarinet"
+      },
+      {
+        "num": "AKTE II · TEVREDENHEID",
+        "title": "Satirische bossa nova",
+        "desc": "F majeur · 118 BPM · Liftjazz × gedempte trompet"
+      },
+      {
+        "num": "AKTE III · VIER STERREN",
+        "title": "Hectische bigband-achtervolging",
+        "desc": "D mineur · 146 BPM · Jagende xylofoon × gesyncopeerd koper"
+      },
+      {
+        "num": "AKTE IV · LAATSTE 17S",
+        "title": "Solo viltpiano & cello",
+        "desc": "A mineur · 68 BPM · Intieme viltpiano × lyrische cello"
+      },
+      {
+        "num": "AKTE V · VIJF STERREN",
+        "title": "Warme strijkers naar speelse finale",
+        "desc": "G majeur · 92 BPM · Akoestische gitaar & strijkers × ondeugend koper"
+      }
     ],
-    "platesH2": "Karakter-locksheets, 1080p stills & 40-shot QC-raster",
+    "platesH2": "Personages en decor",
     "platesSpan": "KLIK OP EEN PLAAT OM IN DE DONKERE KAMER TE INSPECTEREN",
     "thumbs": [
-      { "cap": "CHAR · K-04 Curator", "modalCap": "CHAR LOCK · K-04 (Mintgroene Britse archeologie-curator)" },
-      { "cap": "CHAR · B-99 Brompot", "modalCap": "CHAR LOCK · B-99 (Crème-oranje magnetron-sidekick)" },
-      { "cap": "CHAR · R-07 Bezorger", "modalCap": "CHAR LOCK · R-07 (Felgele eenbenige bezorger)" },
-      { "cap": "SET · Vervallen boba-zaak", "modalCap": "SET LOCK · Overwoekerde post-apocalyptische bubble-teazaak (hoofdset)" },
-      { "cap": "SET · Pastel ruïnestraat", "modalCap": "SET LOCK · Post-apocalyptische pastelkleurige winkelstraat (finale-onthulling)" },
-      { "cap": "1080P STILL · AKTE I Scan", "modalCap": "1080P MASTER · AKTE I S02 (Laserscan versteende boba + strakke tweetalige ondertitels)" },
-      { "cap": "1080P STILL · AKTE IV 17s", "modalCap": "1080P MASTER · AKTE IV S29 (Hologram van het bestelbriefje uit de laatste 17 seconden)" },
-      { "cap": "1080P STILL · AKTE V Twist", "modalCap": "1080P MASTER · AKTE V S39 (Finale-twist met automatische verlenging van 47 partnerzaken)" }
+      {
+        "cap": "CHAR · K-04 Curator",
+        "modalCap": "CHAR LOCK · K-04 (Mintgroene Britse archeologie-curator)"
+      },
+      {
+        "cap": "CHAR · B-99 Brompot",
+        "modalCap": "CHAR LOCK · B-99 (Crème-oranje magnetron-sidekick)"
+      },
+      {
+        "cap": "CHAR · R-07 Bezorger",
+        "modalCap": "CHAR LOCK · R-07 (Felgele eenbenige bezorger)"
+      },
+      {
+        "cap": "SET · Vervallen boba-zaak",
+        "modalCap": "SET LOCK · Overwoekerde post-apocalyptische bubble-teazaak (hoofdset)"
+      },
+      {
+        "cap": "SET · Pastel ruïnestraat",
+        "modalCap": "SET LOCK · Post-apocalyptische pastelkleurige winkelstraat (finale-onthulling)"
+      },
+      {
+        "cap": "AKTE I Scan",
+        "modalCap": "AKTE I S02 (Laserscan versteende boba + strakke tweetalige ondertitels)"
+      },
+      {
+        "cap": "AKTE IV 17s",
+        "modalCap": "AKTE IV S29 (Hologram van het bestelbriefje uit de laatste 17 seconden)"
+      },
+      {
+        "cap": "AKTE V Twist",
+        "modalCap": "AKTE V S39 (Finale-twist met automatische verlenging van 47 partnerzaken)"
+      }
     ],
     "qcCaption": "40-SHOT VISUEEL QC-CONTACTVEL (S01–S40 VOLLEDIGE FRAME-AUDIT · NUL KARAKTERDRIFT)",
     "qcModalCap": "VOLLEDIG 40-SHOT VISUEEL QC-CONTACTVEL · S01—S40 NUL KARAKTER-/STIJLDRIFT",
@@ -400,7 +668,7 @@
   "modals": {
     "prev": "← VORIGE",
     "next": "VOLGENDE →",
-    "close": "ESC · SLUITEN",
+    "close": "SLUITEN",
     "darkroomTitleTpl": "DONKERE KAMER · ROL {id} / 14 · {title}",
     "label8sStory": "8s Verhaal",
     "labelVisualDna": "Visueel DNA",
@@ -409,7 +677,7 @@
     "copyEnBtn": "Engelse prompt kopiëren",
     "showreelTitle": "ANTHOLOGIE-THEATER · VOLLEDIGE 14-STIJLEN SHOWREEL (113 SECONDEN · 48KHZ STEREO)",
     "showreelDesc": "Alle 14 pure visuele stijlen × 8-seconden dubbel-vergrendelde reels op volgorde gemonteerd (01 → 14), luidheid genormaliseerd op -16 LUFS.",
-    "skillTitle": "AGENT SKILL VAULT · V4.0 MULTI-MODEL SUITE",
+    "skillTitle": "Vaardighedenbibliotheek",
     "skillTabs": {
       "styles": "01 · Visuele stijlen v4.0",
       "playbook": "02 · Regiehandboek v4.0",
@@ -451,5 +719,401 @@
     "loadedReelTpl": "ROL {id} GELADEN · {title}",
     "checklistReset": "GREENLIGHT-CHECKLIST GERESET",
     "langSwitchedTpl": "TAAL · {name}"
+  },
+  "theatre": {
+    "screening": "Filmzaal",
+    "studio": "3D-studio",
+    "title": "Als het doek oplicht",
+    "subtitle": "Bekijk de films en kopieer de Engelse prompt van elk shot.",
+    "showreel": "Reel met 14 stijlen",
+    "browse": "Bekijk films",
+    "copy": "Prompt kopiëren",
+    "copied": "Engelse prompt gekopieerd",
+    "viewPrompt": "Prompt bekijken",
+    "menu": "Menu",
+    "language": "Taal",
+    "skip": "Naar inhoud",
+    "categories": [
+      "Alles",
+      "Beeldstijlen",
+      "Camera en licht",
+      "Montage en overgangen",
+      "Tekenproces",
+      "Filmstudie"
+    ],
+    "genres": [
+      "Alle stijlen",
+      "Realisme",
+      "Illustratie",
+      "Miniaturen en stop-motion",
+      "Gestileerde animatie"
+    ],
+    "filters": "Filteren",
+    "search": "Zoeken",
+    "empty": "Geen passende films gevonden",
+    "clear": "Filters wissen",
+    "manual": "Automatisch kopiëren is mislukt. Kopieer de geselecteerde tekst hieronder.",
+    "problem": "Laden mislukt. Probeer het opnieuw.",
+    "seek": "Afspeelpositie",
+    "ratio": "Beeldverhouding",
+    "fullscreen": "Volledig scherm",
+    "exitFullscreen": "Volledig scherm verlaten",
+    "tray": "Trailer bekijken",
+    "caseTitle": "Vijf sterren",
+    "excerpt": "Filmfragment",
+    "lesson": "Lesprompt op basis van het voltooide shot",
+    "original": "Stijlprompt",
+    "template": "Sjabloon met twee velden",
+    "style": "Beeldstijl",
+    "details": "Filmdetails",
+    "toc": "Inhoud",
+    "reference": "Voorbeeld",
+    "related": "Verwante films",
+    "example": "Voorbeeldshot",
+    "retry": "Opnieuw proberen",
+    "top": "Naar boven",
+    "noMatches": "Geen taal gevonden",
+    "selection": "Kies categorie",
+    "about": "Over de filmzaal",
+    "download": "Downloaden",
+    "zoom": "Vergroten",
+    "back": "Terug",
+    "shots": [
+      "De beker scannen",
+      "Hologram op de toonbank",
+      "Dwars door de muur",
+      "De laatste bestelling",
+      "De straat ontwaakt",
+      "Reactie van een robot"
+    ],
+    "lessons": [
+      "In het tweeshot leidt de scan je blik van de beker naar de gezichten.",
+      "Laat tussen de robots ruimte voor de roze projectie die uit de toonbank oprijst.",
+      "De klap baant de koerier een weg door het stof. De deuropening omlijst zijn entree.",
+      "Houd de drie figuren op hun plaats. Goud licht valt op hun gezicht terwijl de kijker meeleest.",
+      "Rijd achteruit als de borden oplichten. Een kleine fout groeit uit tot een grap over de hele straat.",
+      "Snijd van de straat naar een reactie in close-up. Geef de blik even tijd vóór de zin."
+    ],
+    "wings": [
+      "Voorbereiding",
+      "Op de set",
+      "Geluid",
+      "Postproductie"
+    ],
+    "rooms": [
+      "Schrijfkamer",
+      "Atelier",
+      "Personages en decor",
+      "Storyboard",
+      "Camerastudio",
+      "Lichtstudio",
+      "Repetitieruimte",
+      "Virtuele productie",
+      "Stemcabine",
+      "Foleystudio",
+      "Muziekkamer",
+      "Mixstudio",
+      "Montagekamer",
+      "Overgangen",
+      "Compositing en kleur",
+      "Controlezaal"
+    ],
+    "devices": [
+      "Typemachine",
+      "Ezel",
+      "Draaischijf",
+      "Lichtbak",
+      "Camerawagen",
+      "Spot",
+      "Podium",
+      "Monitorwand",
+      "Microfoon",
+      "Foleytafel",
+      "Piano",
+      "Mengtafel",
+      "Montagetafel",
+      "Filmplakker",
+      "Kleurpaneel",
+      "Projector"
+    ],
+    "overview": "Overzicht",
+    "rotate": "Sleep om te draaien",
+    "roomGuide": "Kies een apparaat om het uit te proberen.",
+    "pan": "Draai het beeld",
+    "directory": "Ruimtes",
+    "method": "Werkwijze",
+    "result": "Resultaat",
+    "check": "Controle",
+    "source": "Lees de instructie",
+    "stepBack": "Vorige ruimte",
+    "stepNext": "Volgende ruimte",
+    "resetView": "Herstel beeld",
+    "no3d": "Dit apparaat toont stilstaande beelden. Alle demonstraties blijven hieronder beschikbaar.",
+    "scene": "Studio aan zee",
+    "tour": "Kies een ruimte",
+    "closeup": "Naar binnen",
+    "beats": [
+      "Regel",
+      "Motief",
+      "Wending"
+    ],
+    "beatNotes": [
+      "Het luik gaat pas open als de winkel vijf sterren krijgt.",
+      "De winkel beschermt zijn beoordeling. De koerier moet na drie eeuwen een bestelling afronden.",
+      "De recensie zet de hele straat in het licht. Nog 47 winkels te gaan."
+    ],
+    "turn": "Draai het personage",
+    "frames": "frames",
+    "boards": [
+      "Scan",
+      "Bericht",
+      "Wending"
+    ],
+    "shotsCamera": [
+      "Totaalshot",
+      "Tegenshot in close-up",
+      "Terug naar de actie"
+    ],
+    "lighting": [
+      "Daglicht",
+      "Luik dicht",
+      "Alarm",
+      "Herinnering"
+    ],
+    "performance": "Pauze",
+    "layers": [
+      "Omgeving",
+      "Stappen",
+      "Stemmen",
+      "Projector"
+    ],
+    "tracks": [
+      "Zee",
+      "Foley",
+      "Dialoog",
+      "Mechaniek"
+    ],
+    "listen": "Luisteren",
+    "solo": "Solo",
+    "stop": "Stoppen",
+    "volume": "Niveau",
+    "cast": [
+      "Operateur A",
+      "Operateur B"
+    ],
+    "take": [
+      "Er zit maar één persoon in de zaal.",
+      "Dan hebben we publiek."
+    ],
+    "drama": [
+      "Dialoog",
+      "Crisis",
+      "Besluit"
+    ],
+    "edits": [
+      "Voorloop",
+      "Uitloop",
+      "Pauze"
+    ],
+    "deliveries": [
+      "Schoon",
+      "Tweetalig",
+      "Zonder muziek",
+      "Voorbeeld"
+    ],
+    "method0": [
+      "Bepaal één wereldregel, een concreet voordeel voor de tegenstander en één wending. Noteer per tel beeld, geluid, wie wat weet, het besluit en de functie van de zin.",
+      "Schema van de verhaalstappen",
+      "Is het motief bij de eerste keer kijken duidelijk?"
+    ],
+    "method1": [
+      "Houd vorm, materiaal en penseelstreek gelijk. Zet het onderwerp in {SUBJECT} en licht en lens in {LIGHTING_AND_CAMERA}.",
+      "Herbruikbaar stijlsjabloon",
+      "Blijven personage en textuur herkenbaar in een ander decor?"
+    ],
+    "method2": [
+      "Teken voor-, zij- en achteraanzicht met kleuren, silhouet en kenmerkend gebaar. Houd as, personen, voorwerpen en schermen in het verhaal apart bij.",
+      "Modelblad en vier continuïteitsoverzichten",
+      "Is het silhouet binnen drie seconden herkenbaar?"
+    ],
+    "method3": [
+      "Begin met 16–20 tekeningen in 16:9. Neem de stemmen vroeg op in natuurlijk tempo. Monteer met tweetalige ondertitels en toets het verhaal vóór de videogeneratie.",
+      "Animatic met stemmen",
+      "Is het te volgen zonder script?"
+    ],
+    "method4": [
+      "Toon afstanden in een totaalshot. Blijf met het krappe tegenshot aan dezelfde kant van de 180°-as en keer terug naar de actie. Eén hoofdbeweging per shot.",
+      "Rijmarkeringen en plan van drie shots",
+      "Blijven links en rechts duidelijk voorbij de voorgrond?"
+    ],
+    "method5": [
+      "Geef elk licht een bron. In stijl 06 nemen schermen het daglicht over zodra het luik sluit. Het alarm kleurt de muur rood. Gebruik voor herinneringen alleen een projector.",
+      "Vier lichtstanden",
+      "Volgen schaduwen en reflecties de bron?"
+    ],
+    "method6": [
+      "Stap op de markering, wacht één tel en laat de ander het hoofd kantelen. Eén emotionele wending per handeling. Eerst de beweging, dan de kleine reactie.",
+      "Posities en spelritme",
+      "Zie je zonder geluid wie het eerst beslist?"
+    ],
+    "method7": [
+      "Leg een tekening vast als beginframe. Test drie shots en een lichtwissel op één set. Verdeel S-, A- en B-shots op dramatisch gewicht over zes engines. Decodeer alles, verwijder dubbelen en controleer op bijgeluiden.",
+      "Goedgekeurde beginframes en gerangschikte shotlijst",
+      "Kloppen richting, texturen en hoeken bij nieuw licht?"
+    ],
+    "pair": [
+      "Inrijden",
+      "Inzoomen vanaf één plek"
+    ],
+    "parallax": "Pauzeer bij 2,4 s en kijk naar de lantaarn rechts. De wagen is de steiger voorbij. De zoom vergroot alleen het beeld. Beide clips zijn stil.",
+    "acts": [
+      "Stap",
+      "Pauze",
+      "Reactie"
+    ],
+    "priority": [
+      "Kernspel",
+      "Verbinding",
+      "Tussenshot"
+    ],
+    "method8": [
+      "Beluister beide droge VoxCPM2-stemmen op natuurlijke snelheid voordat je het beeld afstemt. Genereer een gewijzigde zin opnieuw. Gebruik voor EQ dezelfde opname.",
+      "Droge dialoog per spreker",
+      "Klinken stiltes en afstand tussen de stemmen natuurlijk?"
+    ],
+    "method9": [
+      "Laat de zee doorlopen. Koppel stappen aan het contact. Verschuif ze en keer terug tot binnen één frame. Demp de omgeving kort voor een ander luisterperspectief.",
+      "Sporen voor omgeving, contact en subjectieve effecten",
+      "Hoor je zonder dialoog de aankomst en de start van de projector?"
+    ],
+    "method10": [
+      "Schrijf instrumentale passages per akte. Noteer begin, einde en de reden voor stilte. Laat 30–45% van de film zonder muziek.",
+      "Muziekoverzicht per akte",
+      "Dragen omgeving en handeling het verhaal alleen?"
+    ],
+    "method11": [
+      "Controleer de ruwe mix zonder muziek. Beluister elk spoor apart en maak in de muziek 1,8–4,5 kHz vrij voor spraak. Vier sporen van 48 kHz spelen tien seconden synchroon. Op 100% hoor je de eindmix.",
+      "Losse sporen en eindmix",
+      "Zijn beide zinnen boven de golven verstaanbaar? Klikt de schakelaar vlak voordat het doek oplicht?"
+    ],
+    "withoutMusic": "Tijd zonder muziek",
+    "finishedMix": "Bekijk het resultaat",
+    "sourceAudio": "Kuststudie · Engelse stemmen",
+    "method12": [
+      "Schrijf de EDL in hele frames bij 24 fps. Neem voor dialoog 2–5 s, voor crisis 0,75–2 s en voor een besluit 5–10 s. Snijd op adem en beweging.",
+      "Montagelijst per frame",
+      "Blijft het besluit duidelijk als je eerder snijdt?"
+    ],
+    "method13": [
+      "Laat bij een J-cut het volgende geluid 8–24 frames eerder beginnen. Laat bij een gewone L-cut het vorige 6–20 frames doorlopen. Houd een komische stilte 10–24 frames aan.",
+      "Aparte snijpunten voor beeld en geluid",
+      "Wiens gezicht moet je zien als je het geluid hoort?"
+    ],
+    "method14": [
+      "Film een leeg scherm. Volg de vier hoeken en voeg tekst achteraf toe. Houd kerntekst 24–36 frames vast. Laat minstens twee frames tussen ondertitels en controleer BT.709.",
+      "Compositie, kleur en timing van ondertitels",
+      "Blijft de tekst leesbaar en vast op het bewegende scherm?"
+    ],
+    "method15": [
+      "Controleer elk frame op uitval en synchronisatie. Bekijk de schone, tweetalige, muziekloze en lichte versie apart. Wissel van modus om de controle na te bootsen.",
+      "Vier versies en een keuringsverslag",
+      "Geen uitval en hoogstens één frame verschil?"
+    ],
+    "rhythm": "Shotduur",
+    "offset": "Geluidsverschuiving",
+    "hold": "Pauzeduur",
+    "sync": "Synchronisatieverschil",
+    "release": [
+      "Zonder ondertitels of grafische lagen",
+      "Twee regels in Chinees en Engels",
+      "Dialoog en effecten behouden",
+      "Lichte kijkkopie"
+    ],
+    "actual": "Om de hele adem te behouden loopt het geluid hier 30 frames door, van F078 tot F108.",
+    "monitor": "Beeldmonitor",
+    "animatic": "Animatic",
+    "finalShot": "Eindshot",
+    "stageClip": "Eén toeschouwer",
+    "reconstructed": "Ingesproken animatic gereconstrueerd uit het eindshot",
+    "syncOK": "Synchroon",
+    "syncBad": "Timing aanpassen",
+    "cutTitles": [
+      "Stoom vóór de trein · J-cut",
+      "Een adem buiten · L-cut",
+      "Een lichtpunt · Grafische match",
+      "Over de kloof · Snijden op beweging",
+      "Twee machines starten · Parallelmontage",
+      "Stille plons · Droge grap"
+    ],
+    "atelierTitles": [
+      "Getij op papier · Aquarel",
+      "Inkt voor inkt · Hoogdruk",
+      "Papieren schemer · Scheurcollage",
+      "Zee van lijnen · Penarcering",
+      "Licht op donker papier · Stippeltechniek",
+      "Licht door zand · Zandtafel"
+    ],
+    "cutNotes": [
+      "Hoor de trein onder het deksel, 18 frames voor de besneeuwde brug verschijnt.",
+      "De adem uit de cabine klinkt nog 30 frames na de komst van de duiker.",
+      "Kijk net onder het midden. De vlam neemt de plaats van de blauwe kubus in.",
+      "Volg de uitgestoken hand naar het voorwiel. Beide gaan rechts omhoog.",
+      "Zes shots krimpen van 42 tot 16 frames. De klokkenmaker krijgt 30 frames om te reageren.",
+      "Na het contact gaat het beeld een volle seconde in stilte door."
+    ],
+    "atelierNotes": [
+      "De horizontale wassingen verlichten het water. De laatste donkere streken scheiden de kijker van diens spiegelbeeld.",
+      "Het scherm blijft onbedrukt. De laatste donkere drukplaat tekent de kijker.",
+      "Zoek schaduwen onder de lichte scheurranden en de weerspiegeling in de gelaagde snippers.",
+      "Volg de kruisarcering op de rotsen naar de gebogen stoflijnen en de bijna horizontale waterstreken.",
+      "De kijker verschijnt op onaangeroerd donker papier als de stippen eromheen dichter worden.",
+      "Let op zand langs het leeggeveegde scherm en de streep licht bij de voeten."
+    ],
+    "cameraTitles": [
+      "Inrijden over de steiger",
+      "Zoom vanaf de steiger",
+      "De sleepboot volgen",
+      "Pan van klok naar zeil",
+      "Kraan over het dak",
+      "Rond de projector",
+      "Dollyzoom in de galerij",
+      "Scherpte verleggen over de inham",
+      "Eén toeschouwer · Gemotiveerd licht",
+      "Tegenlicht door jaloezieën"
+    ],
+    "cameraNotes": [
+      "Reddingsboei en hanglamp verdwijnen uit beeld. De toren blijft in het midden.",
+      "De lamp rechtsboven groeit en blijft met de palen tot het einde zichtbaar.",
+      "Kijk naar de gestreepte schoorsteen en vergelijk de snelheid van bolders en kranen.",
+      "Volg de twee rijen lampen van de klok tot het einde van de steiger en het rode zeil onder de maan.",
+      "Als het dak zakt zie je eerst de speelgoedboot, dan het middenpad en vijf rijen rode stoelen.",
+      "De ruimte tussen de spoelen krimpt wanneer lens en lichtbundel verschijnen.",
+      "De buitenste knoppen van de middelste rij houden hun afstand als de boog erachter groeit.",
+      "Het gaas vervaagt en de reling en tralies van de verre toren worden scherp.",
+      "Volg na de klik het warme licht van het doek naar de gordijnplooien en het water rond de stoel.",
+      "De lichtstroken wijken voor een lichte rand op de greep rechtsboven en de messing ring."
+    ],
+    "handbook": "Regiehandboek",
+    "guide": "Productiegids",
+    "shelf": "Vaardighedenbibliotheek",
+    "chapters": "Alle hoofdstukken",
+    "making": "Achter de schermen",
+    "score": "Muziek in vijf akten",
+    "design": "Personages en decor",
+    "manualIntro": "Acht hoofdstukken van de eerste zin tot de eindmix, met shots om tijdens het lezen te bekijken.",
+    "guideIntro": "Volg Vijf sterren van storyboard tot scherm. Bekijk de montage, luister naar de vijf akten en controleer de personages en het decor.",
+    "audition": "Beluister dit snijpunt",
+    "fixed": "Origineel voorbeeld",
+    "draftTiming": "De plons duurt zes frames. Vanaf F102 is het stil. Kies met de schuif wanneer het geluid terugkomt.",
+    "caseSource": "Trailer van Vijf sterren",
+    "viewTemplate": "Sjabloon bekijken",
+    "copyTemplate": "Sjabloon kopiëren",
+    "silent": "Zonder geluid",
+    "picture": "Beeld",
+    "audio": "Geluid",
+    "studyPrompt": "Engelse lesprompt",
+    "reelTitle": "14 stijlen in één reel",
+    "allStrokes": "Tekenstudies van de kust",
+    "simulation": "Simulatie"
   }
 }

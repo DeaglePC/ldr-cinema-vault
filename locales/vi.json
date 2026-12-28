@@ -4,19 +4,19 @@
     "nativeName": "Tiếng Việt",
     "englishName": "Vietnamese",
     "dir": "ltr",
-    "htmlTitle": "LDR Cinema Vault — 14 Phong Cách Điện Ảnh Lưu Trữ & Quy Trình Đa Mô Hình v4.0"
+    "htmlTitle": "LDR Cinema Vault · Phòng chiếu"
   },
   "nav": {
     "brandSub": "14 PHONG CÁCH THUẦN TÚY · CẨM NANG ĐẠO DIỄN · PIPELINE V4",
-    "screening": "01 · Phòng Chiếu",
-    "playbook": "02 · Cẩm Nang Đạo Diễn",
-    "pipeline": "03 · Quy Trình Điện Ảnh",
-    "skillVault": "Kho Kỹ Năng",
+    "screening": "Phòng chiếu",
+    "playbook": "Cẩm nang đạo diễn",
+    "pipeline": "Hướng dẫn sản xuất",
+    "skillVault": "Thư viện kỹ năng",
     "showreel": "▶ Showreel · 113s",
     "langAuto": "Theo Hệ Thống",
     "langAutoSub": "Tự động nhận diện ngôn ngữ trình duyệt",
     "langSearchPlaceholder": "Tìm ngôn ngữ...",
-    "langModalTitle": "NGÔN NGỮ GIAO DIỆN · PROMPT GIỮ NGUYÊN TIẾNG ANH",
+    "langModalTitle": "Ngôn ngữ",
     "langBtnAutoPrefix": "TỰ ĐỘNG"
   },
   "edgeRail": {
@@ -35,10 +35,10 @@
     "hudTech": "OMNI 1.2 FLASH · DUAL-LOCK · 24FPS",
     "scope169": "16:9",
     "scope239": "2.39:1 RỘNG",
-    "prev": "← TRƯỚC",
+    "prev": "TRƯỚC",
     "play": "PHÁT",
     "pause": "TẠM DỪNG",
-    "next": "TIẾP →",
+    "next": "TIẾP",
     "playPillPlay": "PHÁT · SPACE",
     "playPillPause": "TẠM DỪNG · SPACE",
     "soundOff": "TẮT TIẾNG",
@@ -59,7 +59,7 @@
     "darkroomBtn": "Phòng Tối ↗",
     "catalogEyebrow": "DANH MỤC ĐẦY ĐỦ · RÊ CHUỘT VÀO TỪNG CUỘN ĐỂ XEM TRỰC TIẾP",
     "catalogH2Html": "Bảng In Thử <em>Lưu Trữ</em>",
-    "searchPlaceholder": "Tìm phong cách / studio... [/]",
+    "searchPlaceholder": "Tìm phong cách / studio…",
     "filterAll": "Cả 14 Cuộn",
     "filterBase": "Cốt Lõi 01–06",
     "filterAdv": "Lưu Trữ NAS 07–14",
@@ -82,7 +82,11 @@
       "story": "Bên trong chuông lặn cao áp dưới đáy biển sâu, người thợ trục vớt đẫm mồ hôi quét đèn pin qua ô cửa tròn khi đồng tử phát quang sinh học khổng lồ của một thủy quái từ từ mở ra ngoài vực thẳm.",
       "dna": "Làn da tán xạ dưới bề mặt & sợi vải ẩm vi mô + 70% vẽ bằng bóng tối + nguồn sáng ấm thực tế đơn điểm + quang sai anamorphic 35mm & hạt phim",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3 · MAGI-2",
-      "tags": ["Vẽ Bằng Bóng Tối", "Nguồn Sáng Thực Đơn", "35mm Anamorphic"]
+      "tags": [
+        "Vẽ Bằng Bóng Tối",
+        "Nguồn Sáng Thực Đơn",
+        "35mm Anamorphic"
+      ]
     },
     {
       "id": "02",
@@ -90,7 +94,11 @@
       "story": "Trong đêm neon cyberpunk mưa tầm tã, chàng giao hàng trẻ mặc áo mưa vàng rực lao qua những mái nhà trơn trượt và phóng vượt vực neon hướng về tấm biển xanh lơ rực sáng.",
       "dna": "Phối cảnh không gian 3D bọc nét cọ sơn dầu/bột màu 2D thô mộc + tương phản neon hồng cánh sen/xanh lơ/hổ phách bùng nổ + máy quay cầm tay góc nghiêng Dutch đầy bất an",
       "route": "Neo Khung Đầu (chống trôi sang 3D) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Hội Họa 2.5D", "Tương Phản Cyberpunk", "Cầm Tay Góc Nghiêng"]
+      "tags": [
+        "Hội Họa 2.5D",
+        "Tương Phản Cyberpunk",
+        "Cầm Tay Góc Nghiêng"
+      ]
     },
     {
       "id": "03",
@@ -98,7 +106,11 @@
       "story": "Dưới vòm trắng cao vút trên cánh đồng muối gương xám nhạt vô tận, một bóng người hình học mảnh khảnh khẽ chạm vào khối lập phương xanh Zima lơ lửng, làm loang ra một gợn sóng xanh sắc lẹm trên mặt nước.",
       "dna": "Đường viền mực đen đậm sắc như dao + tỷ lệ góc cạnh thon dài + mảng giấy mờ phẳng tĩnh lặng + một màu nhấn tiêu điểm duy nhất",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · Seedance 2.6 · MAGI-2 (khóa 2D vững chắc)",
-      "tags": ["2D Tối Giản", "Đối Xứng Kiến Trúc", "Đơn Sắc Nhấn"]
+      "tags": [
+        "2D Tối Giản",
+        "Đối Xứng Kiến Trúc",
+        "Đơn Sắc Nhấn"
+      ]
     },
     {
       "id": "04",
@@ -106,7 +118,11 @@
       "story": "Giữa những đụn cát tím pha lê dưới hai vầng trăng, nhà du hành trong bộ đồ cổ điển cam-trắng dừng bước ngước nhìn khi cát bay hóa thành dải cực quang phát sáng xoáy vút lên trời.",
       "dna": "Nét mực đen mảnh kiểu Ligne-Claire châu Âu + chuyển sắc cel pastel vàng lưu huỳnh, oải hương và san hô + vẻ kỳ vĩ khoa học viễn tưởng đầy chất thơ",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · Seedance 2.6 · Vidu Q4",
-      "tags": ["Ligne-Claire", "Chuyển Sắc Pastel", "Khoa Huyễn Chất Thơ"]
+      "tags": [
+        "Ligne-Claire",
+        "Chuyển Sắc Pastel",
+        "Khoa Huyễn Chất Thơ"
+      ]
     },
     {
       "id": "05",
@@ -114,7 +130,11 @@
       "story": "Trên cầu cạn đá phủ tuyết vùng Alps, đoàn tàu hơi nước sáng đèn ấm áp lao qua trước khi một xúc tu cơ khí khổng lồ trồi lên từ thung lũng và nhấc bổng một toa tàu như món đồ chơi nhựa.",
       "dna": "Góc cao cố định ống kính tele 135mm + xóa phông tilt-shift siêu mỏng + nhân vật tí hon cỡ kiến 2% + nhịp stop-motion mô hình dứt khoát",
       "route": "Khóa Máy Hai Khung · Google Flow Omni 1.2 Flash · Kling 4.5",
-      "tags": ["Tilt-Shift 135mm", "Sa Bàn Tỷ Lệ HO", "Phi Lý Lạnh Lùng"]
+      "tags": [
+        "Tilt-Shift 135mm",
+        "Sa Bàn Tỷ Lệ HO",
+        "Phi Lý Lạnh Lùng"
+      ]
     },
     {
       "id": "06",
@@ -122,7 +142,11 @@
       "story": "Trong quán trà sữa hậu tận thế dây leo phủ kín, hai chú robot khảo cổ sơn màu hoài cổ lắc mạnh ly trà sữa trân châu hóa thạch và rọi máy quét hologram điên cuồng.",
       "dna": "3D PBR cách điệu sắc nét + kim loại sơn mờ có vết xước cạnh tinh tế + ánh sáng thực tế theo từng cảnh + nhịp hài lạnh mặt đúng khoảnh khắc",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · MiniMax H3 · RTX 5080 Wan 2.2",
-      "tags": ["PBR Cách Điệu", "Sơn Hoài Cổ", "Hài Lạnh Mặt"]
+      "tags": [
+        "PBR Cách Điệu",
+        "Sơn Hoài Cổ",
+        "Hài Lạnh Mặt"
+      ]
     },
     {
       "id": "07",
@@ -130,7 +154,11 @@
       "story": "Trên bến gỗ cổ chìm trong làn sương xanh lục bảo đặc quánh, vị thám tử góc cạnh chậm rãi giơ cao chiếc đèn dầu ánh hổ phách ấm khi mũi con tàu ma lặng lẽ trồi ra khỏi màn sương đen kịt.",
       "dna": "Hình khối 3D góc cạnh bọc nét dao bay sơn dầu đắp dày rõ rệt + bảng màu xanh lục trầm tối + viền sáng hổ phách ấm đơn điểm",
       "route": "Neo Khung Đầu (giữ nguyên nét cọ) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Sơn Dầu Đắp Dày", "Lục Trầm Tối", "Viền Sáng Đơn"]
+      "tags": [
+        "Sơn Dầu Đắp Dày",
+        "Lục Trầm Tối",
+        "Viền Sáng Đơn"
+      ]
     },
     {
       "id": "08",
@@ -138,7 +166,11 @@
       "story": "Trong căn bếp áp mái ánh trăng lập lòe ánh nến, sinh vật nhỏ bằng đất sét và nỉ in hằn dấu vân tay nhấc nắp nồi bạc để lộ sáu cặp mắt phát sáng trắng bệch.",
       "dna": "Dấu vân tay đất sét nặn tay, nỉ len mini mờ & lớp silicon ẩm bóng + đối lập nến ấm và xanh đêm lạnh + stop-motion cận cảnh 12fps",
       "route": "Neo Khung Đầu · Google Flow · Kling 4.5 · RTX 5080 Wan 2.2",
-      "tags": ["Vân Tay Đất Sét", "Ánh Sáng Ấm/Lạnh", "Stop-Motion 12fps"]
+      "tags": [
+        "Vân Tay Đất Sét",
+        "Ánh Sáng Ấm/Lạnh",
+        "Stop-Motion 12fps"
+      ]
     },
     {
       "id": "09",
@@ -146,7 +178,11 @@
       "story": "Trong quán bar hầm mù khói thập niên 1980, tay đấm đầy sẹo vật tay cùng cánh tay cơ khí hạng nặng gỉ sét, nện sập chiếc bàn sắt giữa mưa tia lửa và hơi nước.",
       "dna": "Nét mực đen đậm thay đổi độ dày + bóng đổ gạch chéo sắc nhọn + hạt phim cel thập niên 80 tông xanh ô-liu xỉn và hổ phách rỉ sắt",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · Wan 3.0 · Vidu Q4",
-      "tags": ["Nét Mực Đậm", "Bóng Gạch Chéo", "Hạt Cel 80s"]
+      "tags": [
+        "Nét Mực Đậm",
+        "Bóng Gạch Chéo",
+        "Hạt Cel 80s"
+      ]
     },
     {
       "id": "10",
@@ -154,7 +190,11 @@
       "story": "Lơ lửng không trọng lượng trong hang động vực thẳm tối đen, người thợ lặn đơn độc dõi theo thủy quái bán trong suốt nhấp nháy ánh xanh lơ điện quang lướt qua trong thinh lặng.",
       "dna": "Tán xạ dưới bề mặt siêu thực trên biểu bì hữu cơ ẩm bán trong suốt + sương khối nhiều lớp + nguồn sáng sinh học xanh lơ/chàm thuần & hạt bụi trôi",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3",
-      "tags": ["SSS Bán Trong Suốt", "Phát Quang Sinh Học", "Vực Thẳm Khối Sương"]
+      "tags": [
+        "SSS Bán Trong Suốt",
+        "Phát Quang Sinh Học",
+        "Vực Thẳm Khối Sương"
+      ]
     },
     {
       "id": "11",
@@ -162,7 +202,11 @@
       "story": "Trong xưởng áp mái nước Anh mưa rả rích, người thợ đồng hồ dáng rối gầy guộc vặn nấc dây cót cuối cùng trên con quạ thép xước, khiến nó bất ngờ bung cánh thổi tung bản vẽ.",
       "dna": "Tỷ lệ rối gầy guộc cường điệu & gương mặt điêu khắc + tương phản PBR giàu xúc giác giữa vải tweed thô, gỗ cũ & thép xước + ánh sáng ngày âm u dịu nhẹ",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · MiniMax H3 Max",
-      "tags": ["Tỷ Lệ Con Rối", "Vải Tweed & Thép Xước", "Ánh Sáng Âm U"]
+      "tags": [
+        "Tỷ Lệ Con Rối",
+        "Vải Tweed & Thép Xước",
+        "Ánh Sáng Âm U"
+      ]
     },
     {
       "id": "12",
@@ -170,7 +214,11 @@
       "story": "Dưới nắng loang lổ, vũ công mang mặt nạ vàng gò ướt bóng và chuỗi hạt hồng ngọc khóa chặt ánh nhìn vào ống kính trước khi xoay dữ dội, hất tung giọt nước trước nền rừng bokeh sơn dầu.",
       "dna": "Tiền cảnh siêu chi tiết giàu xúc giác (da ướt, vàng cổ gò tay, ánh đá quý) va đập hậu cảnh bokeh nét cọ sơn dầu ấn tượng phóng khoáng + lấy nét cầm tay bất định",
       "route": "Neo Khung Đầu · MiniMax H3 Max · Kling 4.5 Điều Khiển Chuyển Động · MAGI-2",
-      "tags": ["Chi Tiết Vàng Vi Mô", "Nền Bokeh Sơn Dầu", "Chuyển Nét Cầm Tay"]
+      "tags": [
+        "Chi Tiết Vàng Vi Mô",
+        "Nền Bokeh Sơn Dầu",
+        "Chuyển Nét Cầm Tay"
+      ]
     },
     {
       "id": "13",
@@ -178,7 +226,11 @@
       "story": "Trên cây cầu cao tốc sập giữa đêm bão màu than, tay lái bóng đen sắc lẹm phóng chiếc mô tô phun lửa xanh lơ vượt vực đứt trong khi khói cọ khô đỏ rực bùng nổ phía sau.",
       "dna": "Hình học góc cạnh kéo dài + bóng đen đặc tận dụng khoảng âm + nền mực xanh thẫm bị xé toạc bởi xanh lơ điện và đỏ thẫm gouache cọ khô 2D",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · Seedance 2.6 · Wan 3.0",
-      "tags": ["Bóng Đen Đặc", "Neon Xanh/Đỏ Thẫm", "Cọ Khô 2D"]
+      "tags": [
+        "Bóng Đen Đặc",
+        "Neon Xanh/Đỏ Thẫm",
+        "Cọ Khô 2D"
+      ]
     },
     {
       "id": "14",
@@ -186,18 +238,22 @@
       "story": "Trong căn bếp pastel hoài cổ ngập nắng, nhân viên văn phòng tay chân khẳng khiu mặt vô cảm vừa nâng cốc rỗng thì chiếc máy pha cà phê thông minh bung ba cánh tay robot phun espresso khắp trần nhà.",
       "dna": "Tỷ lệ đồ chơi nghệ thuật cường điệu cực độ (tứ chi khẳng khiu, đầu quá khổ, mí mắt nặng vô cảm) + 3D nhựa mờ & vinyl satin mịn + ánh nắng pastel cổ điển",
       "route": "Neo Khung Đầu · Google Flow Omni 1.2 Flash · RTX 5080 LTX-2.5",
-      "tags": ["Tỷ Lệ Vinyl Toy", "3D Satin-Vinyl", "Châm Biếm Pastel"]
+      "tags": [
+        "Tỷ Lệ Vinyl Toy",
+        "3D Satin-Vinyl",
+        "Châm Biếm Pastel"
+      ]
     }
   ],
   "playbook": {
     "eyebrow": "CẨM NANG SẢN XUẤT · MƯỜI BỘ PHẬN · QUY TRÌNH ĐÈN XANH V4.0",
     "h1Html": "Cẩm Nang Đạo Diễn &amp; <em>Nhà Sản Xuất.</em>",
-    "subtitle": "Phương pháp đạo diễn và điều hành sản xuất phim AI gồm 10 bộ phận, hiệu chuẩn từ 6 tập Love, Death & Robots 1080p gốc và kiểm chứng trên tác phẩm động hoàn toàn dài 8 phút — từ trục động cơ nhân vật, Animatic lồng tiếng 0 tín dụng đến định tuyến Top 6 đa mô hình.",
+    "subtitle": "Tám chương từ lời thoại đầu tiên đến bản hòa âm cuối, có các cảnh để xem khi đọc.",
     "statDepts": "Bộ Phận",
     "statGates": "Cổng Đèn Xanh",
     "statReady": "Sẵn Sàng Quay",
     "tabs": [
-      "CẢ 10 BỘ PHẬN",
+      "Tất cả các chương",
       "01 Kịch Bản & Nhịp",
       "02 Tạo Hình & Mỹ Thuật",
       "03 Quay Phim & Ánh Sáng",
@@ -214,19 +270,52 @@
       "calloutHtml": "<strong>Định Luật Thứ Nhất Của Phim Ngắn (v4.0):</strong> Một phim ngắn xuất sắc không phải bản thu nhỏ của phim dài — đó là <code>1 luật ý niệm đắt giá (What If)</code> × <code>1 trục động cơ phản diện không thể chối cãi</code> × <code>1 cú đảo ngược nhận thức cuối phim</code>. Giữ lời thoại rõ mạch (55–80 từ tiếng Anh/phút cho phim châm biếm/khoa huyễn) để khán giả xem lần đầu hiểu trọn 100%.",
       "beatLabel": "TRỤC THỜI GIAN NÉN · THANH NHỊP TỪNG GIÂY (PHIM NGẮN AI 3–8 PHÚT)",
       "beats": [
-        { "b": "0–10%", "span": "Móc Câu Tức Thì" },
-        { "b": "10–35%", "span": "Thiết Lập Luật Thị Giác" },
-        { "b": "35–75%", "span": "Cao Trào Chồng Tầng (45–90s)" },
-        { "b": "75–92%", "span": "Đỉnh Điểm Đạo Đức / Giác Quan" },
-        { "b": "92–100%", "span": "Cú Ngoặt & Dư Vị" }
+        {
+          "b": "0–10%",
+          "span": "Móc Câu Tức Thì"
+        },
+        {
+          "b": "10–35%",
+          "span": "Thiết Lập Luật Thị Giác"
+        },
+        {
+          "b": "35–75%",
+          "span": "Cao Trào Chồng Tầng (45–90s)"
+        },
+        {
+          "b": "75–92%",
+          "span": "Đỉnh Điểm Đạo Đức / Giác Quan"
+        },
+        {
+          "b": "92–100%",
+          "span": "Cú Ngoặt & Dư Vị"
+        }
       ],
       "cards": [
-        { "title": "Sụp Đổ Nhận Thức", "desc": "Để khán giả tin hoàn toàn vào thực tại nhân vật chính cảm nhận suốt 85% thời lượng, rồi đập tan ảo ảnh ở hồi kết (Beyond the Aquila Rift, Swarm)." },
-        { "title": "Vòng Lặp Möbius", "desc": "Truy đuổi và phản truy đuổi khóa chặt thành vòng xoáy định mệnh nơi thợ săn và con mồi hoán đổi vai trò (The Witness)." },
-        { "title": "Tình Thế Đạo Đức Ngột Ngạt", "desc": "Không gian kín + hiểm họa chết người bên ngoài + lá phiếu phản bội vắt kiệt căng thẳng nhân tính từ một bối cảnh cực nhỏ (Bad Travelling)." },
-        { "title": "Châm Biếm Lạnh Lùng Góc Nhìn Thượng Đế", "desc": "Đóng khung sự ngạo mạn và tận thế của loài người từ góc nhìn tí hon, thờ ơ hoặc quan liêu để tạo hài đen sắc lẹm (Night of the Mini Dead, ACS)." },
-        { "title": "Ngụ Ngôn Hiện Sinh Giàu Chất Thơ", "desc": "Giảm nhẹ đối đầu phản diện để tập trung vào hành trình tiến hóa truy vấn bản ngã và chân lý (Zima Blue, The Very Pulse of the Machine)." },
-        { "title": "Giác Quan Không Lời / Lát Cắt Chiến Trận", "desc": "Thúc đẩy dục vọng nguyên thủy thuần túy bằng vũ đạo và âm thanh (Jibaro), hoặc thả người xem vào một trận chiến dữ dội gợi mở cả vũ trụ (Kill Team Kill)." }
+        {
+          "title": "Sụp Đổ Nhận Thức",
+          "desc": "Để khán giả tin hoàn toàn vào thực tại nhân vật chính cảm nhận suốt 85% thời lượng, rồi đập tan ảo ảnh ở hồi kết (Beyond the Aquila Rift, Swarm)."
+        },
+        {
+          "title": "Vòng Lặp Möbius",
+          "desc": "Truy đuổi và phản truy đuổi khóa chặt thành vòng xoáy định mệnh nơi thợ săn và con mồi hoán đổi vai trò (The Witness)."
+        },
+        {
+          "title": "Tình Thế Đạo Đức Ngột Ngạt",
+          "desc": "Không gian kín + hiểm họa chết người bên ngoài + lá phiếu phản bội vắt kiệt căng thẳng nhân tính từ một bối cảnh cực nhỏ (Bad Travelling)."
+        },
+        {
+          "title": "Châm Biếm Lạnh Lùng Góc Nhìn Thượng Đế",
+          "desc": "Đóng khung sự ngạo mạn và tận thế của loài người từ góc nhìn tí hon, thờ ơ hoặc quan liêu để tạo hài đen sắc lẹm (Night of the Mini Dead, ACS)."
+        },
+        {
+          "title": "Ngụ Ngôn Hiện Sinh Giàu Chất Thơ",
+          "desc": "Giảm nhẹ đối đầu phản diện để tập trung vào hành trình tiến hóa truy vấn bản ngã và chân lý (Zima Blue, The Very Pulse of the Machine)."
+        },
+        {
+          "title": "Giác Quan Không Lời / Lát Cắt Chiến Trận",
+          "desc": "Thúc đẩy dục vọng nguyên thủy thuần túy bằng vũ đạo và âm thanh (Jibaro), hoặc thả người xem vào một trận chiến dữ dội gợi mở cả vũ trụ (Kill Team Kill)."
+        }
       ]
     },
     "s2": {
@@ -254,13 +343,38 @@
     "s3": {
       "h2Html": "Năm Trường Phái Quay Phim × Vẽ Bằng Bóng Tối <small>Máy Quay &amp; Ánh Sáng</small>",
       "dept": "DIRECTOR OF PHOTOGRAPHY · GAFFER",
-      "th": ["Trường Phái Quay / Cuộn", "Cú Máy Cốt Lõi", "Chức Năng Cảm Xúc & Tự Sự", "Điểm Neo Máy Quay AI (Nhấp Chép)"],
+      "th": [
+        "Trường Phái Quay / Cuộn",
+        "Cú Máy Cốt Lõi",
+        "Chức Năng Cảm Xúc & Tự Sự",
+        "Điểm Neo Máy Quay AI (Nhấp Chép)"
+      ],
       "rows": [
-        { "title": "1. Cầm Tay Hỗn Loạn Bản Năng", "action": "Li máy gắt, đẩy máy đột ngột, nghiêng góc Dutch, bám sát parkour, thở nét", "mood": "Khơi dậy lo âu, ngột ngạt, hoảng loạn và quá tải giác quan" },
-        { "title": "2. Dàn Cảnh Không Gian Chính Xác", "action": "Đẩy dolly chậm có kiểm soát, giữ nghiêm trục 180°, điểm đứng chuẩn xác, cận cảnh bức bối", "mood": "Khóa chặt địa lý nội thất để nâng tầm đấu trí tâm lý và nỗi sợ không lối thoát" },
-        { "title": "3. Đối Xứng Thiền Hình Học", "action": "Đối xứng tâm, đường kiến trúc gọn gàng, lia ngang chậm, tiết tấu giảm tốc", "mood": "Định mệnh, cô độc, chiêm nghiệm hiện sinh và quy mô kỳ vĩ tĩnh tại" },
-        { "title": "4. Tilt-Shift Góc Nhìn Thượng Đế", "action": "Góc cao cố định từ trên xuống, bokeh macro cực độ, cú lùi vô tận ra vũ trụ cuối phim", "mood": "Hài đen phi lý giễu nhại sự nhỏ bé của nhân loại từ trên cao" },
-        { "title": "5. Hành Động Động Lực Mãn Nhãn", "action": "Bám sát qua vai, góc thấp tôn tầm vóc khổng lồ, cắt va chạm biến tốc", "mood": "Động năng va đập mạnh mẽ và áp lực kích cỡ quái vật" }
+        {
+          "title": "1. Cầm Tay Hỗn Loạn Bản Năng",
+          "action": "Li máy gắt, đẩy máy đột ngột, nghiêng góc Dutch, bám sát parkour, thở nét",
+          "mood": "Khơi dậy lo âu, ngột ngạt, hoảng loạn và quá tải giác quan"
+        },
+        {
+          "title": "2. Dàn Cảnh Không Gian Chính Xác",
+          "action": "Đẩy dolly chậm có kiểm soát, giữ nghiêm trục 180°, điểm đứng chuẩn xác, cận cảnh bức bối",
+          "mood": "Khóa chặt địa lý nội thất để nâng tầm đấu trí tâm lý và nỗi sợ không lối thoát"
+        },
+        {
+          "title": "3. Đối Xứng Thiền Hình Học",
+          "action": "Đối xứng tâm, đường kiến trúc gọn gàng, lia ngang chậm, tiết tấu giảm tốc",
+          "mood": "Định mệnh, cô độc, chiêm nghiệm hiện sinh và quy mô kỳ vĩ tĩnh tại"
+        },
+        {
+          "title": "4. Tilt-Shift Góc Nhìn Thượng Đế",
+          "action": "Góc cao cố định từ trên xuống, bokeh macro cực độ, cú lùi vô tận ra vũ trụ cuối phim",
+          "mood": "Hài đen phi lý giễu nhại sự nhỏ bé của nhân loại từ trên cao"
+        },
+        {
+          "title": "5. Hành Động Động Lực Mãn Nhãn",
+          "action": "Bám sát qua vai, góc thấp tôn tầm vóc khổng lồ, cắt va chạm biến tốc",
+          "mood": "Động năng va đập mạnh mẽ và áp lực kích cỡ quái vật"
+        }
       ],
       "cards": [
         {
@@ -284,44 +398,110 @@
       "h2Html": "Nhịp Dựng Phim &amp; 3 Kỹ Thuật Điện Ảnh Xóa Cảm Giác 'Trình Chiếu AI' <small>Dựng Phim &amp; Nhịp Điệu</small>",
       "dept": "POST-PRODUCTION · EDITING",
       "cards": [
-        { "title": "Cầu Nối Âm Thanh J-Cut / L-Cut", "descHtml": "Cho âm thanh môi trường, tiếng bước chân hoặc câu thoại cảnh sau đi trước hình <strong>8–24 khung hình</strong> (J-Cut), hoặc kéo đuôi lời thoại sang cảnh phản ứng của người nghe (L-Cut) — xóa ngay cảm giác ghép đoạn AI." },
-        { "title": "Cứu Mạch Bằng Cảnh Chèn 1 Giây", "descHtml": "Mỗi khi hai cú máy AI hơi lệch tư thế, chèn ngay một <strong>cảnh cận 1–1.5 giây</strong> (nắm tay siết chặt, đèn báo nhấp nháy, ánh mắt khẽ giật); não khán giả sẽ tự nối liền mạch động tác." },
-        { "title": "Sóng Nhịp Thở Biến Thiên Độ Dài", "descHtml": "Đừng bao giờ khóa mọi cú cắt ở 8s hay 12s! Xây dựng <strong>lớp thoại chính 2–5s</strong> (50–70% số cú máy), cắt nhanh 0.8–2s khi khủng hoảng và chừa chủ ý <strong>10–24 khung hình im lặng lạnh mặt</strong> ngay trước cú hài hoặc va chạm." }
+        {
+          "title": "Cầu Nối Âm Thanh J-Cut / L-Cut",
+          "descHtml": "Cho âm thanh môi trường, tiếng bước chân hoặc câu thoại cảnh sau đi trước hình <strong>8–24 khung hình</strong> (J-Cut), hoặc kéo đuôi lời thoại sang cảnh phản ứng của người nghe (L-Cut) — xóa ngay cảm giác ghép đoạn AI."
+        },
+        {
+          "title": "Cứu Mạch Bằng Cảnh Chèn 1 Giây",
+          "descHtml": "Mỗi khi hai cú máy AI hơi lệch tư thế, chèn ngay một <strong>cảnh cận 1–1.5 giây</strong> (nắm tay siết chặt, đèn báo nhấp nháy, ánh mắt khẽ giật); não khán giả sẽ tự nối liền mạch động tác."
+        },
+        {
+          "title": "Sóng Nhịp Thở Biến Thiên Độ Dài",
+          "descHtml": "Đừng bao giờ khóa mọi cú cắt ở 8s hay 12s! Xây dựng <strong>lớp thoại chính 2–5s</strong> (50–70% số cú máy), cắt nhanh 0.8–2s khi khủng hoảng và chừa chủ ý <strong>10–24 khung hình im lặng lạnh mặt</strong> ngay trước cú hài hoặc va chạm."
+        }
       ]
     },
     "s5": {
       "h2Html": "Thiết Kế Âm Thanh, Foley &amp; Nhạc Nền Tiết Chế (50% Điện Ảnh) <small>Hòa Âm Bốn Lớp</small>",
       "dept": "SOUND DESIGN · COMPOSER",
       "tracks": [
-        { "name": "Âm Nền Không Gian Liên Tục", "desc": "Tiếng mưa, gỗ thân tàu kẽo kẹt, tiếng điều hòa trầm, tiếng ầm sâu vũ trụ — định hình kích thước và không khí phòng.", "ruleHtml": "<strong>Thiết Luật:</strong> Phải chạy liền mạch qua các cú cắt; tuyệt đối không ngắt hay đặt lại ở ranh giới cảnh." },
-        { "name": "Foley Cận Cảnh Siêu Xúc Giác", "desc": "Vải sột soạt, kim loại cọ xát, bước chân trên sỏi, hơi thở, tiếng mô-tơ — trao trọng lượng vật lý cho từng điểm ảnh.", "ruleHtml": "<strong>Thiết Luật:</strong> Hình ảnh càng cách điệu, âm thanh foley càng phải chân thực và bám sát vật lý." },
-        { "name": "Âm Thanh Tâm Lý Chủ Quan", "desc": "Tiếng ù tai tần số cao, nhịp tim trầm dội, bộ lọc nghẹt dưới nước, <strong>ngắt câm toàn bộ kênh đột ngột</strong>.", "ruleHtml": "<strong>Vũ Khí Bí Mật:</strong> Âm thanh chủ quan kiểu Jibaro đánh trúng dây thần kinh bản năng nhanh hơn bất kỳ lời thoại nào." },
-        { "name": "Nhạc Tiết Chế + 30–45% Khoảng Lặng", "desc": "Các cửa sổ <code>no_score</code> tường minh giữ 30–45% thời lượng ở mức im lặng tuyệt đối 0-sample + nén STFT 1.8–4.5kHz làm rõ giọng nói.", "ruleHtml": "<strong>Thiết Luật:</strong> Cấm nhạc nền AI sinh sẵn trong clip video; luôn duyệt bản Hòa Âm Thô Không Nhạc trước." }
+        {
+          "name": "Âm Nền Không Gian Liên Tục",
+          "desc": "Tiếng mưa, gỗ thân tàu kẽo kẹt, tiếng điều hòa trầm, tiếng ầm sâu vũ trụ — định hình kích thước và không khí phòng.",
+          "ruleHtml": "<strong>Thiết Luật:</strong> Phải chạy liền mạch qua các cú cắt; tuyệt đối không ngắt hay đặt lại ở ranh giới cảnh."
+        },
+        {
+          "name": "Foley Cận Cảnh Siêu Xúc Giác",
+          "desc": "Vải sột soạt, kim loại cọ xát, bước chân trên sỏi, hơi thở, tiếng mô-tơ — trao trọng lượng vật lý cho từng điểm ảnh.",
+          "ruleHtml": "<strong>Thiết Luật:</strong> Hình ảnh càng cách điệu, âm thanh foley càng phải chân thực và bám sát vật lý."
+        },
+        {
+          "name": "Âm Thanh Tâm Lý Chủ Quan",
+          "desc": "Tiếng ù tai tần số cao, nhịp tim trầm dội, bộ lọc nghẹt dưới nước, <strong>ngắt câm toàn bộ kênh đột ngột</strong>.",
+          "ruleHtml": "<strong>Vũ Khí Bí Mật:</strong> Âm thanh chủ quan kiểu Jibaro đánh trúng dây thần kinh bản năng nhanh hơn bất kỳ lời thoại nào."
+        },
+        {
+          "name": "Nhạc Tiết Chế + 30–45% Khoảng Lặng",
+          "desc": "Các cửa sổ <code>no_score</code> tường minh giữ 30–45% thời lượng ở mức im lặng tuyệt đối 0-sample + nén STFT 1.8–4.5kHz làm rõ giọng nói.",
+          "ruleHtml": "<strong>Thiết Luật:</strong> Cấm nhạc nền AI sinh sẵn trong clip video; luôn duyệt bản Hòa Âm Thô Không Nhạc trước."
+        }
       ]
     },
     "s6": {
       "h2Html": "Chỉ Đạo Diễn Xuất &amp; Ngân Sách Hành Động Từng Cú Máy <small>Diễn Xuất &amp; Nhịp Độ</small>",
       "dept": "DIRECTING · ANIMATION",
       "cards": [
-        { "title": "Vi Biểu Cảm Thắng La Hét", "descHtml": "Ánh mắt lảng tránh, nhịp chớp mắt, hơi thở nuốt nghẹn, đôi vai cứng lại — diễn xuất vi mô tiết chế lên hình cực nét và giàu sức nặng điện ảnh, còn gương mặt gào thét rất dễ vỡ khối." },
-        { "title": "Điểm Dừng & Nhịp Nhảy Khung Cho Hài Kịch", "descHtml": "Dùng <strong>khoảng dừng lạnh mặt 0.5s (Comedic Beat)</strong> và tiết tấu nhảy khung (<code>12fps stepped</code> / <code>stop-motion</code>) để nhân đôi độ thấm của hài châm biếm." },
-        { "title": "1 Hành Động Chính + 1 Chuyển Biến Nhỏ", "descHtml": "Mỗi cú máy AI 5–10s chỉ giao tối đa <strong>1 hành động vật lý rõ ràng + 1 lần chuyển ánh mắt/biểu cảm</strong>. Đừng nhồi 3 hành động lớn vào một clip — giải quyết cảnh phức tạp bằng cắt dựng thông minh." }
+        {
+          "title": "Vi Biểu Cảm Thắng La Hét",
+          "descHtml": "Ánh mắt lảng tránh, nhịp chớp mắt, hơi thở nuốt nghẹn, đôi vai cứng lại — diễn xuất vi mô tiết chế lên hình cực nét và giàu sức nặng điện ảnh, còn gương mặt gào thét rất dễ vỡ khối."
+        },
+        {
+          "title": "Điểm Dừng & Nhịp Nhảy Khung Cho Hài Kịch",
+          "descHtml": "Dùng <strong>khoảng dừng lạnh mặt 0.5s (Comedic Beat)</strong> và tiết tấu nhảy khung (<code>12fps stepped</code> / <code>stop-motion</code>) để nhân đôi độ thấm của hài châm biếm."
+        },
+        {
+          "title": "1 Hành Động Chính + 1 Chuyển Biến Nhỏ",
+          "descHtml": "Mỗi cú máy AI 5–10s chỉ giao tối đa <strong>1 hành động vật lý rõ ràng + 1 lần chuyển ánh mắt/biểu cảm</strong>. Đừng nhồi 3 hành động lớn vào một clip — giải quyết cảnh phức tạp bằng cắt dựng thông minh."
+        }
       ]
     },
     "s7": {
       "h2Html": "Giám Đốc Sản Xuất: Định Tuyến Đa Mô Hình Top 6 S/A/B &amp; 4 Cổng Đèn Xanh <small>Pipeline v4.0</small>",
       "dept": "PRODUCING · PIPELINE ROUTING",
-      "th": ["Hạng Cú Máy", "Tỷ Trọng", "Loại Cú Máy", "Định Tuyến Động Cơ Video AI Top 6 Tối Ưu"],
+      "th": [
+        "Hạng Cú Máy",
+        "Tỷ Trọng",
+        "Loại Cú Máy",
+        "Định Tuyến Động Cơ Video AI Top 6 Tối Ưu"
+      ],
       "rows": [
-        { "tier": "Hạng S Chủ Lực", "share": "15–20%", "shots": "Cảnh mở đầu, cận cảnh chủ lực, thoại khớp môi, cao trào đa cắt 15–30s, vật lý phức tạp", "routeHtml": "Neo Khung Đầu + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>" },
-        { "tier": "Hạng A Tự Sự", "share": "50–55%", "shots": "Thoại nhân vật chính, trung cảnh hai người, nhịp đẩy mạch truyện", "routeHtml": "Neo Khung Đầu Storyboard 16:9 đã duyệt + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, tỷ lệ làm lại 5.56%–6.90%) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>" },
-        { "tier": "Hạng B Cảnh Chèn", "share": "25–30%", "shots": "Cảnh thiết lập bối cảnh, cận cảnh tay/đạo cụ, cầu nối không khí", "routeHtml": "<strong>Wan 3.0 / 2.7</strong> đám mây hoặc <strong>RTX 5080 ComfyUI cục bộ</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> với chi phí tín dụng biên bằng 0)" }
+        {
+          "tier": "Hạng S Chủ Lực",
+          "share": "15–20%",
+          "shots": "Cảnh mở đầu, cận cảnh chủ lực, thoại khớp môi, cao trào đa cắt 15–30s, vật lý phức tạp",
+          "routeHtml": "Neo Khung Đầu + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>"
+        },
+        {
+          "tier": "Hạng A Tự Sự",
+          "share": "50–55%",
+          "shots": "Thoại nhân vật chính, trung cảnh hai người, nhịp đẩy mạch truyện",
+          "routeHtml": "Neo Khung Đầu Storyboard 16:9 đã duyệt + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, tỷ lệ làm lại 5.56%–6.90%) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>"
+        },
+        {
+          "tier": "Hạng B Cảnh Chèn",
+          "share": "25–30%",
+          "shots": "Cảnh thiết lập bối cảnh, cận cảnh tay/đạo cụ, cầu nối không khí",
+          "routeHtml": "<strong>Wan 3.0 / 2.7</strong> đám mây hoặc <strong>RTX 5080 ComfyUI cục bộ</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> với chi phí tín dụng biên bằng 0)"
+        }
       ],
       "gates": [
-        { "title": "Animatic Lồng Tiếng 0 Tín Dụng", "descHtml": "Tạo 16–20 storyboard 4K + đủ giọng Anh VoxCPM2 + phụ đề song ngữ sạch với <strong>0 tín dụng video</strong>. Chứng minh hiểu 100% cốt truyện trước khi chi một đồng video nào!" },
-        { "title": "Thử Nghiệm Look-Dev 3 Cú Máy Neo Đầu", "descHtml": "Neo 3 storyboard liên tiếp (gồm một cú đổi sáng) trên động cơ video đã chọn để xác minh không trôi 3D, foley sạch và tỷ lệ làm lại thấp." },
-        { "title": "Kiểm Định SHA-256 & Hình/Tiếng", "descHtml": "Áp dụng chống trùng SHA-256 xuyên cú máy, đếm khung chính xác, soi bảng in thử 40 cảnh và kiểm tra âm thanh foley thuần." },
-        { "title": "Mix Không Nhạc → Master 4 Trạng Thái", "descHtml": "Duyệt bản Mix Thô Không Nhạc trước, sau đó mã hóa một lần 24fps/48kHz PCM thành bản Sạch, Song Ngữ, Không Nhạc và Preview <code>&lt;50MB</code> + SRT + Stems." }
+        {
+          "title": "Animatic Lồng Tiếng 0 Tín Dụng",
+          "descHtml": "Tạo 16–20 storyboard 4K + đủ giọng Anh VoxCPM2 + phụ đề song ngữ sạch với <strong>0 tín dụng video</strong>. Chứng minh hiểu 100% cốt truyện trước khi chi một đồng video nào!"
+        },
+        {
+          "title": "Thử Nghiệm Look-Dev 3 Cú Máy Neo Đầu",
+          "descHtml": "Neo 3 storyboard liên tiếp (gồm một cú đổi sáng) trên động cơ video đã chọn để xác minh không trôi 3D, foley sạch và tỷ lệ làm lại thấp."
+        },
+        {
+          "title": "Kiểm Định SHA-256 & Hình/Tiếng",
+          "descHtml": "Áp dụng chống trùng SHA-256 xuyên cú máy, đếm khung chính xác, soi bảng in thử 40 cảnh và kiểm tra âm thanh foley thuần."
+        },
+        {
+          "title": "Mix Không Nhạc → Master 4 Trạng Thái",
+          "descHtml": "Duyệt bản Mix Thô Không Nhạc trước, sau đó mã hóa một lần 24fps/48kHz PCM thành bản Sạch, Song Ngữ, Không Nhạc và Preview <code>&lt;50MB</code> + SRT + Stems."
+        }
       ]
     },
     "s8": {
@@ -345,53 +525,141 @@
   "pipeline": {
     "eyebrow": "XƯỞNG PHIM NGẮN AI TRỌN GÓI · PIPELINE V4.0 · TOP 6 MÔ HÌNH VIDEO · CỔNG ANIMATIC LỒNG TIẾNG",
     "h1Html": "Từ Kịch Bản Đến <em>Bản Master 1080p</em>.",
-    "subtitleHtml": "<code>google-flow-cinema-pipeline v4.0</code> Phiên Bản Neo Khung Đầu Đa Mô Hình — xây dựng từ hiệu chuẩn chi tiết 6 tập 1080p gốc (mastering mã hóa đơn 24fps/48kHz PCM, nén rõ giọng STFT, 30–45% im lặng <code>no_score</code> 0-sample) cùng đột phá từ tác phẩm 8 phút <em>The Quiet Handshake</em> v5.0: <strong>Cổng Animatic Lồng Tiếng 0 Tín Dụng</strong>, <strong>Neo Khung Đầu Storyboard (tỷ lệ làm lại 5.56%–6.90%)</strong>, <strong>Bộ Chuyển Đổi Top 6 Mô Hình Video Đầu Bảng</strong> (Veo/Flow · Seedance 2.6 · MiniMax H3 · MAGI-2 · Kling 4.5 · Wan 3.0), nâng phân giải tự dự phòng không rớt khung và 12/12 bài kiểm hồi quy tự động.",
+    "subtitleHtml": "Theo Năm Sao từ phân cảnh đến màn ảnh. Xem các điểm cắt, nghe nhạc năm hồi và kiểm tra nhân vật cùng bối cảnh.",
     "openSkillBtn": "Đọc Pipeline v4.0 SKILL.md",
-    "inspectStyle06Btn": "Soi Cuộn Phong Cách 06 →",
+    "inspectStyle06Btn": "Soi Cuộn Phong Cách 06",
     "videoBarLeft": "TRAILER ĐIỂM NHẤN PHIM NGẮN · 73s · 720P FASTSTART",
     "videoBarRight": "LỒNG TIẾNG ANH VOXCPM2 + PHỤ ĐỀ SONG NGỮ + NHẠC 5 HỒI",
     "caseEyebrow": "NGHIÊN CỨU TÌNH HUỐNG PHIM NGẮN · PHONG CÁCH 06 PBR 3D",
     "caseSubTitle": "Năm Sao",
     "caseSynopsis": "300 năm sau ngày nhân loại tuyệt chủng, hai robot khảo cổ hoài cổ quét một ly trà sữa trân châu hóa thạch được đặt 17 giây trước tận thế — kích hoạt hệ thống khóa cửa hàng chạy năng lượng mặt trời chỉ mở khi nhận đánh giá năm sao, triệu hồi chàng shipper một chân và hé lộ sự thật cuối cùng dịu dàng mà phi lý nhất của loài người.",
     "specs": [
-      { "k": "Bản Master Đầy Đủ", "v": "5p 41s (Bản Dựng v3) · 1080p24" },
-      { "k": "Động Cơ Giọng Nói", "v": "VoxCPM2-4bit MLX (6 Diễn Viên)" },
-      { "k": "Động Cơ Video", "v": "Flow Omni + Top 6 Bộ Chuyển Đổi" },
-      { "k": "Nhạc & Hòa Âm", "v": "Flow Music 5 Hồi · -16 LUFS" }
+      {
+        "k": "Bản Master Đầy Đủ",
+        "v": "5p 41s (Bản Dựng v3) · 1080p24"
+      },
+      {
+        "k": "Động Cơ Giọng Nói",
+        "v": "VoxCPM2-4bit MLX (6 Diễn Viên)"
+      },
+      {
+        "k": "Động Cơ Video",
+        "v": "Flow Omni + Top 6 Bộ Chuyển Đổi"
+      },
+      {
+        "k": "Nhạc & Hòa Âm",
+        "v": "Flow Music 5 Hồi · -16 LUFS"
+      }
     ],
-    "whyZeroDriftHtml": "<strong style=\"color:var(--parchment)\">Vì Sao Không Lệch Mạch:</strong> Khâu tạo video bị khóa hoàn toàn ở foley nội cảnh thuần (Không Thoại / Không BGM), toàn bộ thoại tiếng Anh chạy qua VoxCPM2 MLX cục bộ định địa chỉ nội dung kèm EQ từng nhân vật, hòa âm trên 48kHz PCM với nén rõ giọng STFT, 36% khoảng lặng nhạc 0-sample tường minh và phụ đề Swift viền mảnh.",
+    "whyZeroDriftHtml": "<strong>Vì Sao Không Lệch Mạch:</strong> Khâu tạo video bị khóa hoàn toàn ở foley nội cảnh thuần (Không Thoại / Không BGM), toàn bộ thoại tiếng Anh chạy qua VoxCPM2 MLX cục bộ định địa chỉ nội dung kèm EQ từng nhân vật, hòa âm trên 48kHz PCM với nén rõ giọng STFT, 36% khoảng lặng nhạc 0-sample tường minh và phụ đề Swift viền mảnh.",
     "phasesH2Html": "Quy Trình Sản Xuất Đa Mô Hình <em>v4.0</em>",
     "phasesSpan": "ANIMATIC LỒNG TIẾNG 0 TÍN DỤNG · TOP 6 MÔ HÌNH VIDEO ĐẦU BẢNG · 12/12 KIỂM HỒI QUY ĐẠT",
     "phases": [
-      { "num": "PHASE 01 · SPINE & ANIMATIC", "title": "Trục Động Cơ + Cổng Animatic Lồng Tiếng 0 Tín Dụng", "descHtml": "Khóa trục động cơ phản diện và mật độ thoại sáng rõ (55–80 từ/phút), rồi kết xuất 16–20 storyboard 4K + đủ giọng VoxCPM2 + phụ đề song ngữ ở mức 0 tín dụng video để câu chuyện rõ 100% trước khi quay." },
-      { "num": "PHASE 02 · FIRST-FRAME ANCHOR", "title": "Khóa Bảng Màu Thương Hiệu & Thử Look-Dev 3 Cú Máy", "descHtml": "Đưa trực tiếp storyboard 16:9 đã duyệt làm khung neo đầu cho video, cắt giảm tỷ lệ làm lại từ 11.1% xuống <code>5.56%–6.90%</code>; khóa bảng màu hex và vượt bài kiểm áp lực đổi sáng 3 cú máy." },
-      { "num": "PHASE 03 · VOXCPM2 MLX", "title": "Lồng Tiếng Đa Nhân Vật Định Địa Chỉ Nội Dung", "descHtml": "<code>VoxCPM2-4bit</code> MLX tách khô/ướt giữ nguyên dải động tự nhiên từ thì thầm đến gào thét ở tốc độ chuẩn <code>1.0000×</code>, với khóa đệm SHA-256 tự động hủy khi chỉnh chữ hoặc EQ." },
-      { "num": "PHASE 04 · TOP 6 VIDEO ENGINES", "title": "Bộ Chuyển Đổi Top 6 Đầu Bảng + Chạy Lô Chống Trùng", "descHtml": "Hỗ trợ gốc cho Veo/Flow (<code>/video</code> + lọc lưới chính), Seedance 2.6 (<code>@Image1</code> nhịp định thời), MiniMax H3/H3 Max (2K 12 ảnh mẫu), MAGI-2 (480B · 4–30s 20 ảnh mẫu + chuyển 25→24fps), Kling 4.5/O3 và Wan 3.0 (kèm RTX 5080 cục bộ) cùng khử trùng SHA-256 xuyên cú máy." },
-      { "num": "PHASE 05 · 5-ACT SCORE", "title": "Bắt Sự Kiện Tải Nghiêm Ngặt Flow Music", "descHtml": "TaskSpace cô lập, xác minh công tắc <code>Instrumental</code>, lưu thuần theo sự kiện tải của trình duyệt (không đoán thư mục Downloads), khóa tiền xử lý stereo chuẩn 48kHz." },
-      { "num": "PHASE 06 · ZERO-DROP UPSCALE", "title": "Nâng 1080p Đa Hồ Sơ + Tự Động Dự Phòng", "descHtml": "Hỗ trợ <code>lanczos</code>, <code>anime4k_light</code> và <code>anime4k_full</code>; nếu <code>mpv</code> rớt dù chỉ 1 khung (vd 264→263), lập tức tự lùi về <code>lanczos</code> bảo toàn khung tuyệt đối kèm thẻ BT.709." },
-      { "num": "PHASE 07 · 4-STATE DELIVERY", "title": "Phụ Đề Song Ngữ Viền Mảnh & Bàn Giao 4 Trạng Thái", "descHtml": "Gói chuẩn 4 trạng thái: Master 1080p Sạch + Master Ghi Cứng Viền Mảnh (<code>min_gap ≥ 2f</code>) + Mix Thô Không Nhạc + bản xem trước 720p SSIM cao <code>&lt;50MB</code>, kèm 3 tệp SRT rời." },
-      { "num": "PHASE 08 · PCM MASTER", "title": "Master Mã Hóa Đơn & Nén Rõ Giọng STFT", "descHtml": "PCM 48kHz xuất 6 stem, nén rõ giọng STFT 1.8–4.5kHz, 30–45% im lặng <code>no_score</code> 0-sample, <code>loudnorm</code> hai lượt mã hóa AAC một lần, bảo chứng bởi 12/12 bài kiểm tự động." }
+      {
+        "num": "PHASE 01 · SPINE & ANIMATIC",
+        "title": "Trục Động Cơ + Cổng Animatic Lồng Tiếng 0 Tín Dụng",
+        "descHtml": "Khóa trục động cơ phản diện và mật độ thoại sáng rõ (55–80 từ/phút), rồi kết xuất 16–20 storyboard 4K + đủ giọng VoxCPM2 + phụ đề song ngữ ở mức 0 tín dụng video để câu chuyện rõ 100% trước khi quay."
+      },
+      {
+        "num": "PHASE 02 · FIRST-FRAME ANCHOR",
+        "title": "Khóa Bảng Màu Thương Hiệu & Thử Look-Dev 3 Cú Máy",
+        "descHtml": "Đưa trực tiếp storyboard 16:9 đã duyệt làm khung neo đầu cho video, cắt giảm tỷ lệ làm lại từ 11.1% xuống <code>5.56%–6.90%</code>; khóa bảng màu hex và vượt bài kiểm áp lực đổi sáng 3 cú máy."
+      },
+      {
+        "num": "PHASE 03 · VOXCPM2 MLX",
+        "title": "Lồng Tiếng Đa Nhân Vật Định Địa Chỉ Nội Dung",
+        "descHtml": "<code>VoxCPM2-4bit</code> MLX tách khô/ướt giữ nguyên dải động tự nhiên từ thì thầm đến gào thét ở tốc độ chuẩn <code>1.0000×</code>, với khóa đệm SHA-256 tự động hủy khi chỉnh chữ hoặc EQ."
+      },
+      {
+        "num": "PHASE 04 · TOP 6 VIDEO ENGINES",
+        "title": "Bộ Chuyển Đổi Top 6 Đầu Bảng + Chạy Lô Chống Trùng",
+        "descHtml": "Hỗ trợ gốc cho Veo/Flow (<code>/video</code> + lọc lưới chính), Seedance 2.6 (<code>@Image1</code> nhịp định thời), MiniMax H3/H3 Max (2K 12 ảnh mẫu), MAGI-2 (480B · 4–30s 20 ảnh mẫu + chuyển 25→24fps), Kling 4.5/O3 và Wan 3.0 (kèm RTX 5080 cục bộ) cùng khử trùng SHA-256 xuyên cú máy."
+      },
+      {
+        "num": "PHASE 05 · 5-ACT SCORE",
+        "title": "Bắt Sự Kiện Tải Nghiêm Ngặt Flow Music",
+        "descHtml": "TaskSpace cô lập, xác minh công tắc <code>Instrumental</code>, lưu thuần theo sự kiện tải của trình duyệt (không đoán thư mục Downloads), khóa tiền xử lý stereo chuẩn 48kHz."
+      },
+      {
+        "num": "PHASE 06 · ZERO-DROP UPSCALE",
+        "title": "Nâng 1080p Đa Hồ Sơ + Tự Động Dự Phòng",
+        "descHtml": "Hỗ trợ <code>lanczos</code>, <code>anime4k_light</code> và <code>anime4k_full</code>; nếu <code>mpv</code> rớt dù chỉ 1 khung (vd 264→263), lập tức tự lùi về <code>lanczos</code> bảo toàn khung tuyệt đối kèm thẻ BT.709."
+      },
+      {
+        "num": "PHASE 07 · 4-STATE DELIVERY",
+        "title": "Phụ Đề Song Ngữ Viền Mảnh & Bàn Giao 4 Trạng Thái",
+        "descHtml": "Gói chuẩn 4 trạng thái: Master 1080p Sạch + Master Ghi Cứng Viền Mảnh (<code>min_gap ≥ 2f</code>) + Mix Thô Không Nhạc + bản xem trước 720p SSIM cao <code>&lt;50MB</code>, kèm 3 tệp SRT rời."
+      },
+      {
+        "num": "PHASE 08 · PCM MASTER",
+        "title": "Master Mã Hóa Đơn & Nén Rõ Giọng STFT",
+        "descHtml": "PCM 48kHz xuất 6 stem, nén rõ giọng STFT 1.8–4.5kHz, 30–45% im lặng <code>no_score</code> 0-sample, <code>loudnorm</code> hai lượt mã hóa AAC một lần, bảo chứng bởi 12/12 bài kiểm tự động."
+      }
     ],
-    "scoresH2": "Nghe Thử Nhạc Nền Riêng 5 Hồi",
+    "scoresH2": "Nhạc phim năm hồi",
     "scoresSpan": "GOOGLE FLOW MUSIC · THUẦN KHÍ NHẠC",
     "scores": [
-      { "num": "ACT I · ORDER #0404", "title": "Jazz Búng Dây Hồi Hộp", "desc": "Đô Trưởng · 104 BPM · Đàn dây pizzicato, mộc cầm, kèn clarinet" },
-      { "num": "ACT II · SATISFACTION", "title": "Bossa Nova Châm Biếm", "desc": "Fa Trưởng · 118 BPM · Jazz thang máy × kèn trumpet giảm âm" },
-      { "num": "ACT III · FOUR STARS", "title": "Big-Band Rượt Đuổi Cuồng Nhiệt", "desc": "Rê Thứ · 146 BPM · Mộc cầm dồn dập × bộ đồng đảo phách" },
-      { "num": "ACT IV · LAST 17s", "title": "Độc Tấu Piano Nỉ & Cello", "desc": "La Thứ · 68 BPM · Piano nỉ trầm ấm × cello trữ tình" },
-      { "num": "ACT V · FIVE STARS", "title": "Dây Ấm Áp Sang Kết Hóm Hỉnh", "desc": "Son Trưởng · 92 BPM · Guitar mộc & dàn dây × bộ đồng tinh nghịch" }
+      {
+        "num": "ACT I · ORDER #0404",
+        "title": "Jazz Búng Dây Hồi Hộp",
+        "desc": "Đô Trưởng · 104 BPM · Đàn dây pizzicato, mộc cầm, kèn clarinet"
+      },
+      {
+        "num": "ACT II · SATISFACTION",
+        "title": "Bossa Nova Châm Biếm",
+        "desc": "Fa Trưởng · 118 BPM · Jazz thang máy × kèn trumpet giảm âm"
+      },
+      {
+        "num": "ACT III · FOUR STARS",
+        "title": "Big-Band Rượt Đuổi Cuồng Nhiệt",
+        "desc": "Rê Thứ · 146 BPM · Mộc cầm dồn dập × bộ đồng đảo phách"
+      },
+      {
+        "num": "ACT IV · LAST 17s",
+        "title": "Độc Tấu Piano Nỉ & Cello",
+        "desc": "La Thứ · 68 BPM · Piano nỉ trầm ấm × cello trữ tình"
+      },
+      {
+        "num": "ACT V · FIVE STARS",
+        "title": "Dây Ấm Áp Sang Kết Hóm Hỉnh",
+        "desc": "Son Trưởng · 92 BPM · Guitar mộc & dàn dây × bộ đồng tinh nghịch"
+      }
     ],
-    "platesH2": "Bảng Khóa Nhân Vật, Ảnh Tĩnh 1080p & Lưới Kiểm Định 40 Cảnh",
+    "platesH2": "Nhân vật và bối cảnh",
     "platesSpan": "NHẤP VÀO BẤT KỲ TẤM NÀO ĐỂ SOI TRONG PHÒNG TỐI",
     "thumbs": [
-      { "cap": "CHAR · K-04 Quản Thủ", "modalCap": "KHÓA NHÂN VẬT · K-04 (Quản Thủ Khảo Cổ Kiểu Anh Xanh Bạc Hà)" },
-      { "cap": "CHAR · B-99 Cộc Cằn", "modalCap": "KHÓA NHÂN VẬT · B-99 (Bạn Đồng Hành Lò Vi Sóng Cam Kem)" },
-      { "cap": "CHAR · R-07 Shipper", "modalCap": "KHÓA NHÂN VẬT · R-07 (Shipper Một Chân Áo Vàng Rực)" },
-      { "cap": "SET · Quán Trà Sữa Hoang", "modalCap": "KHÓA BỐI CẢNH · Quán Trà Sữa Hậu Tận Thế Phủ Dây Leo (Bối Cảnh Chính)" },
-      { "cap": "SET · Phố Hoang Pastel", "modalCap": "KHÓA BỐI CẢNH · Phố Thương Mại Pastel Hậu Tận Thế (Màn Tiết Lộ Cuối)" },
-      { "cap": "ẢNH 1080P · HỒI I Quét", "modalCap": "MASTER 1080P · HỒI I S02 (Quét Laser Trà Sữa Hóa Thạch + Phụ Đề Song Ngữ)" },
-      { "cap": "ẢNH 1080P · HỒI IV 17s", "modalCap": "MASTER 1080P · HỒI IV S29 (Hologram Ghi Chú Đơn Hàng 17 Giây Cuối)" },
-      { "cap": "ẢNH 1080P · HỒI V Cú Ngoặt", "modalCap": "MASTER 1080P · HỒI V S39 (Cú Ngoặt Tự Động Gia Hạn 47 Cửa Hàng Đối Tác)" }
+      {
+        "cap": "CHAR · K-04 Quản Thủ",
+        "modalCap": "KHÓA NHÂN VẬT · K-04 (Quản Thủ Khảo Cổ Kiểu Anh Xanh Bạc Hà)"
+      },
+      {
+        "cap": "CHAR · B-99 Cộc Cằn",
+        "modalCap": "KHÓA NHÂN VẬT · B-99 (Bạn Đồng Hành Lò Vi Sóng Cam Kem)"
+      },
+      {
+        "cap": "CHAR · R-07 Shipper",
+        "modalCap": "KHÓA NHÂN VẬT · R-07 (Shipper Một Chân Áo Vàng Rực)"
+      },
+      {
+        "cap": "SET · Quán Trà Sữa Hoang",
+        "modalCap": "KHÓA BỐI CẢNH · Quán Trà Sữa Hậu Tận Thế Phủ Dây Leo (Bối Cảnh Chính)"
+      },
+      {
+        "cap": "SET · Phố Hoang Pastel",
+        "modalCap": "KHÓA BỐI CẢNH · Phố Thương Mại Pastel Hậu Tận Thế (Màn Tiết Lộ Cuối)"
+      },
+      {
+        "cap": "HỒI I Quét",
+        "modalCap": "HỒI I S02 (Quét Laser Trà Sữa Hóa Thạch + Phụ Đề Song Ngữ)"
+      },
+      {
+        "cap": "HỒI IV 17s",
+        "modalCap": "HỒI IV S29 (Hologram Ghi Chú Đơn Hàng 17 Giây Cuối)"
+      },
+      {
+        "cap": "HỒI V Cú Ngoặt",
+        "modalCap": "HỒI V S39 (Cú Ngoặt Tự Động Gia Hạn 47 Cửa Hàng Đối Tác)"
+      }
     ],
     "qcCaption": "BẢNG IN THỬ KIỂM ĐỊNH THỊ GIÁC 40 CẢNH (KIỂM TOÀN KHUNG S01–S40 · KHÔNG TRÔI NHÂN VẬT)",
     "qcModalCap": "BẢNG IN THỬ KIỂM ĐỊNH THỊ GIÁC ĐẦY ĐỦ 40 CẢNH · S01—S40 KHÔNG TRÔI NHÂN VẬT/PHONG CÁCH",
@@ -400,7 +668,7 @@
   "modals": {
     "prev": "← TRƯỚC",
     "next": "TIẾP →",
-    "close": "ESC · ĐÓNG",
+    "close": "ĐÓNG",
     "darkroomTitleTpl": "TRÌNH SOI PHÒNG TỐI · REEL {id} / 14 · {title}",
     "label8sStory": "Truyện 8s",
     "labelVisualDna": "DNA Thị Giác",
@@ -409,7 +677,7 @@
     "copyEnBtn": "Chép Prompt Tiếng Anh",
     "showreelTitle": "RẠP TUYỂN TẬP · SHOWREEL TRỌN BỘ 14 PHONG CÁCH (113 GIÂY · 48KHZ STEREO)",
     "showreelDesc": "Toàn bộ 14 phong cách thị giác thuần × cuộn minh họa khóa kép 8 giây ghép tuần tự (01 → 14), cân bằng độ lớn về -16 LUFS.",
-    "skillTitle": "KHO KỸ NĂNG AGENT · BỘ ĐA MÔ HÌNH V4.0",
+    "skillTitle": "Thư viện kỹ năng",
     "skillTabs": {
       "styles": "01 · Phong Cách Hình Ảnh v4.0",
       "playbook": "02 · Cẩm Nang Đạo Diễn v4.0",
@@ -451,5 +719,401 @@
     "loadedReelTpl": "ĐÃ TẢI REEL {id} · {title}",
     "checklistReset": "ĐÃ ĐẶT LẠI DANH SÁCH ĐÈN XANH",
     "langSwitchedTpl": "NGÔN NGỮ · {name}"
+  },
+  "theatre": {
+    "screening": "Phòng chiếu",
+    "studio": "Xưởng phim 3D",
+    "title": "Khi màn ảnh sáng lên",
+    "subtitle": "Xem phim và sao chép câu lệnh tiếng Anh của từng cảnh quay.",
+    "showreel": "Tuyển tập 14 phong cách",
+    "browse": "Xem các phim",
+    "copy": "Chép câu lệnh",
+    "copied": "Đã chép câu lệnh tiếng Anh",
+    "viewPrompt": "Xem câu lệnh",
+    "menu": "Trình đơn",
+    "language": "Ngôn ngữ",
+    "skip": "Đến nội dung",
+    "categories": [
+      "Tất cả",
+      "Phong cách hình ảnh",
+      "Máy quay và ánh sáng",
+      "Dựng và chuyển cảnh",
+      "Quá trình vẽ",
+      "Phân tích phim"
+    ],
+    "genres": [
+      "Mọi phong cách",
+      "Tả thực",
+      "Minh họa",
+      "Mô hình và hoạt hình tĩnh vật",
+      "Hoạt hình cách điệu"
+    ],
+    "filters": "Lọc",
+    "search": "Tìm kiếm",
+    "empty": "Không tìm thấy phim phù hợp",
+    "clear": "Xóa bộ lọc",
+    "manual": "Không thể tự động sao chép. Hãy chép phần chữ đã chọn bên dưới.",
+    "problem": "Không tải được. Hãy thử lại.",
+    "seek": "Vị trí phát",
+    "ratio": "Tỉ lệ khung hình",
+    "fullscreen": "Toàn màn hình",
+    "exitFullscreen": "Thoát toàn màn hình",
+    "tray": "Xem phim giới thiệu",
+    "caseTitle": "Năm Sao",
+    "excerpt": "Trích đoạn",
+    "lesson": "Câu lệnh học tập viết dựa trên cảnh quay hoàn chỉnh",
+    "original": "Lệnh phong cách",
+    "template": "Mẫu hai ô",
+    "style": "Phong cách hình ảnh",
+    "details": "Chi tiết phim",
+    "toc": "Mục lục",
+    "reference": "Tham khảo",
+    "related": "Phim liên quan",
+    "example": "Cảnh mẫu",
+    "retry": "Thử lại",
+    "top": "Về đầu trang",
+    "noMatches": "Không tìm thấy ngôn ngữ",
+    "selection": "Chọn nhóm",
+    "about": "Về phòng chiếu",
+    "download": "Tải xuống",
+    "zoom": "Phóng to",
+    "back": "Quay lại",
+    "shots": [
+      "Quét chiếc cốc",
+      "Ảnh nổi trên quầy",
+      "Xuyên tường",
+      "Đơn hàng cuối",
+      "Con phố thức giấc",
+      "Phản ứng của rô-bốt"
+    ],
+    "lessons": [
+      "Trong cảnh hai nhân vật, dùng tia quét dẫn mắt từ cốc lên gương mặt.",
+      "Chừa khoảng giữa hai rô-bốt để ảnh chiếu màu hồng hiện lên từ quầy.",
+      "Cú va đập mở lối cho người giao hàng qua bụi. Khung cửa ôm lấy màn xuất hiện.",
+      "Giữ ba nhân vật tại chỗ khi ánh vàng chiếu lên mặt. Khán giả đọc cùng họ.",
+      "Lùi máy khi các biển hiệu sáng lên. Một lỗi nhỏ thành trò đùa rộng cả con phố.",
+      "Cắt từ phố sang cận cảnh phản ứng. Cho ánh mắt một nhịp trước lời thoại."
+    ],
+    "wings": [
+      "Tiền kỳ",
+      "Trường quay",
+      "Âm thanh",
+      "Hậu kỳ"
+    ],
+    "rooms": [
+      "Phòng biên kịch",
+      "Xưởng mỹ thuật",
+      "Nhân vật và bối cảnh",
+      "Phân cảnh",
+      "Trường quay camera",
+      "Ánh sáng",
+      "Phòng tập",
+      "Sản xuất ảo",
+      "Phòng lồng tiếng",
+      "Tiếng động và hiệu ứng",
+      "Phòng nhạc",
+      "Phòng hòa âm",
+      "Phòng dựng",
+      "Chuyển cảnh",
+      "Ghép hình và chỉnh màu",
+      "Phòng duyệt phim"
+    ],
+    "devices": [
+      "Máy đánh chữ",
+      "Giá vẽ",
+      "Bàn xoay",
+      "Bàn sáng",
+      "Xe trượt máy quay",
+      "Đèn rọi",
+      "Sân khấu",
+      "Dàn màn hình",
+      "Micrô",
+      "Bàn tạo tiếng động",
+      "Đàn piano",
+      "Bàn trộn âm",
+      "Máy dựng",
+      "Máy nối phim",
+      "Bàn chỉnh màu",
+      "Máy chiếu"
+    ],
+    "overview": "Toàn cảnh",
+    "rotate": "Kéo để xoay",
+    "roomGuide": "Chọn thiết bị để thử.",
+    "pan": "Xoay góc nhìn",
+    "directory": "Danh sách phòng",
+    "method": "Phương pháp",
+    "result": "Thành phẩm",
+    "check": "Kiểm tra",
+    "source": "Đọc tài liệu kỹ năng",
+    "stepBack": "Phòng trước",
+    "stepNext": "Phòng sau",
+    "resetView": "Đặt lại góc nhìn",
+    "no3d": "Thiết bị này dùng ảnh tĩnh. Bạn vẫn có thể thử mọi phần minh họa bên dưới.",
+    "scene": "Xưởng phim ven biển",
+    "tour": "Chọn phòng",
+    "closeup": "Vào phòng",
+    "beats": [
+      "Quy tắc",
+      "Động cơ",
+      "Bước ngoặt"
+    ],
+    "beatNotes": [
+      "Cửa cuốn chỉ mở khi cửa hàng nhận năm sao.",
+      "Cửa hàng muốn giữ điểm. Người giao hàng cần hoàn tất đơn sau ba thế kỷ.",
+      "Đánh giá thắp sáng cả phố. Vẫn còn 47 cửa hàng nữa."
+    ],
+    "turn": "Xoay nhân vật",
+    "frames": "khung hình",
+    "boards": [
+      "Quét",
+      "Tin nhắn",
+      "Bước ngoặt"
+    ],
+    "shotsCamera": [
+      "Toàn cảnh mở đầu",
+      "Cận cảnh đảo góc",
+      "Trở lại hành động"
+    ],
+    "lighting": [
+      "Ban ngày",
+      "Cửa đóng",
+      "Báo động",
+      "Ký ức"
+    ],
+    "performance": "Dừng",
+    "layers": [
+      "Môi trường",
+      "Bước chân",
+      "Giọng nói",
+      "Máy chiếu"
+    ],
+    "tracks": [
+      "Biển",
+      "Tiếng động",
+      "Hội thoại",
+      "Cơ cấu máy"
+    ],
+    "listen": "Nghe",
+    "solo": "Nghe riêng",
+    "stop": "Dừng",
+    "volume": "Mức âm",
+    "cast": [
+      "Người chiếu phim A",
+      "Người chiếu phim B"
+    ],
+    "take": [
+      "Ngoài kia chỉ có một người thôi.",
+      "Vậy là ta có khán giả rồi."
+    ],
+    "drama": [
+      "Hội thoại",
+      "Khủng hoảng",
+      "Quyết định"
+    ],
+    "edits": [
+      "Vào sớm",
+      "Kéo đuôi",
+      "Khoảng lặng"
+    ],
+    "deliveries": [
+      "Bản sạch",
+      "Song ngữ",
+      "Không nhạc",
+      "Xem thử"
+    ],
+    "method0": [
+      "Đặt một quy tắc cho thế giới, một lợi ích cụ thể cho đối thủ và một cú đảo chiều. Mỗi nhịp ghi hình, tiếng, ai biết gì, quyết định và vai trò câu thoại.",
+      "Bảng nhịp truyện",
+      "Người xem lần đầu có hiểu động cơ không?"
+    ],
+    "method1": [
+      "Giữ nguyên hình khối, chất liệu và nét cọ. Điền chủ thể vào {SUBJECT}, ánh sáng và ống kính vào {LIGHTING_AND_CAMERA}.",
+      "Mẫu phong cách dùng lại được",
+      "Đổi bối cảnh có giữ được nhân vật và chất liệu không?"
+    ],
+    "method2": [
+      "Vẽ mặt trước, bên và sau với màu, dáng và cử động đặc trưng. Ghi riêng trục, người, đạo cụ và màn hình trong truyện.",
+      "Bảng mẫu và bốn bảng liên tục",
+      "Có nhận ra dáng trong ba giây không?"
+    ],
+    "method3": [
+      "Bắt đầu với 16–20 bảng hình tỉ lệ 16:9. Thu thoại sớm ở tốc độ tự nhiên. Dựng cùng phụ đề song ngữ và duyệt truyện trước khi tạo video.",
+      "Phân cảnh động có thoại",
+      "Có theo dõi được mà không cần đọc kịch bản không?"
+    ],
+    "method4": [
+      "Dùng toàn cảnh để lập khoảng cách. Đảo góc cận nhưng giữ cùng phía trục 180°, rồi trở lại hành động. Mỗi cảnh có một chuyển động chính.",
+      "Dấu xe trượt và kế hoạch ba cảnh",
+      "Qua tiền cảnh rồi có còn rõ trái phải không?"
+    ],
+    "method5": [
+      "Xác định nguồn cho mỗi ánh sáng. Ở phong cách 06, màn hình thay ánh ngày khi cửa đóng. Đèn báo nhuộm đỏ tường. Ký ức chỉ cần một máy chiếu.",
+      "Bốn trạng thái ánh sáng",
+      "Bóng và phản chiếu có theo nguồn sáng không?"
+    ],
+    "method6": [
+      "Bước tới dấu, đợi một nhịp rồi để bạn diễn nghiêng đầu. Mỗi động tác chỉ có một chuyển biến cảm xúc. Đọc động tác trước phản ứng nhỏ.",
+      "Vị trí và nhịp diễn",
+      "Tắt tiếng có biết ai quyết định trước không?"
+    ],
+    "method7": [
+      "Khóa một bảng làm khung đầu. Thử ba cảnh và một lần đổi sáng trên cùng bối cảnh. Chia cảnh S, A, B theo sức nặng kịch tính cho sáu công cụ. Giải mã toàn bộ, bỏ trùng và kiểm tra tạp âm.",
+      "Khung đầu đã duyệt và thứ tự ưu tiên",
+      "Đổi sáng có giữ đúng hướng, bề mặt và góc màn hình không?"
+    ],
+    "pair": [
+      "Tiến máy",
+      "Zoom tại chỗ"
+    ],
+    "parallax": "Dừng tại 2,4 giây và nhìn đèn bên phải. Xe đã qua cầu tàu. Zoom chỉ phóng lớn hình ảnh. Cả hai đoạn đều không tiếng.",
+    "acts": [
+      "Bước",
+      "Dừng",
+      "Phản ứng"
+    ],
+    "priority": [
+      "Diễn xuất chính",
+      "Nối hành động",
+      "Cảnh chèn"
+    ],
+    "method8": [
+      "Nghe hai giọng mộc VoxCPM2 ở tốc độ tự nhiên trước khi định thời hình. Thay lời thì tạo lại câu. Đổi EQ thì dùng lại bản thu.",
+      "Thoại mộc theo vai",
+      "Khoảng nghỉ và khoảng cách giữa các giọng có tự nhiên không?"
+    ],
+    "method9": [
+      "Giữ nền biển liên tục. Khớp từng tiếng chân vào lúc chạm đất. Dịch vài khung rồi đưa về sai số ±1 khung. Hạ nền thoáng chốc để đổi góc nghe chủ quan.",
+      "Các lớp nền, tiếp xúc và hiệu ứng chủ quan",
+      "Không thoại có nghe thấy bước đến gần và máy chiếu khởi động không?"
+    ],
+    "method10": [
+      "Viết nhạc không lời theo hồi. Ghi điểm vào, ra và lý do im lặng. Để 30–45% phim hoàn toàn không nhạc.",
+      "Bảng nhạc theo hồi",
+      "Nền và hành động có đủ kể chuyện không?"
+    ],
+    "method11": [
+      "Kiểm tra bản trộn thô không nhạc. Nghe riêng từng lớp và nhường dải 1,8–4,5 kHz trong nhạc cho thoại. Bốn lớp 48 kHz đồng bộ trong mười giây. Mức 100% tái hiện bản trộn cuối.",
+      "Các lớp và bản trộn cuối",
+      "Hai câu thoại có rõ trên tiếng sóng không? Công tắc có kêu ngay trước lúc màn ảnh sáng không?"
+    ],
+    "withoutMusic": "Thời gian không nhạc",
+    "finishedMix": "Xem cảnh hoàn chỉnh",
+    "sourceAudio": "Bài tập ven biển · Giọng tiếng Anh",
+    "method12": [
+      "Viết EDL bằng khung nguyên ở 24 fps. Hội thoại 2–5 giây, khủng hoảng 0,75–2 giây, quyết định 5–10 giây. Cắt theo nhịp thở và động tác.",
+      "Danh sách dựng chính xác đến từng khung",
+      "Cắt sớm vài khung còn hiểu quyết định không?"
+    ],
+    "method13": [
+      "Cắt J cho âm mới vào sớm 8–24 khung. Cắt L thường kéo âm cũ thêm 6–20 khung. Nhịp hài giữ lặng 10–24 khung.",
+      "Điểm cắt hình và tiếng riêng",
+      "Khi nghe âm thanh, ta cần thấy mặt ai?"
+    ],
+    "method14": [
+      "Quay màn hình trống. Bám bốn góc và ghép chữ ở hậu kỳ. Giữ chữ chính 24–36 khung, cách phụ đề ít nhất hai khung và kiểm tra BT.709.",
+      "Hình ghép, màu và thời gian phụ đề",
+      "Chữ đọc kịp và bám vào màn hình chuyển động không?"
+    ],
+    "method15": [
+      "Kiểm tra rơi khung và đồng bộ từng khung. Duyệt riêng bản sạch, song ngữ, không nhạc và xem thử. Đổi chế độ để mô phỏng kiểm tra.",
+      "Bốn bản giao và báo cáo chất lượng",
+      "Không rơi khung và lệch tối đa một khung?"
+    ],
+    "rhythm": "Độ dài cảnh",
+    "offset": "Độ lệch âm",
+    "hold": "Độ dài khoảng lặng",
+    "sync": "Độ lệch đồng bộ",
+    "release": [
+      "Không phụ đề hoặc đồ họa",
+      "Hai dòng tiếng Trung và tiếng Anh",
+      "Giữ thoại và hiệu ứng",
+      "Bản nhẹ để xem"
+    ],
+    "actual": "Để giữ trọn hơi thở, ví dụ này kéo tiếng thêm 30 khung từ F078 đến F108.",
+    "monitor": "Màn hình kiểm tra",
+    "animatic": "Phân cảnh động",
+    "finalShot": "Cảnh hoàn chỉnh",
+    "stageClip": "Một khán giả",
+    "reconstructed": "Phân cảnh động có thoại dựng lại từ cảnh hoàn chỉnh",
+    "syncOK": "Đồng bộ",
+    "syncBad": "Chỉnh thời gian",
+    "cutTitles": [
+      "Hơi nước trước đoàn tàu · Cắt J",
+      "Hơi thở bên ngoài · Cắt L",
+      "Điểm sáng · Nối hình",
+      "Qua khoảng trống · Nối động tác",
+      "Hai cỗ máy khởi động · Dựng song song",
+      "Tia nước lặng · Cắt hài"
+    ],
+    "atelierTitles": [
+      "Triều trên giấy · Màu nước",
+      "Từng lớp mực · In nổi",
+      "Chiều giấy · Cắt dán giấy xé",
+      "Biển đường nét · Gạch bút sắt",
+      "Sáng trên giấy tối · Chấm điểm",
+      "Ánh sáng qua cát · Bàn cát"
+    ],
+    "cutNotes": [
+      "Tiếng tàu dưới nắp nồi vào sớm 18 khung trước cầu tuyết.",
+      "Hơi thở trong khoang còn kéo dài 30 khung sau khi thợ lặn xuất hiện.",
+      "Nhìn ngay dưới tâm hình. Lửa đèn thay đúng vị trí khối lập phương xanh.",
+      "Theo bàn tay người chạy đến bánh trước. Cả hai hướng lên bên phải.",
+      "Sáu cảnh rút từ 42 xuống 16 khung. Người thợ đồng hồ có 30 khung để phản ứng.",
+      "Sau tiếp xúc, hình tiếp tục chuyển động suốt một giây im lặng."
+    ],
+    "atelierNotes": [
+      "Các mảng màu ngang làm sáng nước. Nét đậm cuối tách khán giả khỏi bóng phản chiếu.",
+      "Màn ảnh được chừa trắng. Bản in tối cuối cùng định hình khán giả.",
+      "Tìm bóng dưới mép giấy sáng và hình phản chiếu từ các mảnh xếp chồng.",
+      "Từ nét gạch chéo ở vách đá theo đường cong của vải đến nét gần ngang trên nước.",
+      "Dáng người hiện trên giấy tối chưa chạm tới khi điểm xung quanh dày lên.",
+      "Nhìn hạt cát ở mép màn đã quét và vệt sáng mảnh dưới chân khán giả."
+    ],
+    "cameraTitles": [
+      "Tiến máy qua cầu tàu",
+      "Zoom từ cầu tàu",
+      "Bám theo tàu kéo",
+      "Lia từ đồng hồ đến cánh buồm",
+      "Cẩu máy qua mái nhà",
+      "Vòng quanh máy chiếu",
+      "Dolly zoom trong hành lang",
+      "Chuyển nét qua vịnh",
+      "Một khán giả · Ánh sáng có nguồn",
+      "Ngược sáng qua rèm"
+    ],
+    "cameraNotes": [
+      "Phao và đèn treo trượt khỏi khung, tháp vẫn gần giữa.",
+      "Đèn góc phải trên to dần và vẫn hiện với cọc gần đến hết cảnh.",
+      "Nhìn ống khói sọc và so tốc độ cọc neo gần với cần cẩu phía sau.",
+      "Theo hai hàng đèn từ đồng hồ đến cuối cầu tàu rồi cánh buồm đỏ dưới trăng.",
+      "Mái nhà hạ xuống, để lộ thuyền đồ chơi rồi lối giữa và năm hàng ghế đỏ.",
+      "Hai cuộn phim gần lại khi ống kính và chùm sáng hiện ra.",
+      "Hai nút ngoài hàng giữa giữ khoảng cách trong lúc vòm xa nở rộng.",
+      "Lưới thép mờ đi, lan can và song cửa tháp xa rõ dần.",
+      "Sau tiếng tách, theo ánh sáng ấm từ màn ảnh đến nếp rèm và mặt nước quanh ghế.",
+      "Các dải sáng qua khe nhường chỗ cho viền sáng trên tay nắm góc phải trên và vành đồng."
+    ],
+    "handbook": "Cẩm nang đạo diễn",
+    "guide": "Hướng dẫn sản xuất",
+    "shelf": "Thư viện kỹ năng",
+    "chapters": "Tất cả các chương",
+    "making": "Hậu trường",
+    "score": "Nhạc phim năm hồi",
+    "design": "Nhân vật và bối cảnh",
+    "manualIntro": "Tám chương từ lời thoại đầu tiên đến bản hòa âm cuối, có các cảnh để xem khi đọc.",
+    "guideIntro": "Theo Năm Sao từ phân cảnh đến màn ảnh. Xem các điểm cắt, nghe nhạc năm hồi và kiểm tra nhân vật cùng bối cảnh.",
+    "audition": "Nghe điểm cắt này",
+    "fixed": "Ví dụ gốc",
+    "draftTiming": "Tiếng nước kéo dài sáu khung. Im lặng bắt đầu ở F102. Kéo thanh để chọn lúc âm thanh trở lại.",
+    "caseSource": "Phim giới thiệu Năm Sao",
+    "viewTemplate": "Xem mẫu",
+    "copyTemplate": "Chép mẫu",
+    "silent": "Không tiếng",
+    "picture": "Hình ảnh",
+    "audio": "Âm thanh",
+    "studyPrompt": "Câu lệnh học tập tiếng Anh",
+    "reelTitle": "14 phong cách trong một phim",
+    "allStrokes": "Bài tập vẽ bờ biển",
+    "simulation": "Mô phỏng"
   }
 }

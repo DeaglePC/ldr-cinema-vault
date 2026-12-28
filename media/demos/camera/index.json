@@ -1,0 +1,112 @@
+[
+  {
+    "id": "camera-01",
+    "titleZh": "穿过码头的推轨",
+    "titleEn": "Dolly In Through the Pier",
+    "seconds": 6,
+    "video": "camera-01.mp4",
+    "poster": "camera-01.webp",
+    "prompt": "Frame a miniature lighthouse between a life ring on the left and a hanging lamp on the right. Start on a 32 mm full-frame lens about 40 meters from the island. Ease the camera forward along its optical axis to about 19 meters, keeping the focal length and heading fixed. Let the timber crossbeam pass overhead and the posts rush out of frame. Hold focus on the lighthouse as its beam sweeps across the blue-hour mist. Finish on the warm windows, red door and stone stairs. One silent six-second shot, 16:9 at 24 fps. No lettering or overlays.",
+    "noteZh": "看救生圈和吊灯怎样先后滑出画框，远处灯塔仍稳在中间。",
+    "noteEn": "Watch the life ring and hanging lamp slip out of frame while the tower stays near the center."
+  },
+  {
+    "id": "camera-02",
+    "titleZh": "原地变焦看灯塔",
+    "titleEn": "Zoom from the Pier",
+    "seconds": 6,
+    "video": "camera-02.mp4",
+    "poster": "camera-02.webp",
+    "prompt": "Look through a timber pier at a miniature lighthouse flanked by two cottages. Begin at 32 mm with a life ring at frame left, an amber lamp at frame right and two red buoys below. Lock the camera at the pier for all six seconds. Zoom smoothly to 66.7 mm, easing in and out while focus stays on the tower. Let the lamp enlarge near the right edge as the beacon turns and warm window reflections break across blue water. Keep the lens axis, viewpoint and horizon fixed. Deliver a silent 16:9 take at 24 fps with no cuts or type.",
+    "noteZh": "留意右上角不断变大的吊灯，到片尾它和前景木桩仍在画内。",
+    "noteEn": "Follow the growing lamp at upper right as it stays in view with the near posts all the way to the end."
+  },
+  {
+    "id": "camera-03",
+    "titleZh": "横移跟拍拖船",
+    "titleEn": "Tracking the Harbor Tug",
+    "seconds": 6,
+    "video": "camera-03.mp4",
+    "poster": "camera-03.webp",
+    "prompt": "Follow a working miniature tugboat traveling to the right through a dusk harbor. Match its speed on a straight parallel track for six seconds with a 35 mm lens at a low three-quarter angle toward the bow. Keep the cream wheelhouse with red trim and striped funnel steady in the frame. Allow gentle pitch and roll, steam trailing left, a fluttering pennant and a foaming wake. Near bollards and ropes pass quickly while the stilt houses and cranes drift by more slowly. Balance warm cabin windows against dark teal water. No pan, zoom or cuts. Shoot silent at 24 fps in 16:9, without captions or logos.",
+    "noteZh": "盯住烟囱的红白条纹，看近处缆桩和远处吊机以不同速度向左掠过。",
+    "noteEn": "Keep your eye on the striped funnel and compare the speed of the near bollards with the cranes behind it."
+  },
+  {
+    "id": "camera-04",
+    "titleZh": "从岸钟摇向红帆",
+    "titleEn": "Pan from Clock to Sail",
+    "seconds": 6,
+    "video": "camera-04.mp4",
+    "poster": "camera-04.webp",
+    "prompt": "Open on a glowing brass harbor clock with a moving second hand. Over six seconds pan right through 64 degrees on a fixed tripod head, easing into the turn and settling gradually. Keep a level horizon, a 39 mm lens and one camera position. Lead the eye along festoon bulbs to a red boathouse midway through the pan. Shift focus out along the pier, then land on a moored cutter with one red sail and one amber sail beneath a full moon. Let the hull rock gently and the reflections ripple. A silent 16:9 night shot at 24 fps, with no added text or cuts.",
+    "noteZh": "看两排灯串如何把视线从近处的钟盘带到栈桥尽头，再交给月下红帆。",
+    "noteEn": "Follow the two rows of lamps from the clock to the end of the pier and on to the red sail under the moon."
+  },
+  {
+    "id": "camera-05",
+    "titleZh": "升过屋脊看剧场",
+    "titleEn": "Crane Over the Rooftop",
+    "seconds": 6,
+    "video": "camera-05.mp4",
+    "poster": "camera-05.webp",
+    "prompt": "Begin above warm workshop windows, facing a blue metal roof, red brick chimneys and a lamp on the ridge. Raise the camera vertically about 9.5 meters over six seconds on a fixed 32 mm lens. Tilt down smoothly as the roof clears the frame. Reveal a floating miniature playhouse with velvet curtains, a glowing moon, a tiny sailboat and layered wooden waves moving against each other. Finish high enough to count five rows of red seats and trace the central aisle to the stage. Keep the amber footlights distinct against the blue inlet. Silent 16:9, 24 fps, one take, no text or watermark.",
+    "noteZh": "屋脊落下时，先看见舞台上的木船，再看见中间过道和五排红椅。",
+    "noteEn": "As the roof drops away, look for the toy boat first and then the center aisle and five rows of red seats."
+  },
+  {
+    "id": "camera-06",
+    "titleZh": "环绕双盘放映机",
+    "titleEn": "Orbit the Projector",
+    "seconds": 6,
+    "video": "camera-06.mp4",
+    "poster": "camera-06.webp",
+    "prompt": "Set a working twin-reel projector on a varnished bench in a coastal projection booth. In one six-second shot, orbit about 103 degrees at a radius of 3.6 meters, passing from the vented rear quarter across the reel faces toward the lens. Use a fixed 33 mm lens and lower the camera slightly along the arc. Keep the film moving through the gate and let the two reels turn at different rates. Cool light enters through the divided windows. A shaded desk lamp catches the brass rings, and dust crosses the warm projection beam. Keep the mechanism centered. Silent, 16:9, 24 fps, no lettering or cuts.",
+    "noteZh": "看卷盘间的空隙怎样收窄，镜头筒和光束随之转到眼前。",
+    "noteEn": "Watch the gap between the reels narrow as the lens barrel and its beam come into view."
+  },
+  {
+    "id": "camera-07",
+    "titleZh": "拱廊里的滑动变焦",
+    "titleEn": "Dolly Zoom in the Arcade",
+    "seconds": 6,
+    "video": "camera-07.mp4",
+    "poster": "camera-07.webp",
+    "prompt": "Center one empty red velvet cinema chair on a small circular dais in an open seaside arcade. Keep the lens level and use the middle row of upholstery buttons as the scale reference. Over six seconds pull the camera straight back from 2.37 to 8.24 meters from that plane while increasing the focal length from 21 to 73 mm in direct proportion to distance. Hold the apparent spacing of those buttons constant. Let the tiled floor stretch and the far arches open behind the seat, exposing the dusk horizon. Warm brass lamps line both sides. No pan, tilt, cuts or lens breathing. Deliver one silent 16:9 shot at 24 fps with no typography.",
+    "noteZh": "对准椅背中排的两颗外侧铜扣，看它们间距几乎不变时远端拱门怎样撑开。",
+    "noteEn": "Watch the outer buttons in the middle row hold their spacing as the far arch expands behind them."
+  },
+  {
+    "id": "camera-08",
+    "titleZh": "从航灯到灯塔的移焦",
+    "titleEn": "Rack Focus Across the Inlet",
+    "seconds": 6,
+    "video": "camera-08.mp4",
+    "poster": "camera-08.webp",
+    "prompt": "Frame a vermilion storm lantern on the left of a wooden windowsill and a distant striped lighthouse on the right. Lock the tripod and the 44 mm lens. For two seconds hold the near plane at about two meters, resolving the crossed guard wires and knurled filler cap against soft circles of harbor light. Pull focus smoothly to the beacon about 29 meters away over the next 1.8 seconds. Let the foreground flame dissolve into a warm blur as the gallery rail and window mullions sharpen. Finish on the moving beam. Six seconds, silent, 16:9 at 24 fps. No reframing, lens breathing, text or transitions.",
+    "noteZh": "看灯罩交叉铁丝退入虚焦时，远处塔顶栏杆和窗格怎样逐渐清晰。",
+    "noteEn": "Watch the crossed wire guard soften as the gallery rail and window bars on the distant tower resolve."
+  },
+  {
+    "id": "camera-09",
+    "titleZh": "海上映场的实用光",
+    "titleEn": "Practical Light at Sea",
+    "seconds": 10,
+    "video": "camera-09.mp4",
+    "poster": "camera-09.webp",
+    "prompt": "Make a ten-second 16:9 shot at 24 fps. With a 34 mm lens, ease forward 1.3 meters behind one empty red cinema chair on a low plinth in shallow tidal water. Frame an unlit projection screen between blue cliffs, with a vermilion curtain lifting in the wind at its right edge. Begin with cool reflected light, quiet surf and footsteps. At 0.47 seconds an unseen woman says, \"There's only one person out there.\" At 2.81 seconds a man replies, \"Then we have an audience.\" At 4.7 seconds let the projector switch click. Around five seconds bring the screen up to warm ivory, lighting the fabric and casting a broken reflection toward the chair. Hold the blank screen and soft motor sound to the end. No music, cuts, on-screen text or figures.",
+    "noteZh": "听开关响后，看暖光如何从银幕漫到红幕褶皱和椅脚附近的水面。",
+    "noteEn": "After the switch clicks, follow the warm light from the screen into the curtain folds and the water around the chair."
+  },
+  {
+    "id": "camera-10",
+    "titleZh": "百叶窗后的舵轮逆光",
+    "titleEn": "Backlight Through the Blinds",
+    "seconds": 6,
+    "video": "camera-10.mp4",
+    "poster": "camera-10.webp",
+    "prompt": "Lock a 33 mm camera on a varnished ship's wheel, with a brass bell to the left and an engine telegraph to the right. Begin with cool fill across closed blue blinds and two small sill lamps. Tip the slats open in sequence, then lift them into stacks above the windows. As the low sun appears behind the upper right spoke, dim the front fill and let warm light trace the metal rim. Preserve visible shadows from the spokes in the dusty air. End on the outlined helm against the coastal horizon. Keep the wheel still and the bell swaying slightly. One silent six-second take at 24 fps, 16:9, no titles or music.",
+    "noteZh": "先看光线从百叶缝隙穿过，再看右上方握柄和黄铜轮缘被勾亮。",
+    "noteEn": "Watch the bands of light between the slats give way to a bright edge on the upper right grip and brass rim."
+  }
+]

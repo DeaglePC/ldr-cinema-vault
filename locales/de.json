@@ -4,19 +4,19 @@
     "nativeName": "Deutsch",
     "englishName": "German",
     "dir": "ltr",
-    "htmlTitle": "LDR Cinema Vault — 14 archivierte Filmstile & Multimodell-Pipeline v4.0"
+    "htmlTitle": "LDR Cinema Vault · Filmvorführung"
   },
   "nav": {
     "brandSub": "14 VISUELLE STILE · REGIE-PLAYBOOK · PIPELINE V4",
-    "screening": "01 · Vorführraum",
-    "playbook": "02 · Regie-Playbook",
-    "pipeline": "03 · Kino-Pipeline",
-    "skillVault": "Skill-Tresor",
+    "screening": "Filmvorführung",
+    "playbook": "Regiehandbuch",
+    "pipeline": "Produktionsleitfaden",
+    "skillVault": "Skill-Bibliothek",
     "showreel": "▶ Showreel · 113s",
     "langAuto": "Systemsprache",
     "langAutoSub": "Browsersprache automatisch erkennen",
     "langSearchPlaceholder": "Sprache suchen...",
-    "langModalTitle": "OBERFLÄCHENSPRACHE · PROMPTS BLEIBEN AUF ENGLISCH",
+    "langModalTitle": "Sprache",
     "langBtnAutoPrefix": "AUTO"
   },
   "edgeRail": {
@@ -35,10 +35,10 @@
     "hudTech": "OMNI 1.2 FLASH · DUAL-LOCK · 24FPS",
     "scope169": "16:9",
     "scope239": "2.39:1 SCOPE",
-    "prev": "← ZURÜCK",
+    "prev": "ZURÜCK",
     "play": "START",
     "pause": "PAUSE",
-    "next": "WEITER →",
+    "next": "WEITER",
     "playPillPlay": "START · LEERTASTE",
     "playPillPause": "PAUSE · LEERTASTE",
     "soundOff": "TON AUS",
@@ -59,7 +59,7 @@
     "darkroomBtn": "Dunkelkammer ↗",
     "catalogEyebrow": "VOLLSTÄNDIGER INDEX · FÜR LIVE-WIEDERGABE ÜBER EINE ROLLE FAHREN",
     "catalogH2Html": "Der archivierte <em>Kontaktbogen</em>",
-    "searchPlaceholder": "Stil / Studio suchen... [/]",
+    "searchPlaceholder": "Stil / Studio suchen…",
     "filterAll": "Alle 14 Rollen",
     "filterBase": "Kern 01–06",
     "filterAdv": "NAS-Archiv 07–14",
@@ -82,7 +82,11 @@
       "story": "In einer druckdichten Tiefsee-Taucherglocke schwenkt ein schweißgebadeter Bergungsarbeiter seine Taschenlampe über das Bullauge, als sich draußen im Abgrund langsam die kolossale biolumineszente Pupille eines Leviathans öffnet.",
       "dna": "Subsurface-Scattering-Haut & feuchte Mikrofaserstoffe + 70% Malen mit Dunkelheit + einzelne warme praktische Führungslichtquelle + 35mm-Anamorphot-Dispersion & Filmkorn",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3 · MAGI-2",
-      "tags": ["Malen mit Dunkelheit", "Einzelnes Führungslicht", "35mm Anamorphot"]
+      "tags": [
+        "Malen mit Dunkelheit",
+        "Einzelnes Führungslicht",
+        "35mm Anamorphot"
+      ]
     },
     {
       "id": "02",
@@ -90,7 +94,11 @@
       "story": "In einer regenpeitschenden Cyberpunk-Neonnacht sprintet ein junger Kurier im leuchtend gelben Regenmantel über nasse Dächer und springt über eine Neon-Schlucht auf ein strahlend cyanfarbenes Schild zu.",
       "dna": "3D-Raumperspektive umhüllt von rohen, sichtbaren 2D-Öl-/Gouache-Pinselstrichen + explosiver Magenta/Cyan/Bernstein-Neonkontrast + unruhige Handkamera im Dutch Angle",
       "route": "Erstbild-Verankerung (Anti-3D-Drift) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Gemaltes 2.5D", "Cyberpunk-Kontrast", "Handkamera Dutch"]
+      "tags": [
+        "Gemaltes 2.5D",
+        "Cyberpunk-Kontrast",
+        "Handkamera Dutch"
+      ]
     },
     {
       "id": "03",
@@ -98,7 +106,11 @@
       "story": "Unter einem hoch aufragenden weißen Bogen auf einer endlosen hellgrauen Spiegelsalzwüste berührt eine langgezogene geometrische Gestalt sanft einen schwebenden Zima-blauen Würfel und sendet eine einzige scharfe blaue Welle über das Wasser.",
       "dna": "Messerscharfe kräftige schwarze Tuschekonturen + gestreckte kantige Proportionen + ruhige matte Papierflächen + eine einzige fokale Akzentfarbe",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · Seedance 2.6 · MAGI-2 (felsenfester 2D-Lock)",
-      "tags": ["Minimalistisches 2D", "Architektur-Symmetrie", "Einzelne Akzentfarbe"]
+      "tags": [
+        "Minimalistisches 2D",
+        "Architektur-Symmetrie",
+        "Einzelne Akzentfarbe"
+      ]
     },
     {
       "id": "04",
@@ -106,7 +118,11 @@
       "story": "Über kristallinen violetten Dünen unter Zwillingsmonden hält ein Astronaut im orange-weißen Retro-Anzug inne und blickt hinauf, als der treibende Sand sich in leuchtende Polarlichtbänder verwandelt, die spiralförmig in den Himmel steigen.",
       "dna": "Feine europäische Ligne-Claire-Tuschelinien + pastellige Cel-Verläufe in Schwefelgelb, Lavendel und Koralle + poetisches Sci-Fi-Staunen",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · Seedance 2.6 · Vidu Q4",
-      "tags": ["Ligne Claire", "Pastellverläufe", "Poetische Sci-Fi"]
+      "tags": [
+        "Ligne Claire",
+        "Pastellverläufe",
+        "Poetische Sci-Fi"
+      ]
     },
     {
       "id": "05",
@@ -114,7 +130,11 @@
       "story": "Über ein schneebestäubtes alpines Steinviadukt tuckert ein warm beleuchteter Dampfzug, bis ein gewaltiger mechanischer Tentakel aus dem Tal emporsteigt und einen Waggon wie ein Plastikspielzeug herauspflückt.",
       "dna": "Fixierte 135mm-Tele-Aufsicht + extrem flaches Tilt-Shift-Bokeh + ameisenkleine 2%-Figuren + knackige Miniatur-Stop-Motion-Kadenz",
       "route": "Fixierte Kamera Dual-Frame · Google Flow Omni 1.2 Flash · Kling 4.5",
-      "tags": ["135mm Tilt-Shift", "HO-Diorama", "Trockene Absurdität"]
+      "tags": [
+        "135mm Tilt-Shift",
+        "HO-Diorama",
+        "Trockene Absurdität"
+      ]
     },
     {
       "id": "06",
@@ -122,7 +142,11 @@
       "story": "In einem von Ranken überwucherten postapokalyptischen Boba-Laden schütteln zwei retro-lackierte Archäologie-Roboter einen versteinerten Bubble-Tea-Becher und beschießen ihn mit holografischen Scannern.",
       "dna": "Knackiges stilisiertes PBR-3D + matt lackiertes Metall mit dezenten Kantenabnutzungen + szenenmotiviertes praktisches Licht + staubtrockenes komödiantisches Timing",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · MiniMax H3 · RTX 5080 Wan 2.2",
-      "tags": ["Stilisiertes PBR", "Retro-Finish", "Trockene Komik"]
+      "tags": [
+        "Stilisiertes PBR",
+        "Retro-Finish",
+        "Trockene Komik"
+      ]
     },
     {
       "id": "07",
@@ -130,7 +154,11 @@
       "story": "Auf einem alten Holzsteg im smaragdgrünen Nebel hebt ein kantiger Detektiv langsam eine warm bernsteinfarbene Öllaterne, während der lautlose Bug eines Geisterschiffs aus dem pechschwarzen Dunst auftaucht.",
       "dna": "Kantige stilisierte 3D-Formen gehüllt in dicke sichtbare Spachtel-Ölpinselstriche + tiefe Smaragd-Low-Key-Palette + einzelnes warmes Bernstein-Kantenlicht",
       "route": "Erstbild-Verankerung (bewahrt Pinselstrich) · Google Flow Omni 1.2 Flash · Seedance 2.6",
-      "tags": ["Impasto-Ölpinsel", "Tiefes Smaragd-Low-Key", "Einzelnes Kantenlicht"]
+      "tags": [
+        "Impasto-Ölpinsel",
+        "Tiefes Smaragd-Low-Key",
+        "Einzelnes Kantenlicht"
+      ]
     },
     {
       "id": "08",
@@ -138,7 +166,11 @@
       "story": "In einer mondbeschienenen Dachbodenküche bei flackerndem Kerzenschein hebt eine winzige Kreatur aus Knete und Filz voller feiner Fingerabdrücke einen silbernen Topfdeckel und legt sechs Paare blass leuchtender Augen frei.",
       "dna": "Handmodellierte Plastilin-Fingerabdrücke, matter Miniatur-Wollfilz & feucht glänzendes Silikon + Kontrast aus warmem Kerzenlicht und kaltem Mitternachtsblau + Makro-Stop-Motion in 12fps",
       "route": "Erstbild-Verankerung · Google Flow · Kling 4.5 · RTX 5080 Wan 2.2",
-      "tags": ["Knet-Fingerabdrücke", "Warm vs. Kaltlicht", "12fps Stop-Motion"]
+      "tags": [
+        "Knet-Fingerabdrücke",
+        "Warm vs. Kaltlicht",
+        "12fps Stop-Motion"
+      ]
     },
     {
       "id": "09",
@@ -146,7 +178,11 @@
       "story": "In einer verrauchten 80er-Jahre-Spelunke tritt ein vernarbter Schläger im Armdrücken gegen einen verrosteten schweren Bionik-Arm an und schmettert ihn unter Funkenflug und Dampf durch den Eisentisch.",
       "dna": "Schwere schwarze Tuschekonturen variabler Stärke + gezackte kreuzschraffierte Tuschschatten + entsättigtes Olivgrün & Rost-Bernstein mit 80er-Cel-Korn",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · Wan 3.0 · Vidu Q4",
-      "tags": ["Fette Tuschelinien", "Kreuzschraffur", "80er-Cel-Korn"]
+      "tags": [
+        "Fette Tuschelinien",
+        "Kreuzschraffur",
+        "80er-Cel-Korn"
+      ]
     },
     {
       "id": "10",
@@ -154,7 +190,11 @@
       "story": "Schwerelos schwebend in einer pechschwarzen Tiefseehöhle beobachtet ein einsamer Taucher, wie ein durchscheinender Leviathan mit elektrisch cyanfarben pulsierender Biolumineszenz lautlos vorbeigleitet.",
       "dna": "Fotorealistisches Subsurface-Scattering auf nassen durchscheinenden organischen Oberflächen + geschichteter volumetrischer Dunst + reine Cyan/Indigo-Biolumineszenz & schwebende Mikropartikel",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · Seedance 2.6 · MiniMax H3",
-      "tags": ["Transluzentes SSS", "Biolumineszenz", "Volumetrischer Abgrund"]
+      "tags": [
+        "Transluzentes SSS",
+        "Biolumineszenz",
+        "Volumetrischer Abgrund"
+      ]
     },
     {
       "id": "11",
@@ -162,7 +202,11 @@
       "story": "In einer regnerischen britischen Dachbodenwerkstatt dreht ein schlaksiger puppenhafter Uhrmacher den letzten Schlüssel an einem Uhrwerk-Raben aus gebürstetem Stahl, der plötzlich die Flügel aufreißt und Baupläne aufwirbelt.",
       "dna": "Karikierte schlaksige Puppenproportionen & skulptierte Züge + haptischer PBR-Kontrast aus rauem Wolltweed, verwittertem Holz & gebürstetem Stahl + weiches bedecktes Tageslicht",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · MiniMax H3 Max",
-      "tags": ["Puppenproportionen", "Tweed & gebürsteter Stahl", "Bedecktes Tageslicht"]
+      "tags": [
+        "Puppenproportionen",
+        "Tweed & gebürsteter Stahl",
+        "Bedecktes Tageslicht"
+      ]
     },
     {
       "id": "12",
@@ -170,7 +214,11 @@
       "story": "Im gefleckten Sonnenlicht fixiert eine Tänzerin mit schimmernder gehämmerter Goldmaske und Rubinperlen das Objektiv, bevor sie heftig herumwirbelt und Wassertropfen vor einem malerischen Öl-Bokeh-Wald versprüht.",
       "dna": "Mikrodetaillierter hyperhaptischer Vordergrund (nasse Haut, gehämmertes Altgold, Juwelenfunkeln) im Kontrast zu rohem losem impressionistischem Ölpinsel-Bokeh + unruhiger Handkamera-Schärfe",
       "route": "Erstbild-Verankerung · MiniMax H3 Max · Kling 4.5 Motion Control · MAGI-2",
-      "tags": ["Mikrodetail-Gold", "Öl-Bokeh-Hintergrund", "Handkamera-Schärfezug"]
+      "tags": [
+        "Mikrodetail-Gold",
+        "Öl-Bokeh-Hintergrund",
+        "Handkamera-Schärfezug"
+      ]
     },
     {
       "id": "13",
@@ -178,7 +226,11 @@
       "story": "Auf einer eingestürzten Autobahnbrücke in kohlschwarzer Sturmnacht katapultiert ein messerscharf schwarzer Silhouetten-Fahrer sein cyanflammendes Motorrad über die Schlucht, während hinter ihm karmesinroter Trockenpinsel-Rauch aufsteigt.",
       "dna": "Gestreckte kantige Geometrie + tiefschwarze Negativraum-Silhouetten + tiefes Tinten-Petrol zerschnitten von elektrischem Cyan & loderndem Karmesin in 2D-Trockenpinsel-Gouache",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · Seedance 2.6 · Wan 3.0",
-      "tags": ["Schwarze Silhouetten", "Cyan/Karmesin-Neon", "Trockenpinsel-2D"]
+      "tags": [
+        "Schwarze Silhouetten",
+        "Cyan/Karmesin-Neon",
+        "Trockenpinsel-2D"
+      ]
     },
     {
       "id": "14",
@@ -186,18 +238,22 @@
       "story": "In einer sonnigen Retro-Pastell-Küche hebt ein dürrgliedriger, ausdrucksloser Büroangestellter eine leere Tasse genau in dem Moment, als eine schicke smarte Kaffeemaschine drei Roboterarme ausfährt und Espresso an die Decke schießt.",
       "dna": "Extreme karikierte Designer-Toy-Proportionen (spindeldürre Glieder, übergroßer Kopf, schwerlidiges Pokerface) + glattes Satin-Vinyl & Mattplastik-3D + Retro-Pastell-Tageslicht",
       "route": "Erstbild-Verankerung · Google Flow Omni 1.2 Flash · RTX 5080 LTX-2.5",
-      "tags": ["Vinyl-Toy-Proportionen", "Satin-Vinyl-3D", "Pastell-Satire"]
+      "tags": [
+        "Vinyl-Toy-Proportionen",
+        "Satin-Vinyl-3D",
+        "Pastell-Satire"
+      ]
     }
   ],
   "playbook": {
     "eyebrow": "PRODUKTIONSBIBEL · ZEHN DEPARTMENTS · GREENLIGHT-PROTOKOLL V4.0",
     "h1Html": "Das Regie- &amp; <em>Produktions-Playbook.</em>",
-    "subtitle": "10-Department-Methodik für KI-Filmregie und Executive Producing, kalibriert an 6 originalen 1080p-Folgen von Love, Death & Robots und erprobt in einer voll dynamischen 8-Minuten-Produktion — von Motivationsachsen und 0-Credit-Voiced-Animatics bis zum Top-6-Multimodell-Routing.",
+    "subtitle": "Acht Kapitel vom ersten Satz bis zur letzten Mischung, mit Filmbeispielen zum Abspielen.",
     "statDepts": "Departments",
     "statGates": "Greenlight-Gates",
     "statReady": "Klappe bereit",
     "tabs": [
-      "ALLE 10",
+      "Alle Kapitel",
       "01 Story & Beats",
       "02 Cast & Art",
       "03 Kamera & Licht",
@@ -214,19 +270,52 @@
       "calloutHtml": "<strong>Erstes Gesetz des Kurzfilms (v4.0):</strong> Ein starker Kurzfilm ist kein geschrumpfter Spielfilm — er ist <code>1 High-Concept-Regel (Was wäre wenn)</code> × <code>1 unabweisbare Antagonisten-Motivationsachse</code> × <code>1 kognitiver Schlusstwist</code>. Halte die Exposition klar (55–80 englische Wörter/Min bei Satire/Sci-Fi), damit Erstzuschauer beim allerersten Sehen 100% erfassen.",
       "beatLabel": "KOMPRIMIERTE ZEITLEISTE · SEKUNDENGENAUE BEAT-LEISTE (3–8 MIN KI-KURZFILM)",
       "beats": [
-        { "b": "0–10%", "span": "Sofortiger Hook" },
-        { "b": "10–35%", "span": "Visuelle Regel" },
-        { "b": "35–75%", "span": "Eskalation (45–90s)" },
-        { "b": "75–92%", "span": "Moralischer / sensorischer Höhepunkt" },
-        { "b": "92–100%", "span": "Twist & Nachhall" }
+        {
+          "b": "0–10%",
+          "span": "Sofortiger Hook"
+        },
+        {
+          "b": "10–35%",
+          "span": "Visuelle Regel"
+        },
+        {
+          "b": "35–75%",
+          "span": "Eskalation (45–90s)"
+        },
+        {
+          "b": "75–92%",
+          "span": "Moralischer / sensorischer Höhepunkt"
+        },
+        {
+          "b": "92–100%",
+          "span": "Twist & Nachhall"
+        }
       ],
       "cards": [
-        { "title": "Kognitiver Kollaps", "desc": "Lass das Publikum 85% des Films der wahrgenommenen Realität des Protagonisten vertrauen und zertrümmere die Illusion im Finale (Jenseits des Aquila-Rifts, Schwarm)." },
-        { "title": "Möbius-Schleife", "desc": "Jagd und Gegenjagd rasten in einen nahtlosen fatalistischen Kreislauf ein, in dem Jäger und Beute die Rollen tauschen (Die Zeugin)." },
-        { "title": "Klaustrophobisches Moraldilemma", "desc": "Versiegelter Raum + tödliche äußere Bedrohung + Verratsabstimmung holen maximale menschliche Spannung aus einem einzigen engen Set (Schlechte Reise)." },
-        { "title": "Trockene Satire aus der Vogelperspektive", "desc": "Inszeniere menschliche Hybris und Apokalypse aus winziger, distanzierter oder bürokratischer Perspektive für rasiermesserscharfen schwarzen Humor (Die Nacht der Mini-Toten, ACS)." },
-        { "title": "Existenzielle poetische Fabel", "desc": "Stelle Schurkenkämpfe zurück zugunsten einer evolutionären Reise, die Identität und Wahrheit hinterfragt (Zima Blue, Der Puls der Maschine)." },
-        { "title": "Dialogfreie Sensorik / Kriegsausschnitt", "desc": "Treib rohe Begierde rein durch Choreografie und Klang an (Jibaro), oder wirf Zuschauer mitten in ein wildes Gefecht, das ein ganzes Universum andeutet (Kill Team Kill)." }
+        {
+          "title": "Kognitiver Kollaps",
+          "desc": "Lass das Publikum 85% des Films der wahrgenommenen Realität des Protagonisten vertrauen und zertrümmere die Illusion im Finale (Jenseits des Aquila-Rifts, Schwarm)."
+        },
+        {
+          "title": "Möbius-Schleife",
+          "desc": "Jagd und Gegenjagd rasten in einen nahtlosen fatalistischen Kreislauf ein, in dem Jäger und Beute die Rollen tauschen (Die Zeugin)."
+        },
+        {
+          "title": "Klaustrophobisches Moraldilemma",
+          "desc": "Versiegelter Raum + tödliche äußere Bedrohung + Verratsabstimmung holen maximale menschliche Spannung aus einem einzigen engen Set (Schlechte Reise)."
+        },
+        {
+          "title": "Trockene Satire aus der Vogelperspektive",
+          "desc": "Inszeniere menschliche Hybris und Apokalypse aus winziger, distanzierter oder bürokratischer Perspektive für rasiermesserscharfen schwarzen Humor (Die Nacht der Mini-Toten, ACS)."
+        },
+        {
+          "title": "Existenzielle poetische Fabel",
+          "desc": "Stelle Schurkenkämpfe zurück zugunsten einer evolutionären Reise, die Identität und Wahrheit hinterfragt (Zima Blue, Der Puls der Maschine)."
+        },
+        {
+          "title": "Dialogfreie Sensorik / Kriegsausschnitt",
+          "desc": "Treib rohe Begierde rein durch Choreografie und Klang an (Jibaro), oder wirf Zuschauer mitten in ein wildes Gefecht, das ein ganzes Universum andeutet (Kill Team Kill)."
+        }
       ]
     },
     "s2": {
@@ -254,13 +343,38 @@
     "s3": {
       "h2Html": "Fünf Kameraschulen × Malen mit Dunkelheit <small>Kamera &amp; Licht</small>",
       "dept": "KAMERA · BELEUCHTUNG",
-      "th": ["Kameraschule / Rolle", "Zentrale Bewegungsführung", "Emotionale & narrative Funktion", "KI-Kamera-Anker (Zum Kopieren klicken)"],
+      "th": [
+        "Kameraschule / Rolle",
+        "Zentrale Bewegungsführung",
+        "Emotionale & narrative Funktion",
+        "KI-Kamera-Anker (Zum Kopieren klicken)"
+      ],
       "rows": [
-        { "title": "1. Viszerales Handkamera-Chaos", "action": "Reißschwenks, unruhige Push-ins, Dutch Tilt, enges Parkour-Tracking, Focus Breathing", "mood": "Löst Angst, Klaustrophobie, Panik und Reizüberflutung aus" },
-        { "title": "2. Chirurgisches Raum-Blocking", "action": "Kontrollierter langsamer Dolly-in, strikte 180°-Achse, exakte Schauspielmarken, beklemmende Großaufnahmen", "mood": "Fixiert die Innenraum-Geografie für psychologisches Schach und unausweichliches Grauen" },
-        { "title": "3. Geometrische Zen-Symmetrie", "action": "Zentrierte Symmetrie, klare Architekturlinien, langsamer Seitenschwenk, entschleunigter Rhythmus", "mood": "Schicksal, Einsamkeit, existenzielle Kontemplation und stille Monumentalität" },
-        { "title": "4. Tilt-Shift-Gottesperspektive", "action": "Fixierte steile Aufsicht, extremes Makro-Bokeh, finaler endloser Rückzug in den Kosmos", "mood": "Absurder schwarzer Humor, der menschliche Winzigkeit von oben verspottet" },
-        { "title": "5. Kinetisches Action-Spektakel", "action": "Enges Over-the-Shoulder-Follow, tiefste Untersicht für Gigantismus, Speed-Ramp-Aufprallschnitte", "mood": "Wuchtige viszerale Bewegungsenergie und monströse Größenwucht" }
+        {
+          "title": "1. Viszerales Handkamera-Chaos",
+          "action": "Reißschwenks, unruhige Push-ins, Dutch Tilt, enges Parkour-Tracking, Focus Breathing",
+          "mood": "Löst Angst, Klaustrophobie, Panik und Reizüberflutung aus"
+        },
+        {
+          "title": "2. Chirurgisches Raum-Blocking",
+          "action": "Kontrollierter langsamer Dolly-in, strikte 180°-Achse, exakte Schauspielmarken, beklemmende Großaufnahmen",
+          "mood": "Fixiert die Innenraum-Geografie für psychologisches Schach und unausweichliches Grauen"
+        },
+        {
+          "title": "3. Geometrische Zen-Symmetrie",
+          "action": "Zentrierte Symmetrie, klare Architekturlinien, langsamer Seitenschwenk, entschleunigter Rhythmus",
+          "mood": "Schicksal, Einsamkeit, existenzielle Kontemplation und stille Monumentalität"
+        },
+        {
+          "title": "4. Tilt-Shift-Gottesperspektive",
+          "action": "Fixierte steile Aufsicht, extremes Makro-Bokeh, finaler endloser Rückzug in den Kosmos",
+          "mood": "Absurder schwarzer Humor, der menschliche Winzigkeit von oben verspottet"
+        },
+        {
+          "title": "5. Kinetisches Action-Spektakel",
+          "action": "Enges Over-the-Shoulder-Follow, tiefste Untersicht für Gigantismus, Speed-Ramp-Aufprallschnitte",
+          "mood": "Wuchtige viszerale Bewegungsenergie und monströse Größenwucht"
+        }
       ],
       "cards": [
         {
@@ -284,44 +398,110 @@
       "h2Html": "Schnittrhythmus &amp; 3 Kinotechniken gegen das „KI-Diashow-Gefühl“ <small>Montage &amp; Pacing</small>",
       "dept": "POSTPRODUKTION · SCHNITT",
       "cards": [
-        { "title": "J-Cut / L-Cut Tonbrücken", "descHtml": "Ziehe Atmosphäre, Schritte oder Text der nächsten Einstellung <strong>8–24 Frames</strong> vor den Bildschnitt (J-Cut) oder lasse ausklingende Sprache über eine Zuhörer-Reaktion laufen (L-Cut) — das löscht Clip-Nähte sofort." },
-        { "title": "1-Sekunden-Insert-Rettung", "descHtml": "Sobald zwei KI-Einstellungen einen leichten Haltungssprung zeigen, schneide ein <strong>1–1,5s nahes Insert</strong> dazwischen (geballte Faust, blinkende Anzeige, Augenzucken); das Gehirn schließt die Kontinuität nahtlos." },
-        { "title": "Atmende Welle variabler Schnittlängen", "descHtml": "Sperre nie jeden Schnitt auf 8s oder 12s! Baue eine <strong>2–5s Dialog-Kernschicht</strong> (50–70% der Shots), schnelle 0,8–2s Krisenschnitte und bewusste <strong>10–24 Frame trockene Stille</strong> direkt vor Pointen oder Einschlägen." }
+        {
+          "title": "J-Cut / L-Cut Tonbrücken",
+          "descHtml": "Ziehe Atmosphäre, Schritte oder Text der nächsten Einstellung <strong>8–24 Frames</strong> vor den Bildschnitt (J-Cut) oder lasse ausklingende Sprache über eine Zuhörer-Reaktion laufen (L-Cut) — das löscht Clip-Nähte sofort."
+        },
+        {
+          "title": "1-Sekunden-Insert-Rettung",
+          "descHtml": "Sobald zwei KI-Einstellungen einen leichten Haltungssprung zeigen, schneide ein <strong>1–1,5s nahes Insert</strong> dazwischen (geballte Faust, blinkende Anzeige, Augenzucken); das Gehirn schließt die Kontinuität nahtlos."
+        },
+        {
+          "title": "Atmende Welle variabler Schnittlängen",
+          "descHtml": "Sperre nie jeden Schnitt auf 8s oder 12s! Baue eine <strong>2–5s Dialog-Kernschicht</strong> (50–70% der Shots), schnelle 0,8–2s Krisenschnitte und bewusste <strong>10–24 Frame trockene Stille</strong> direkt vor Pointen oder Einschlägen."
+        }
       ]
     },
     "s5": {
       "h2Html": "Sounddesign, Foley &amp; zurückhaltende Musik (50% des Kinos) <small>Vier-Schichten-Mischung</small>",
       "dept": "SOUNDDESIGN · KOMPOSITION",
       "tracks": [
-        { "name": "Durchgehende Raum-Atmosphäre", "desc": "Regen, knarzendes Schiffsholz, tiefes Lüftungsbrummen, Tiefenraum-Subgrollen — definiert Raumgröße und Luft.", "ruleHtml": "<strong>Eisernes Gesetz:</strong> Muss über Schnitte hinweg durchlaufen; niemals an Shot-Grenzen abreißen oder neu starten." },
-        { "name": "Hyperhaptisches Nah-Foley", "desc": "Stoffrascheln, Metallkratzen, Kieselschritte, Atemzüge, Servosurren — verleiht Pixeln physisches Gewicht.", "ruleHtml": "<strong>Eisernes Gesetz:</strong> Je stilisierter das Bild, desto physisch geerdeter muss das Foley sein." },
-        { "name": "Subjektiver psychologischer Klang", "desc": "Hoher Tinnitus, dumpfer Herzschlag, gedämpfter Unterwasserfilter, <strong>plötzlicher Vollspur-Tonabriss</strong>.", "ruleHtml": "<strong>Geheimwaffe:</strong> Subjektiver Sound im Jibaro-Stil trifft Urnerven schneller als jeder Dialog." },
-        { "name": "Zurückhaltender Score + 30–45% Stille", "desc": "Explizite <code>no_score</code>-Fenster mit 30–45% Laufzeit in exakter Null-Sample-Stille + STFT 1.8–4.5kHz Sprachklarheits-Ducking.", "ruleHtml": "<strong>Eisernes Gesetz:</strong> Verbiete KI-generierte Hintergrundmusik in Videoclips; gib immer zuerst einen No-Score Rough Mix frei." }
+        {
+          "name": "Durchgehende Raum-Atmosphäre",
+          "desc": "Regen, knarzendes Schiffsholz, tiefes Lüftungsbrummen, Tiefenraum-Subgrollen — definiert Raumgröße und Luft.",
+          "ruleHtml": "<strong>Eisernes Gesetz:</strong> Muss über Schnitte hinweg durchlaufen; niemals an Shot-Grenzen abreißen oder neu starten."
+        },
+        {
+          "name": "Hyperhaptisches Nah-Foley",
+          "desc": "Stoffrascheln, Metallkratzen, Kieselschritte, Atemzüge, Servosurren — verleiht Pixeln physisches Gewicht.",
+          "ruleHtml": "<strong>Eisernes Gesetz:</strong> Je stilisierter das Bild, desto physisch geerdeter muss das Foley sein."
+        },
+        {
+          "name": "Subjektiver psychologischer Klang",
+          "desc": "Hoher Tinnitus, dumpfer Herzschlag, gedämpfter Unterwasserfilter, <strong>plötzlicher Vollspur-Tonabriss</strong>.",
+          "ruleHtml": "<strong>Geheimwaffe:</strong> Subjektiver Sound im Jibaro-Stil trifft Urnerven schneller als jeder Dialog."
+        },
+        {
+          "name": "Zurückhaltender Score + 30–45% Stille",
+          "desc": "Explizite <code>no_score</code>-Fenster mit 30–45% Laufzeit in exakter Null-Sample-Stille + STFT 1.8–4.5kHz Sprachklarheits-Ducking.",
+          "ruleHtml": "<strong>Eisernes Gesetz:</strong> Verbiete KI-generierte Hintergrundmusik in Videoclips; gib immer zuerst einen No-Score Rough Mix frei."
+        }
       ]
     },
     "s6": {
       "h2Html": "Schauspielführung &amp; Aktionsbudget pro Einstellung <small>Spiel &amp; Kadenz</small>",
       "dept": "REGIE · ANIMATION",
       "cards": [
-        { "title": "Mikroexpressionen schlagen Schreien", "descHtml": "Abgewandter Blick, Blinzeltiming, verschluckter Atem, versteifte Schultern — zurückhaltendes Mikrospiel rendert mit hoher Treue und Kino-Gravitas, während schreiende Gesichter leicht die Geometrie brechen." },
-        { "title": "Beats &amp; gestufte Kadenz für Komik", "descHtml": "Nutze ein <strong>0,5s trockenes Innehalten (Comedic Beat)</strong> und gestufte Animationskadenz (<code>12fps stepped</code> / <code>stop-motion</code>), um satirische Pointen zu verdoppeln." },
-        { "title": "1 Hauptaktion + 1 Mikrowendung", "descHtml": "Weise jedem 5–10s KI-Shot maximal <strong>1 klare physische Aktion + 1 Blick-/Mimikwechsel</strong> zu. Stopfe nie 3 große Aktionen in einen Clip — löse komplexe Szenen durch klugen Schnitt." }
+        {
+          "title": "Mikroexpressionen schlagen Schreien",
+          "descHtml": "Abgewandter Blick, Blinzeltiming, verschluckter Atem, versteifte Schultern — zurückhaltendes Mikrospiel rendert mit hoher Treue und Kino-Gravitas, während schreiende Gesichter leicht die Geometrie brechen."
+        },
+        {
+          "title": "Beats &amp; gestufte Kadenz für Komik",
+          "descHtml": "Nutze ein <strong>0,5s trockenes Innehalten (Comedic Beat)</strong> und gestufte Animationskadenz (<code>12fps stepped</code> / <code>stop-motion</code>), um satirische Pointen zu verdoppeln."
+        },
+        {
+          "title": "1 Hauptaktion + 1 Mikrowendung",
+          "descHtml": "Weise jedem 5–10s KI-Shot maximal <strong>1 klare physische Aktion + 1 Blick-/Mimikwechsel</strong> zu. Stopfe nie 3 große Aktionen in einen Clip — löse komplexe Szenen durch klugen Schnitt."
+        }
       ]
     },
     "s7": {
       "h2Html": "Executive Producer: Top-6-Multimodell-S/A/B-Routing &amp; 4 Greenlight-Gates <small>Pipeline v4.0</small>",
       "dept": "PRODUKTION · PIPELINE-ROUTING",
-      "th": ["Shot-Stufe", "Anteil", "Einstellungstypen", "Optimales Top-6-KI-Video-Engine-Routing"],
+      "th": [
+        "Shot-Stufe",
+        "Anteil",
+        "Einstellungstypen",
+        "Optimales Top-6-KI-Video-Engine-Routing"
+      ],
       "rows": [
-        { "tier": "S-Tier Hero", "share": "15–20%", "shots": "Eröffnungs-Hook, Hero-Close-ups, Lip-Sync-Dialog, 15–30s Multi-Cut-Klimax, komplexe Physik", "routeHtml": "Erstbild-Verankerung + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>" },
-        { "tier": "A-Tier Narrativ", "share": "50–55%", "shots": "Kern-Figurendialog, halbnahe Zweier, motivierte Story-Beats", "routeHtml": "Freigegebene 16:9-Storyboard-Erstbild-Verankerung + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, 5.56%–6.90% Retry) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>" },
-        { "tier": "B-Tier Inserts", "share": "25–30%", "shots": "Establishing-Plates, Hand-/Requisiten-Inserts, atmosphärische Brücken", "routeHtml": "<strong>Wan 3.0 / 2.7</strong> Cloud oder <strong>RTX 5080 lokales ComfyUI</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> ohne zusätzliche Credit-Kosten)" }
+        {
+          "tier": "S-Tier Hero",
+          "share": "15–20%",
+          "shots": "Eröffnungs-Hook, Hero-Close-ups, Lip-Sync-Dialog, 15–30s Multi-Cut-Klimax, komplexe Physik",
+          "routeHtml": "Erstbild-Verankerung + <strong>Seedance 2.6</strong> / <strong>MiniMax H3 Max</strong> (2K) / <strong>MAGI-2</strong> (4–30s) / <strong>Google Veo 3.1</strong> / <strong>Kling 4.5</strong>"
+        },
+        {
+          "tier": "A-Tier Narrativ",
+          "share": "50–55%",
+          "shots": "Kern-Figurendialog, halbnahe Zweier, motivierte Story-Beats",
+          "routeHtml": "Freigegebene 16:9-Storyboard-Erstbild-Verankerung + <strong>Google Flow Ultra</strong> (<code>Omni 1.2 Flash</code>, 5.56%–6.90% Retry) / <strong>Seedance 2.6 Flash</strong> / <strong>MiniMax H3-Highspeed</strong>"
+        },
+        {
+          "tier": "B-Tier Inserts",
+          "share": "25–30%",
+          "shots": "Establishing-Plates, Hand-/Requisiten-Inserts, atmosphärische Brücken",
+          "routeHtml": "<strong>Wan 3.0 / 2.7</strong> Cloud oder <strong>RTX 5080 lokales ComfyUI</strong> (<code>Wan 2.2</code> / <code>LTX-2.5</code> ohne zusätzliche Credit-Kosten)"
+        }
       ],
       "gates": [
-        { "title": "0-Credit Voiced Animatic", "descHtml": "Erzeuge 16–20 4K-Storyboards + vollständige englische VoxCPM2-Stimmen + saubere zweisprachige Untertitel für <strong>0 Video-Credits</strong>. Beweise 100% Handlungsverständnis, bevor ein einziger Video-Credit fließt!" },
-        { "title": "Erstbild-Look-Dev über 3 Shots", "descHtml": "Verankere 3 aufeinanderfolgende Storyboards (inkl. Lichtwechsel) in deiner Ziel-Video-Engine, um null 3D-Drift, sauberes Foley und niedrige Retry-Rate zu verifizieren." },
-        { "title": "SHA-256 &amp; Bild-/Ton-QC", "descHtml": "Erzwinge shot-übergreifende SHA-256-Duplikatprüfung, exakte Framezahlen, visuelle Prüfung am 40-Shot-Kontaktbogen und reine Foley-Audiotests." },
-        { "title": "No-Score Mix → 4-Stufen-Master", "descHtml": "Gib zuerst den No-Score Rough Mix frei, dann Single-Encode-Master in 24fps/48kHz PCM als Clean, Zweisprachig, No-Score und <code>&lt;50MB</code> Preview + SRTs + Stems." }
+        {
+          "title": "0-Credit Voiced Animatic",
+          "descHtml": "Erzeuge 16–20 4K-Storyboards + vollständige englische VoxCPM2-Stimmen + saubere zweisprachige Untertitel für <strong>0 Video-Credits</strong>. Beweise 100% Handlungsverständnis, bevor ein einziger Video-Credit fließt!"
+        },
+        {
+          "title": "Erstbild-Look-Dev über 3 Shots",
+          "descHtml": "Verankere 3 aufeinanderfolgende Storyboards (inkl. Lichtwechsel) in deiner Ziel-Video-Engine, um null 3D-Drift, sauberes Foley und niedrige Retry-Rate zu verifizieren."
+        },
+        {
+          "title": "SHA-256 &amp; Bild-/Ton-QC",
+          "descHtml": "Erzwinge shot-übergreifende SHA-256-Duplikatprüfung, exakte Framezahlen, visuelle Prüfung am 40-Shot-Kontaktbogen und reine Foley-Audiotests."
+        },
+        {
+          "title": "No-Score Mix → 4-Stufen-Master",
+          "descHtml": "Gib zuerst den No-Score Rough Mix frei, dann Single-Encode-Master in 24fps/48kHz PCM als Clean, Zweisprachig, No-Score und <code>&lt;50MB</code> Preview + SRTs + Stems."
+        }
       ]
     },
     "s8": {
@@ -345,53 +525,141 @@
   "pipeline": {
     "eyebrow": "END-TO-END KI-KURZFILMSTUDIO · PIPELINE V4.0 · TOP-6-VIDEOMODELLE · VOICED-ANIMATIC-GATE",
     "h1Html": "Vom Drehbuch zum <em>1080p-Master</em>.",
-    "subtitleHtml": "<code>google-flow-cinema-pipeline v4.0</code> Multimodell-Erstbild-Edition — basierend auf forensischer Kalibrierung gegen 6 originale 1080p-Folgen (24fps/48kHz PCM Single-Encode-Mastering, STFT-Sprachklarheits-Ducking, 30–45% Null-Sample-<code>no_score</code>-Stille) plus Durchbrüchen aus unserem 8-Minuten-Film <em>The Quiet Handshake</em> v5.0: <strong>0-Credit Voiced Animatic Gate</strong>, <strong>Storyboard-Erstbild-Verankerung (5.56%–6.90% Retry)</strong>, <strong>Top-6-Flaggschiff-Videomodell-Adapter</strong> (Veo/Flow · Seedance 2.6 · MiniMax H3 · MAGI-2 · Kling 4.5 · Wan 3.0), Zero-Drop-Auto-Fallback-Upscaling und 12/12 automatisierte Regressionstests.",
+    "subtitleHtml": "Five Stars vom Storyboard zur Leinwand. Schnitte ansehen, fünf Akte hören und Figuren und Kulissen prüfen.",
     "openSkillBtn": "Pipeline v4.0 SKILL.md lesen",
-    "inspectStyle06Btn": "Rolle Stil 06 prüfen →",
+    "inspectStyle06Btn": "Rolle Stil 06 prüfen",
     "videoBarLeft": "FEATURETTE HIGHLIGHT-REEL · 73s · 720P FASTSTART",
     "videoBarRight": "VOXCPM2 ENGLISCH-SYNCHRO + ZWEISPRACHIGE SUBS + 5-AKT-SCORE",
     "caseEyebrow": "FEATURETTE-FALLSTUDIE · STIL 06 PBR 3D",
     "caseSubTitle": "Five Stars",
     "caseSynopsis": "300 Jahre nach dem Aussterben der Menschheit scannen zwei nostalgische Archäologie-Roboter einen versteinerten Bubble-Tea-Becher, der 17 Sekunden vor der Apokalypse bestellt wurde — und lösen eine solarbetriebene Ladenverriegelung aus, die sich ohne Fünf-Sterne-Bewertung nicht öffnet, einen einbeinigen Lieferboten herbeiruft und die zärtlichste, absurdeste letzte Wahrheit der Menschheit enthüllt.",
     "specs": [
-      { "k": "Voll-Master", "v": "5m 41s (v3-Schnitt) · 1080p24" },
-      { "k": "Stimmen-Engine", "v": "VoxCPM2-4bit MLX (6 Rollen)" },
-      { "k": "Video-Engines", "v": "Flow Omni + Top-6-Adapter" },
-      { "k": "Score & Mix", "v": "Flow Music 5-Akt · -16 LUFS" }
+      {
+        "k": "Voll-Master",
+        "v": "5m 41s (v3-Schnitt) · 1080p24"
+      },
+      {
+        "k": "Stimmen-Engine",
+        "v": "VoxCPM2-4bit MLX (6 Rollen)"
+      },
+      {
+        "k": "Video-Engines",
+        "v": "Flow Omni + Top-6-Adapter"
+      },
+      {
+        "k": "Score & Mix",
+        "v": "Flow Music 5-Akt · -16 LUFS"
+      }
     ],
-    "whyZeroDriftHtml": "<strong style=\"color:var(--parchment)\">Warum Null Drift:</strong> Die Videogenerierung ist auf reines diegetisches Foley fixiert (null Sprache / null BGM), der gesamte englische Dialog läuft über inhaltsadressiertes lokales VoxCPM2 MLX mit Figuren-EQ, gemischt in 48kHz PCM mit STFT-Klarheits-Ducking, expliziten 36% Null-Sample-Musikstille und scharf konturierten Swift-Untertiteln.",
+    "whyZeroDriftHtml": "<strong>Warum Null Drift:</strong> Die Videogenerierung ist auf reines diegetisches Foley fixiert (null Sprache / null BGM), der gesamte englische Dialog läuft über inhaltsadressiertes lokales VoxCPM2 MLX mit Figuren-EQ, gemischt in 48kHz PCM mit STFT-Klarheits-Ducking, expliziten 36% Null-Sample-Musikstille und scharf konturierten Swift-Untertiteln.",
     "phasesH2Html": "Multimodell-Produktionspipeline <em>v4.0</em>",
     "phasesSpan": "0-CREDIT VOICED ANIMATIC · TOP-6-FLAGGSCHIFF-VIDEOMODELLE · 12/12 REGRESSIONEN VERIFIZIERT",
     "phases": [
-      { "num": "PHASE 01 · ACHSE & ANIMATIC", "title": "Motivationsachse + 0-Credit Voiced Animatic Gate", "descHtml": "Fixiere die Antagonisten-Motivation und eine klare Dialogdichte (55–80 WPM), rendere dann 16–20 4K-Storyboards + komplette VoxCPM2-Stimmen + zweisprachige Untertitel bei 0 Video-Credits, damit die Story vor Drehbeginn zu 100% sitzt." },
-      { "num": "PHASE 02 · ERSTBILD-ANKER", "title": "Markenpaletten-Lock & 3-Shot-Look-Dev-Test", "descHtml": "Nutze freigegebene 16:9-Storyboards direkt als Video-Erstbild-Anker und senke kreative Retry-Raten von 11.1% auf <code>5.56%–6.90%</code>; sperre Hex-Paletten und bestehe einen 3-Shot-Lichtwechsel-Stresstest." },
-      { "num": "PHASE 03 · VOXCPM2 MLX", "title": "Inhaltsadressierte Multi-Cast-Synchronisation", "descHtml": "Die Dry/Wet-Trennung von <code>VoxCPM2-4bit</code> MLX bewahrt natürliche Dynamik vom Flüstern bis zum Schrei bei exakter <code>1.0000×</code>-Geschwindigkeit, wobei SHA-256-Cache-Keys bei jeder Text- oder EQ-Änderung automatisch invalidieren." },
-      { "num": "PHASE 04 · TOP-6-VIDEO-ENGINES", "title": "Top-6-Flaggschiff-Adapter + Anti-Dup-Batching", "descHtml": "Native Unterstützung für Veo/Flow (<code>/video</code> + Hauptgitter-Filter), Seedance 2.6 (getaktete <code>@Image1</code>-Beats), MiniMax H3/H3 Max (2K 12-Ref), MAGI-2 (480B · 4–30s 20-Ref + 25→24fps-Konformierung), Kling 4.5/O3 und Wan 3.0 (plus lokale RTX 5080) mit shot-übergreifender SHA-256-Deduplizierung." },
-      { "num": "PHASE 05 · 5-AKT-SCORE", "title": "Strikte Download-Event-Erfassung in Flow Music", "descHtml": "Isolierter TaskSpace, verifizierter <code>Instrumental</code>-Schalter, reines Browser-Download-Event-Speichern (kein Raten im Downloads-Ordner), gesperrt auf exakte 48kHz-Stereo-Vorverarbeitung." },
-      { "num": "PHASE 06 · ZERO-DROP-UPSCALE", "title": "Multi-Profil-1080p-Upscale + Auto-Fallback", "descHtml": "Unterstützt <code>lanczos</code>, <code>anime4k_light</code> und <code>anime4k_full</code>; verliert <code>mpv</code> auch nur 1 Frame (z. B. 264→263), greift automatisch der frame-exakte <code>lanczos</code>-Fallback mit BT.709-Tags." },
-      { "num": "PHASE 07 · 4-STUFEN-DELIVERY", "title": "Clean-Stroke-Untertitel & 4-Stufen-Auslieferung", "descHtml": "Standard-4-Stufen-Paket: Clean 1080p Master + Clean-Stroke eingebranntes Master (<code>min_gap ≥ 2f</code>) + No-Score Rough Mix + <code>&lt;50MB</code> High-SSIM-720p-Vorschau sowie 3 externe SRTs." },
-      { "num": "PHASE 08 · PCM-MASTER", "title": "Single-Encode-Master & STFT-Klarheits-Ducking", "descHtml": "48kHz PCM exportiert 6 Stems, STFT 1.8–4.5kHz Sprachklarheits-Ducking, 30–45% Null-Sample-<code>no_score</code>-Stille, Two-Pass-<code>loudnorm</code>-Einzel-AAC-Encode, abgesichert durch 12/12 automatisierte Tests." }
+      {
+        "num": "PHASE 01 · ACHSE & ANIMATIC",
+        "title": "Motivationsachse + 0-Credit Voiced Animatic Gate",
+        "descHtml": "Fixiere die Antagonisten-Motivation und eine klare Dialogdichte (55–80 WPM), rendere dann 16–20 4K-Storyboards + komplette VoxCPM2-Stimmen + zweisprachige Untertitel bei 0 Video-Credits, damit die Story vor Drehbeginn zu 100% sitzt."
+      },
+      {
+        "num": "PHASE 02 · ERSTBILD-ANKER",
+        "title": "Markenpaletten-Lock & 3-Shot-Look-Dev-Test",
+        "descHtml": "Nutze freigegebene 16:9-Storyboards direkt als Video-Erstbild-Anker und senke kreative Retry-Raten von 11.1% auf <code>5.56%–6.90%</code>; sperre Hex-Paletten und bestehe einen 3-Shot-Lichtwechsel-Stresstest."
+      },
+      {
+        "num": "PHASE 03 · VOXCPM2 MLX",
+        "title": "Inhaltsadressierte Multi-Cast-Synchronisation",
+        "descHtml": "Die Dry/Wet-Trennung von <code>VoxCPM2-4bit</code> MLX bewahrt natürliche Dynamik vom Flüstern bis zum Schrei bei exakter <code>1.0000×</code>-Geschwindigkeit, wobei SHA-256-Cache-Keys bei jeder Text- oder EQ-Änderung automatisch invalidieren."
+      },
+      {
+        "num": "PHASE 04 · TOP-6-VIDEO-ENGINES",
+        "title": "Top-6-Flaggschiff-Adapter + Anti-Dup-Batching",
+        "descHtml": "Native Unterstützung für Veo/Flow (<code>/video</code> + Hauptgitter-Filter), Seedance 2.6 (getaktete <code>@Image1</code>-Beats), MiniMax H3/H3 Max (2K 12-Ref), MAGI-2 (480B · 4–30s 20-Ref + 25→24fps-Konformierung), Kling 4.5/O3 und Wan 3.0 (plus lokale RTX 5080) mit shot-übergreifender SHA-256-Deduplizierung."
+      },
+      {
+        "num": "PHASE 05 · 5-AKT-SCORE",
+        "title": "Strikte Download-Event-Erfassung in Flow Music",
+        "descHtml": "Isolierter TaskSpace, verifizierter <code>Instrumental</code>-Schalter, reines Browser-Download-Event-Speichern (kein Raten im Downloads-Ordner), gesperrt auf exakte 48kHz-Stereo-Vorverarbeitung."
+      },
+      {
+        "num": "PHASE 06 · ZERO-DROP-UPSCALE",
+        "title": "Multi-Profil-1080p-Upscale + Auto-Fallback",
+        "descHtml": "Unterstützt <code>lanczos</code>, <code>anime4k_light</code> und <code>anime4k_full</code>; verliert <code>mpv</code> auch nur 1 Frame (z. B. 264→263), greift automatisch der frame-exakte <code>lanczos</code>-Fallback mit BT.709-Tags."
+      },
+      {
+        "num": "PHASE 07 · 4-STUFEN-DELIVERY",
+        "title": "Clean-Stroke-Untertitel & 4-Stufen-Auslieferung",
+        "descHtml": "Standard-4-Stufen-Paket: Clean 1080p Master + Clean-Stroke eingebranntes Master (<code>min_gap ≥ 2f</code>) + No-Score Rough Mix + <code>&lt;50MB</code> High-SSIM-720p-Vorschau sowie 3 externe SRTs."
+      },
+      {
+        "num": "PHASE 08 · PCM-MASTER",
+        "title": "Single-Encode-Master & STFT-Klarheits-Ducking",
+        "descHtml": "48kHz PCM exportiert 6 Stems, STFT 1.8–4.5kHz Sprachklarheits-Ducking, 30–45% Null-Sample-<code>no_score</code>-Stille, Two-Pass-<code>loudnorm</code>-Einzel-AAC-Encode, abgesichert durch 12/12 automatisierte Tests."
+      }
     ],
-    "scoresH2": "Vorschau der maßgeschneiderten 5-Akt-Filmmusik",
+    "scoresH2": "Musik in fünf Akten",
     "scoresSpan": "GOOGLE FLOW MUSIC · REIN INSTRUMENTAL",
     "scores": [
-      { "num": "AKT I · BESTELLUNG #0404", "title": "Suspense-Pizzicato-Jazz", "desc": "C-Dur · 104 BPM · Pizzicato-Streicher, Xylofon, Klarinette" },
-      { "num": "AKT II · ZUFRIEDENHEIT", "title": "Satirische Bossa Nova", "desc": "F-Dur · 118 BPM · Fahrstuhljazz × gedämpfte Trompete" },
-      { "num": "AKT III · VIER STERNE", "title": "Hektische Big-Band-Verfolgung", "desc": "d-Moll · 146 BPM · Rasendes Xylofon × synkopiertes Blech" },
-      { "num": "AKT IV · LETZTE 17s", "title": "Solo-Filzklavier & Cello", "desc": "a-Moll · 68 BPM · Intimes Filzklavier × lyrisches Cello" },
-      { "num": "AKT V · FÜNF STERNE", "title": "Warme Streicher bis zum schelmischen Finale", "desc": "G-Dur · 92 BPM · Akustikgitarre & Streicher × freches Blech" }
+      {
+        "num": "AKT I · BESTELLUNG #0404",
+        "title": "Suspense-Pizzicato-Jazz",
+        "desc": "C-Dur · 104 BPM · Pizzicato-Streicher, Xylofon, Klarinette"
+      },
+      {
+        "num": "AKT II · ZUFRIEDENHEIT",
+        "title": "Satirische Bossa Nova",
+        "desc": "F-Dur · 118 BPM · Fahrstuhljazz × gedämpfte Trompete"
+      },
+      {
+        "num": "AKT III · VIER STERNE",
+        "title": "Hektische Big-Band-Verfolgung",
+        "desc": "d-Moll · 146 BPM · Rasendes Xylofon × synkopiertes Blech"
+      },
+      {
+        "num": "AKT IV · LETZTE 17s",
+        "title": "Solo-Filzklavier & Cello",
+        "desc": "a-Moll · 68 BPM · Intimes Filzklavier × lyrisches Cello"
+      },
+      {
+        "num": "AKT V · FÜNF STERNE",
+        "title": "Warme Streicher bis zum schelmischen Finale",
+        "desc": "G-Dur · 92 BPM · Akustikgitarre & Streicher × freches Blech"
+      }
     ],
-    "platesH2": "Charakter-Lock-Sheets, 1080p-Stills & 40-Shot-QC-Raster",
+    "platesH2": "Figuren und Kulissen",
     "platesSpan": "TAFEL ANKLICKEN ZUR PRÜFUNG IN DER DUNKELKAMMER",
     "thumbs": [
-      { "cap": "FIGUR · K-04 Kurator", "modalCap": "CHARAKTER-LOCK · K-04 (Mintgrüner britischer Archäologie-Kurator)" },
-      { "cap": "FIGUR · B-99 Brummig", "modalCap": "CHARAKTER-LOCK · B-99 (Creme-orangefarbener Mikrowellen-Sidekick)" },
-      { "cap": "FIGUR · R-07 Kurier", "modalCap": "CHARAKTER-LOCK · R-07 (Leuchtend gelber einbeiniger Lieferbote)" },
-      { "cap": "SET · Ruinen-Boba-Laden", "modalCap": "SET-LOCK · Überwucherter postapokalyptischer Boba-Laden (Hauptset)" },
-      { "cap": "SET · Pastell-Ruinenstraße", "modalCap": "SET-LOCK · Postapokalyptische Pastell-Geschäftsstraße (Finale Enthüllung)" },
-      { "cap": "1080P STILL · Akt I Scan", "modalCap": "1080P MASTER · AKT I S02 (Laser-Scan des versteinerten Boba + saubere zweisprachige Subs)" },
-      { "cap": "1080P STILL · Akt IV 17s", "modalCap": "1080P MASTER · AKT IV S29 (Hologramm der Bestellnotiz aus den letzten 17 Sekunden)" },
-      { "cap": "1080P STILL · Akt V Twist", "modalCap": "1080P MASTER · AKT V S39 (Finaler Twist: automatische Verlängerung von 47 Partnerläden)" }
+      {
+        "cap": "FIGUR · K-04 Kurator",
+        "modalCap": "CHARAKTER-LOCK · K-04 (Mintgrüner britischer Archäologie-Kurator)"
+      },
+      {
+        "cap": "FIGUR · B-99 Brummig",
+        "modalCap": "CHARAKTER-LOCK · B-99 (Creme-orangefarbener Mikrowellen-Sidekick)"
+      },
+      {
+        "cap": "FIGUR · R-07 Kurier",
+        "modalCap": "CHARAKTER-LOCK · R-07 (Leuchtend gelber einbeiniger Lieferbote)"
+      },
+      {
+        "cap": "SET · Ruinen-Boba-Laden",
+        "modalCap": "SET-LOCK · Überwucherter postapokalyptischer Boba-Laden (Hauptset)"
+      },
+      {
+        "cap": "SET · Pastell-Ruinenstraße",
+        "modalCap": "SET-LOCK · Postapokalyptische Pastell-Geschäftsstraße (Finale Enthüllung)"
+      },
+      {
+        "cap": "Akt I Scan",
+        "modalCap": "AKT I S02 (Laser-Scan des versteinerten Boba + saubere zweisprachige Subs)"
+      },
+      {
+        "cap": "Akt IV 17s",
+        "modalCap": "AKT IV S29 (Hologramm der Bestellnotiz aus den letzten 17 Sekunden)"
+      },
+      {
+        "cap": "Akt V Twist",
+        "modalCap": "AKT V S39 (Finaler Twist: automatische Verlängerung von 47 Partnerläden)"
+      }
     ],
     "qcCaption": "40-SHOT VISUELLER QC-KONTAKTBOGEN (S01–S40 VOLLBILD-AUDIT · NULL CHARAKTER-DRIFT)",
     "qcModalCap": "VOLLSTÄNDIGER 40-SHOT VISUELLER QC-KONTAKTBOGEN · S01—S40 NULL CHARAKTER-/STIL-DRIFT",
@@ -400,7 +668,7 @@
   "modals": {
     "prev": "← ZURÜCK",
     "next": "WEITER →",
-    "close": "ESC · SCHLIESSEN",
+    "close": "SCHLIESSEN",
     "darkroomTitleTpl": "DUNKELKAMMER-INSPEKTOR · ROLLE {id} / 14 · {title}",
     "label8sStory": "8s Story",
     "labelVisualDna": "Visuelle DNA",
@@ -409,7 +677,7 @@
     "copyEnBtn": "Englischen Prompt kopieren",
     "showreelTitle": "ANTHOLOGIE-KINO · KOMPLETTES 14-STILE-SHOWREEL (113 SEKUNDEN · 48KHZ STEREO)",
     "showreelDesc": "Alle 14 reinen visuellen Stile × doppelt verankerte 8-Sekunden-Showcase-Rollen in Folge zusammengestellt (01 → 14), lautheitsangepasst auf -16 LUFS.",
-    "skillTitle": "AGENT-SKILL-TRESOR · V4.0 MULTIMODELL-SUITE",
+    "skillTitle": "Skill-Bibliothek",
     "skillTabs": {
       "styles": "01 · Visuelle Stile v4.0",
       "playbook": "02 · Regie-Playbook v4.0",
@@ -451,5 +719,401 @@
     "loadedReelTpl": "ROLLE {id} GELADEN · {title}",
     "checklistReset": "GREENLIGHT-CHECKLISTE ZURÜCKGESETZT",
     "langSwitchedTpl": "SPRACHE · {name}"
+  },
+  "theatre": {
+    "screening": "Filmvorführung",
+    "studio": "3D-Studio",
+    "title": "Wenn die Leinwand leuchtet",
+    "subtitle": "Kurzfilme ansehen und für jede Einstellung den englischen Prompt kopieren.",
+    "showreel": "14 Stile im Film",
+    "browse": "Filme entdecken",
+    "copy": "Prompt kopieren",
+    "copied": "Englischer Prompt kopiert",
+    "viewPrompt": "Prompt ansehen",
+    "menu": "Menü",
+    "language": "Sprache",
+    "skip": "Zum Inhalt",
+    "categories": [
+      "Alle",
+      "Bildstile",
+      "Kamera und Licht",
+      "Schnitt",
+      "Maltechniken",
+      "Filmszenen"
+    ],
+    "genres": [
+      "Alle Bildstile",
+      "Realismus",
+      "Handzeichnung",
+      "Miniatur und Stop-Motion",
+      "Stilisierte Animation"
+    ],
+    "filters": "Filter",
+    "search": "Suche",
+    "empty": "Keine passenden Filme gefunden",
+    "clear": "Filter zurücksetzen",
+    "manual": "Kopieren gesperrt. Bitte den markierten Text von Hand kopieren.",
+    "problem": "Laden fehlgeschlagen. Bitte erneut versuchen.",
+    "seek": "Wiedergabeposition",
+    "ratio": "Bildformat",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild verlassen",
+    "tray": "Trailer ansehen",
+    "caseTitle": "Five Stars",
+    "excerpt": "Ausschnitt aus dem Trailer",
+    "lesson": "Übungsprompt nach der fertigen Einstellung",
+    "original": "Originalstil",
+    "template": "Vorlage mit zwei Feldern",
+    "style": "Bildstil",
+    "details": "Filmdetails",
+    "toc": "Inhalt",
+    "reference": "Referenz",
+    "related": "Passende Beispiele",
+    "example": "Beispielszene",
+    "retry": "Erneut versuchen",
+    "top": "Nach oben",
+    "noMatches": "Keine passende Sprache",
+    "selection": "Kategorie wählen",
+    "about": "Über das Kino",
+    "download": "Herunterladen",
+    "zoom": "Vergrößern",
+    "back": "Zurück",
+    "shots": [
+      "Ein Bubble Tea im Scanner",
+      "Die holografische Verkäuferin",
+      "Durch die Wand",
+      "Die letzte Bestellung",
+      "Die Straße erwacht",
+      "Die Reaktion des Roboters"
+    ],
+    "lessons": [
+      "Ein Lichtstrahl führt den Blick in der Zweieraufnahme vom Becher zu den Figuren.",
+      "Erst bleibt die Mitte frei, dann steigt ein rosa Hologramm aus dem Tresen.",
+      "Nach dem Schlag erscheint der Bote im Staub, eingerahmt von der Tür.",
+      "Alle drei bleiben stehen. Das Display beleuchtet ihre Gesichter golden und lädt zum Mitlesen ein.",
+      "Die Kamera fährt zurück. Immer mehr Leuchtschilder machen aus einem Fehler einen Straßenwitz.",
+      "Zurück ins Gesicht. Ein kurzer Halt lässt die Augen vor dem Dialog reagieren."
+    ],
+    "wings": [
+      "Vorbereitung",
+      "Dreh",
+      "Ton",
+      "Nachbearbeitung"
+    ],
+    "rooms": [
+      "Drehbuchzimmer",
+      "Stilatelier",
+      "Figuren und Kulissen",
+      "Storyboardraum",
+      "Kamerabühne",
+      "Lichtstudio",
+      "Probenbühne",
+      "Virtuelles Set",
+      "Sprechkabine",
+      "Geräuschstudio",
+      "Musikstudio",
+      "Mischstudio",
+      "Schnittraum",
+      "Übergänge",
+      "Compositing und Farbe",
+      "Abnahmekino"
+    ],
+    "devices": [
+      "Schreibmaschine",
+      "Staffelei",
+      "Drehteller",
+      "Leuchttisch",
+      "Kamerawagen",
+      "Scheinwerfer",
+      "Probenbühne",
+      "Monitorwand",
+      "Mikrofon",
+      "Geräuschtisch",
+      "Klavier",
+      "Mischpult",
+      "Schneidetisch",
+      "Klebepresse",
+      "Farbpult",
+      "Projektor"
+    ],
+    "overview": "Zur Übersicht",
+    "rotate": "Zum Drehen ziehen",
+    "roomGuide": "Ein Gerät wählen und ausprobieren.",
+    "pan": "Ansicht drehen",
+    "directory": "Raumverzeichnis",
+    "method": "Arbeitsweise",
+    "result": "Ergebnis",
+    "check": "Prüfung",
+    "source": "Skill nachlesen",
+    "stepBack": "Voriger Raum",
+    "stepNext": "Nächster Raum",
+    "resetView": "Ansicht zurücksetzen",
+    "no3d": "Statische Ansicht auf diesem Gerät. Alle Übungen bleiben bedienbar.",
+    "scene": "Filmstudio am Meer",
+    "tour": "Raum auswählen",
+    "closeup": "Raum betreten",
+    "beats": [
+      "Regel",
+      "Motiv",
+      "Wendung"
+    ],
+    "beatNotes": [
+      "Die Tür öffnet erst nach einer Bewertung mit fünf Sternen.",
+      "Der Laden will seine Bewertung schützen. Der Bote will nach 300 Jahren liefern.",
+      "Die Bewertung erhellt die ganze Straße. Es gibt 47 weitere Filialen."
+    ],
+    "turn": "Figur drehen",
+    "frames": "Bilder",
+    "boards": [
+      "Scan",
+      "Nachricht",
+      "Wendung"
+    ],
+    "shotsCamera": [
+      "Totale",
+      "Naher Gegenschuss",
+      "Zurück zur Bewegung"
+    ],
+    "lighting": [
+      "Tageslicht",
+      "Rollladen",
+      "Alarm",
+      "Erinnerung"
+    ],
+    "performance": "Pause",
+    "layers": [
+      "Umgebung",
+      "Schritte",
+      "Stimmen",
+      "Projektor"
+    ],
+    "tracks": [
+      "Meer",
+      "Geräusche",
+      "Dialog",
+      "Mechanik"
+    ],
+    "listen": "Anhören",
+    "solo": "Solo",
+    "stop": "Stopp",
+    "volume": "Pegel",
+    "cast": [
+      "Vorführerin",
+      "Vorführer"
+    ],
+    "take": [
+      "Da draußen ist nur eine Person.",
+      "Dann haben wir ein Publikum."
+    ],
+    "drama": [
+      "Dialog",
+      "Krise",
+      "Entscheidung"
+    ],
+    "edits": [
+      "Vorlauf",
+      "Nachlauf",
+      "Pause"
+    ],
+    "deliveries": [
+      "Reinbild",
+      "Zweisprachig",
+      "Ohne Musik",
+      "Vorschau"
+    ],
+    "method0": [
+      "Eine Weltregel, ein Vorteil für die Gegenfigur und eine überraschende Wendung. Je Takt Bild, Ton, Wissensunterschied, Entscheidung und Zweck der Zeile notieren.",
+      "Taktplan",
+      "Wird das Motiv beim ersten Sehen klar?"
+    ],
+    "method1": [
+      "Form, Material und Pinselstrich festhalten. Das Motiv kommt in {SUBJECT}, Licht und Kamera in {LIGHTING_AND_CAMERA}.",
+      "Stilvorlage",
+      "Bleiben Figur und Struktur beim Szenenwechsel gleich?"
+    ],
+    "method2": [
+      "Figur von vorn, hinten und der Seite zeichnen. Farben, Umriss und Bewegung notieren. Achse, Figuren, Requisiten und Displays getrennt protokollieren.",
+      "Modellblatt und vier Anschlusslisten",
+      "Ist die Silhouette in drei Sekunden erkennbar?"
+    ],
+    "method3": [
+      "16–20 Bilder in 16:9 mit Stimmen im Originaltempo und zweisprachigen Untertiteln schneiden. Die Geschichte vor der Videogenerierung prüfen.",
+      "Vertontes Animatic",
+      "Verständlich ohne Drehbuch?"
+    ],
+    "method4": [
+      "Distanz in der Totalen zeigen. Beim nahen Gegenschuss die 180°-Achse wahren und auf die Bewegung zurückschneiden. Eine Hauptbewegung pro Einstellung.",
+      "Drei Kamerapositionen",
+      "Stimmt die Blickrichtung hinter dem Vordergrund noch?"
+    ],
+    "method5": [
+      "In Stil 06 ersetzt ein Display das Fensterlicht, wenn der Rollladen schließt. Alarmlicht färbt die Wand rot. In der Erinnerung bleibt ein Projektionsstrahl.",
+      "Vier Lichtzustände",
+      "Folgen Schatten und Reflexe der Quelle?"
+    ],
+    "method6": [
+      "Zur Markierung gehen, kurz warten, dann senkt das Gegenüber den Kopf. Pro Handlung ein Gefühlswechsel. Die kleine Reaktion folgt der Bewegung.",
+      "Wege und Zeitpunkte",
+      "Ist die erste Entscheidung ohne Ton erkennbar?"
+    ],
+    "method7": [
+      "Das Storyboard als Startbild fixieren. Drei Einstellungen und einen Lichtwechsel prüfen. Nach Bedeutung in S, A und B auf sechs Engines verteilen. Ganz decodieren, Dubletten und Störgeräusche suchen.",
+      "Freigegebene Startbilder und Prioritätenliste",
+      "Passen Richtung, Material und Displaywinkel nach dem Lichtwechsel?"
+    ],
+    "pair": [
+      "Kamerafahrt",
+      "Zoom vom Stativ"
+    ],
+    "parallax": "Bei 2,4 Sekunden rechts auf die Lampe achten. Der Wagen ist am Steg vorbei, der Zoom vergrößert nur den Ausschnitt. Beide Clips sind stumm.",
+    "acts": [
+      "Schritt",
+      "Halt",
+      "Reaktion"
+    ],
+    "priority": [
+      "Schlüsselszene",
+      "Anschluss",
+      "Zwischenschnitt"
+    ],
+    "method8": [
+      "Beide trockenen VoxCPM2-Stimmen im Originaltempo abhören. Bei Textänderung den Satz neu erzeugen. Für EQ bleibt die Aufnahme erhalten.",
+      "Trockene Einzelstimmen",
+      "Wirken Abstand und Pausen natürlich?"
+    ],
+    "method9": [
+      "Wellen durchlaufen lassen. Schritte zum Bodenkontakt verschieben und auf ±1 Bild einpassen. Für die subjektive Perspektive die Umgebung kurz absenken.",
+      "Umgebung, Geräusche und subjektive Effekte",
+      "Hört man Annäherung und Projektor ohne Stimmen?"
+    ],
+    "method10": [
+      "Instrumentale Einsätze pro Akt planen. Anfang, Ende und Grund jeder Pause notieren. 30–45 % des Films bleiben ohne Musik.",
+      "Musikplan je Akt",
+      "Tragen Umgebung und Handlung die Szene allein?"
+    ],
+    "method11": [
+      "Rohmix ohne Musik prüfen. Spuren einzeln hören, in der Musik 1,8–4,5 kHz für Sprache freihalten. Vier Spuren laufen zehn Sekunden synchron bei 48 kHz. 100 % entspricht dem Endpegel.",
+      "Einzelspuren und Master",
+      "Sind beide Sätze über der Brandung klar? Klickt es vor dem Aufleuchten?"
+    ],
+    "withoutMusic": "Anteil ohne Musik",
+    "finishedMix": "Fertige Einstellung sehen",
+    "sourceAudio": "Küstenstudie · Englische Stimmen",
+    "method12": [
+      "EDL mit ganzen Bildern bei 24 fps. Dialog 2–5 s, Krise 0,75–2 s, Entscheidung 5–10 s. Nach Atem und Bewegung schneiden.",
+      "Schnittliste",
+      "Bleibt der Entschluss bei einem früheren Schnitt klar?"
+    ],
+    "method13": [
+      "J-Schnitt mit 8–24 Bildern Tonvorlauf. Beim L-Schnitt den Ton meist 6–20 Bilder nachlaufen lassen. Für die Pointe 10–24 Bilder pausieren.",
+      "Getrennte Bild- und Tonschnitte",
+      "Welches Gesicht sollte beim Toneinsatz zu sehen sein?"
+    ],
+    "method14": [
+      "Eine leere Fläche an vier Ecken verfolgen und Text einfügen. Wichtige Schrift 24–36 Bilder halten, mindestens zwei Bilder zwischen Untertiteln lassen. BT.709 prüfen.",
+      "Montage, Farbe und Untertitelliste",
+      "Bleibt die Schrift bei Normaltempo lesbar und fest auf der Fläche?"
+    ],
+    "method15": [
+      "Bildausfälle und Synchronität prüfen. Reinbild, zweisprachige Fassung, Version ohne Musik und Vorschau einzeln kontrollieren.",
+      "Vier Fassungen und Prüfbericht",
+      "Keine ausgelassenen Bilder und höchstens ein Bild Versatz?"
+    ],
+    "rhythm": "Einstellungsdauer",
+    "offset": "Tonversatz",
+    "hold": "Standzeit",
+    "sync": "Synchronversatz",
+    "release": [
+      "Ohne Text und Grafik",
+      "Chinesische und englische Untertitel",
+      "Dialog und Effekte bleiben",
+      "Kleine Sichtungskopie"
+    ],
+    "actual": "Um den ganzen Atemzug zu erhalten, läuft der Ton hier 30 Bilder von F078 bis F108 nach.",
+    "monitor": "Bildmonitor",
+    "animatic": "Animatic",
+    "finalShot": "Endfassung",
+    "stageClip": "Ein einziger Zuschauer",
+    "reconstructed": "Vertontes Animatic nach der fertigen Einstellung",
+    "syncOK": "Synchron",
+    "syncBad": "Versatz korrigieren",
+    "cutTitles": [
+      "Dampf vor dem Zug · J-Schnitt",
+      "Ein Atemzug draußen · L-Schnitt",
+      "Ein Lichtpunkt · Grafischer Anschluss",
+      "Über die Lücke · Bewegungsanschluss",
+      "Zwei Uhrwerke · Parallelmontage",
+      "Stummer Spritzer · Komische Pause"
+    ],
+    "atelierTitles": [
+      "Flut auf Papier · Aquarell",
+      "Farbe für Farbe · Hochdruck",
+      "Papierabend · Reißcollage",
+      "Linienmeer · Schraffur",
+      "Licht auf dunklem Papier · Punktierung",
+      "Licht in der Hand · Sandbild"
+    ],
+    "cutNotes": [
+      "Der Zug ist 18 Bilder vor der Schneebrücke unter dem Topfdeckel zu hören.",
+      "Der Atem aus der Kabine bleibt 30 Bilder über dem Taucher.",
+      "Unter der Bildmitte ersetzt die Laterne den blauen Würfel am selben Punkt.",
+      "Die Hand im gelben Ärmel und das Vorderrad schnellen nach rechts oben.",
+      "Sechs Einstellungen schrumpfen von 42 auf 16 Bilder, die Reaktion bekommt 30.",
+      "Beim ersten Spritzer läuft das Bild eine Sekunde lautlos weiter."
+    ],
+    "atelierNotes": [
+      "Waagerechte Lasuren und letzte dunkle Striche trennen Figur und Spiegelung.",
+      "Die Leinwand bleibt weiß, bis der dunkelblaue Druck die Figur abzeichnet.",
+      "Schatten unter den Risskanten und kleine Schnipsel bilden die Spiegelung.",
+      "Die Feder kreuzt am Fels, folgt den Falten und liegt über dem Wasser fast waagerecht.",
+      "Immer dichtere Punkte umreißen die Figur aus dunklem Papier.",
+      "Sand sammelt sich am Rand, eine Fingerspur glänzt an den Füßen."
+    ],
+    "cameraTitles": [
+      "Fahrt durch den Steg",
+      "Zoom vom Steg",
+      "Seitlich beim Schlepper",
+      "Schwenk von Uhr zu Segel",
+      "Kran über dem Dach",
+      "Rundfahrt um den Projektor",
+      "Dolly-Zoom im Bogengang",
+      "Schärfe vom Licht zum Turm",
+      "Ein einziger Zuschauer · Motiviertes Licht",
+      "Gegenlicht durch Lamellen"
+    ],
+    "cameraNotes": [
+      "Ring und Lampe verlassen das Bild, der Turm bleibt mittig.",
+      "Rechts oben wächst die Lampe und bleibt mit den Pfosten sichtbar.",
+      "Am gestreiften Schornstein das Tempo von Pollern und Kränen vergleichen.",
+      "Lichterketten führen von der Uhr bis zum roten Segel im Mondlicht.",
+      "Hinter dem Dach erscheinen Boot, Mittelgang und fünf rote Sitzreihen.",
+      "Die Rollen rücken zusammen und Objektiv und Lichtkegel werden sichtbar.",
+      "Die äußeren Knöpfe halten Abstand, der hintere Bogen wächst.",
+      "Das Gitter wird weich, Geländer und Fenster werden scharf.",
+      "Nach dem Klick fällt Licht über den Vorhang bis zum Wasser am Stuhl.",
+      "Die Lichtstreifen zeichnen Griff und Messingrand nach."
+    ],
+    "handbook": "Regiehandbuch",
+    "guide": "Produktionsleitfaden",
+    "shelf": "Skill-Bibliothek",
+    "chapters": "Alle Kapitel",
+    "making": "Herstellung",
+    "score": "Musik in fünf Akten",
+    "design": "Figuren und Kulissen",
+    "manualIntro": "Acht Kapitel vom ersten Satz bis zur letzten Mischung, mit Filmbeispielen zum Abspielen.",
+    "guideIntro": "Five Stars vom Storyboard zur Leinwand. Schnitte ansehen, fünf Akte hören und Figuren und Kulissen prüfen.",
+    "audition": "Schnitt anhören",
+    "fixed": "Originalbeispiel",
+    "draftTiming": "Nach sechs Bildern Spritzgeräusch beginnt bei F102 die Stille. Der Regler bestimmt die Rückkehr des Tons.",
+    "caseSource": "Trailer zu Five Stars",
+    "viewTemplate": "Vorlage ansehen",
+    "copyTemplate": "Vorlage kopieren",
+    "silent": "Stumm",
+    "picture": "Bild",
+    "audio": "Ton",
+    "studyPrompt": "Englischer Übungsprompt",
+    "reelTitle": "14 Bildstile in einem Film",
+    "allStrokes": "Küstenstudien",
+    "simulation": "Simulation"
   }
 }
